@@ -1,0 +1,1 @@
+Round0 all71 completed; round1 before new fits failed due r001_add10 matching external baseline runID. Preserve frozen source/protocol and successful210 fits. Recovery namespaces new-round runIDs expanded_ while baseline and round0 external references unchanged. No model or metric changes, no retraining.

@@ -1,0 +1,644 @@
+[
+  {
+    "branch": "baseline",
+    "forward": {
+      "n": 720005,
+      "fraud": 5269,
+      "TP": 5259,
+      "FP": 151,
+      "FN": 10,
+      "score": 261195
+    },
+    "coverage": {
+      "n": 1402996,
+      "fraud": 10593,
+      "TP": 10490,
+      "FP": 1521,
+      "FN": 103,
+      "score": 506595
+    },
+    "forward_folds": [
+      {
+        "k": 2,
+        "choice": {
+          "threshold": 0.015460439957678318,
+          "threshold_window_utility": 73785,
+          "flags": 2536,
+          "delta_vs_always_normal": 254385,
+          "candidate_groups": 238189
+        },
+        "metrics": {
+          "n": 258435,
+          "fraud": 1879,
+          "TP": 1861,
+          "FP": 356,
+          "FN": 18,
+          "score": 89470
+        }
+      },
+      {
+        "k": 3,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 163410,
+          "flags": 4598,
+          "delta_vs_always_normal": 531910,
+          "candidate_groups": 483556
+        },
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "TP": 1893,
+          "FP": 88,
+          "FN": 4,
+          "score": 93810
+        }
+      },
+      {
+        "k": 4,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 257220,
+          "flags": 6579,
+          "delta_vs_always_normal": 815420,
+          "candidate_groups": 750266
+        },
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "TP": 1808,
+          "FP": 38,
+          "FN": 4,
+          "score": 89810
+        }
+      },
+      {
+        "k": 5,
+        "choice": {
+          "threshold": 0.015460439957678318,
+          "threshold_window_utility": 347100,
+          "flags": 8597,
+          "delta_vs_always_normal": 1086500,
+          "candidate_groups": 906866
+        },
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "TP": 1558,
+          "FP": 25,
+          "FN": 2,
+          "score": 77575
+        }
+      }
+    ],
+    "coverage_folds": [
+      {
+        "outer": 0,
+        "choice": {
+          "threshold": 0.014684102032333612,
+          "threshold_window_utility": 99385,
+          "flags": 2305,
+          "delta_vs_always_normal": 304985,
+          "candidate_groups": 261460
+        },
+        "metrics": {
+          "n": 278003,
+          "fraud": 1862,
+          "TP": 1847,
+          "FP": 288,
+          "FN": 15,
+          "score": 89410
+        }
+      },
+      {
+        "outer": 1,
+        "choice": {
+          "threshold": 0.004946692381054163,
+          "threshold_window_utility": 105855,
+          "flags": 2652,
+          "delta_vs_always_normal": 326655,
+          "candidate_groups": 267584
+        },
+        "metrics": {
+          "n": 275339,
+          "fraud": 2113,
+          "TP": 2094,
+          "FP": 453,
+          "FN": 19,
+          "score": 100535
+        }
+      },
+      {
+        "outer": 2,
+        "choice": {
+          "threshold": 0.006842904025688767,
+          "threshold_window_utility": 100365,
+          "flags": 2423,
+          "delta_vs_always_normal": 309665,
+          "candidate_groups": 268500
+        },
+        "metrics": {
+          "n": 281759,
+          "fraud": 2264,
+          "TP": 2244,
+          "FP": 358,
+          "FN": 20,
+          "score": 108410
+        }
+      },
+      {
+        "outer": 3,
+        "choice": {
+          "threshold": 0.011852240189909935,
+          "threshold_window_utility": 105045,
+          "flags": 2426,
+          "delta_vs_always_normal": 323445,
+          "candidate_groups": 271843
+        },
+        "metrics": {
+          "n": 282240,
+          "fraud": 2129,
+          "TP": 2110,
+          "FP": 257,
+          "FN": 19,
+          "score": 102315
+        }
+      },
+      {
+        "outer": 4,
+        "choice": {
+          "threshold": 0.024625102058053017,
+          "threshold_window_utility": 87145,
+          "flags": 1995,
+          "delta_vs_always_normal": 269645,
+          "candidate_groups": 264215
+        },
+        "metrics": {
+          "n": 285655,
+          "fraud": 2225,
+          "TP": 2195,
+          "FP": 165,
+          "FN": 30,
+          "score": 105925
+        }
+      }
+    ],
+    "coverage_slices": {
+      "warmup": {
+        "n": 424556,
+        "fraud": 3445,
+        "TP": 3363,
+        "FP": 1143,
+        "FN": 82,
+        "score": 154235
+      },
+      "mature": {
+        "n": 978440,
+        "fraud": 7148,
+        "TP": 7127,
+        "FP": 378,
+        "FN": 21,
+        "score": 352360
+      }
+    },
+    "forward_gain": 0,
+    "coverage_gain": 0,
+    "forward_period_gains": [
+      0,
+      0,
+      0
+    ],
+    "early_Q3_gain": 0,
+    "mature_gain": 0,
+    "warmup_gain": 0,
+    "dominated": false
+  },
+  {
+    "branch": "hard_expert",
+    "forward": {
+      "n": 720005,
+      "fraud": 5269,
+      "TP": 5243,
+      "FP": 1039,
+      "FN": 26,
+      "score": 254355
+    },
+    "coverage": {
+      "n": 1402996,
+      "fraud": 10593,
+      "TP": 10451,
+      "FP": 1233,
+      "FN": 142,
+      "score": 502185
+    },
+    "forward_folds": [
+      {
+        "k": 2,
+        "choice": {
+          "threshold": 0.011046838015317917,
+          "threshold_window_utility": 70990,
+          "flags": 2878,
+          "delta_vs_always_normal": 251590,
+          "candidate_groups": 237395
+        },
+        "metrics": {
+          "n": 258435,
+          "fraud": 1879,
+          "TP": 1848,
+          "FP": 346,
+          "FN": 31,
+          "score": 87570
+        }
+      },
+      {
+        "k": 3,
+        "choice": {
+          "threshold": 0.011000679805874825,
+          "threshold_window_utility": 158690,
+          "flags": 5077,
+          "delta_vs_always_normal": 527190,
+          "candidate_groups": 484017
+        },
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "TP": 1886,
+          "FP": 641,
+          "FN": 11,
+          "score": 89995
+        }
+      },
+      {
+        "k": 4,
+        "choice": {
+          "threshold": 0.011000679805874825,
+          "threshold_window_utility": 248685,
+          "flags": 7604,
+          "delta_vs_always_normal": 806885,
+          "candidate_groups": 692714
+        },
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "TP": 1805,
+          "FP": 358,
+          "FN": 7,
+          "score": 87760
+        }
+      },
+      {
+        "k": 5,
+        "choice": {
+          "threshold": 0.01408330025151372,
+          "threshold_window_utility": 336730,
+          "flags": 9307,
+          "delta_vs_always_normal": 1076130,
+          "candidate_groups": 746778
+        },
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "TP": 1552,
+          "FP": 40,
+          "FN": 8,
+          "score": 76600
+        }
+      }
+    ],
+    "coverage_folds": [
+      {
+        "outer": 0,
+        "choice": {
+          "threshold": 0.017910138703882694,
+          "threshold_window_utility": 97790,
+          "flags": 2314,
+          "delta_vs_always_normal": 303390,
+          "candidate_groups": 225037
+        },
+        "metrics": {
+          "n": 278003,
+          "fraud": 1862,
+          "TP": 1838,
+          "FP": 314,
+          "FN": 24,
+          "score": 87930
+        }
+      },
+      {
+        "outer": 1,
+        "choice": {
+          "threshold": 0.021085034124553204,
+          "threshold_window_utility": 105290,
+          "flags": 2362,
+          "delta_vs_always_normal": 326090,
+          "candidate_groups": 239676
+        },
+        "metrics": {
+          "n": 275339,
+          "fraud": 2113,
+          "TP": 2089,
+          "FP": 209,
+          "FN": 24,
+          "score": 101005
+        }
+      },
+      {
+        "outer": 2,
+        "choice": {
+          "threshold": 0.01101531507447362,
+          "threshold_window_utility": 99800,
+          "flags": 2350,
+          "delta_vs_always_normal": 309100,
+          "candidate_groups": 237275
+        },
+        "metrics": {
+          "n": 281759,
+          "fraud": 2264,
+          "TP": 2235,
+          "FP": 316,
+          "FN": 29,
+          "score": 107270
+        }
+      },
+      {
+        "outer": 3,
+        "choice": {
+          "threshold": 0.014354666694998741,
+          "threshold_window_utility": 104355,
+          "flags": 2440,
+          "delta_vs_always_normal": 322755,
+          "candidate_groups": 224957
+        },
+        "metrics": {
+          "n": 282240,
+          "fraud": 2129,
+          "TP": 2101,
+          "FP": 237,
+          "FN": 28,
+          "score": 101065
+        }
+      },
+      {
+        "outer": 4,
+        "choice": {
+          "threshold": 0.032916564494371414,
+          "threshold_window_utility": 86405,
+          "flags": 1957,
+          "delta_vs_always_normal": 268905,
+          "candidate_groups": 232123
+        },
+        "metrics": {
+          "n": 285655,
+          "fraud": 2225,
+          "TP": 2188,
+          "FP": 157,
+          "FN": 37,
+          "score": 104915
+        }
+      }
+    ],
+    "coverage_slices": {
+      "warmup": {
+        "n": 424556,
+        "fraud": 3445,
+        "TP": 3336,
+        "FP": 682,
+        "FN": 109,
+        "score": 152490
+      },
+      "mature": {
+        "n": 978440,
+        "fraud": 7148,
+        "TP": 7115,
+        "FP": 551,
+        "FN": 33,
+        "score": 349695
+      }
+    },
+    "forward_gain": -6840,
+    "coverage_gain": -4410,
+    "forward_period_gains": [
+      -3815,
+      -2050,
+      -975
+    ],
+    "early_Q3_gain": -1900,
+    "mature_gain": -2665,
+    "warmup_gain": -1745,
+    "dominated": true
+  },
+  {
+    "branch": "support_shrink",
+    "forward": {
+      "n": 720005,
+      "fraud": 5269,
+      "TP": 5255,
+      "FP": 252,
+      "FN": 14,
+      "score": 260090
+    },
+    "coverage": {
+      "n": 1402996,
+      "fraud": 10593,
+      "TP": 10474,
+      "FP": 1266,
+      "FN": 119,
+      "score": 505470
+    },
+    "forward_folds": [
+      {
+        "k": 2,
+        "choice": {
+          "threshold": 0.010536356972242242,
+          "threshold_window_utility": 74815,
+          "flags": 2764,
+          "delta_vs_always_normal": 255415,
+          "candidate_groups": 234851
+        },
+        "metrics": {
+          "n": 258435,
+          "fraud": 1879,
+          "TP": 1862,
+          "FP": 359,
+          "FN": 17,
+          "score": 89605
+        }
+      },
+      {
+        "k": 3,
+        "choice": {
+          "threshold": 0.010536356972242242,
+          "threshold_window_utility": 164420,
+          "flags": 4985,
+          "delta_vs_always_normal": 532920,
+          "candidate_groups": 476662
+        },
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "TP": 1889,
+          "FP": 168,
+          "FN": 8,
+          "score": 92810
+        }
+      },
+      {
+        "k": 4,
+        "choice": {
+          "threshold": 0.01181740958780849,
+          "threshold_window_utility": 257295,
+          "flags": 6905,
+          "delta_vs_always_normal": 815495,
+          "candidate_groups": 706935
+        },
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "TP": 1809,
+          "FP": 48,
+          "FN": 3,
+          "score": 89910
+        }
+      },
+      {
+        "k": 5,
+        "choice": {
+          "threshold": 0.01181740958780849,
+          "threshold_window_utility": 347205,
+          "flags": 8762,
+          "delta_vs_always_normal": 1086605,
+          "candidate_groups": 789430
+        },
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "TP": 1557,
+          "FP": 36,
+          "FN": 3,
+          "score": 77370
+        }
+      }
+    ],
+    "coverage_folds": [
+      {
+        "outer": 0,
+        "choice": {
+          "threshold": 0.022964929110698726,
+          "threshold_window_utility": 98925,
+          "flags": 2242,
+          "delta_vs_always_normal": 304525,
+          "candidate_groups": 169568
+        },
+        "metrics": {
+          "n": 278003,
+          "fraud": 1862,
+          "TP": 1839,
+          "FP": 191,
+          "FN": 23,
+          "score": 88695
+        }
+      },
+      {
+        "outer": 1,
+        "choice": {
+          "threshold": 0.007543476574425198,
+          "threshold_window_utility": 106135,
+          "flags": 2503,
+          "delta_vs_always_normal": 326935,
+          "candidate_groups": 176641
+        },
+        "metrics": {
+          "n": 275339,
+          "fraud": 2113,
+          "TP": 2095,
+          "FP": 317,
+          "FN": 18,
+          "score": 101365
+        }
+      },
+      {
+        "outer": 2,
+        "choice": {
+          "threshold": 0.010720809324839004,
+          "threshold_window_utility": 100525,
+          "flags": 2298,
+          "delta_vs_always_normal": 309825,
+          "candidate_groups": 185606
+        },
+        "metrics": {
+          "n": 281759,
+          "fraud": 2264,
+          "TP": 2238,
+          "FP": 258,
+          "FN": 26,
+          "score": 108010
+        }
+      },
+      {
+        "outer": 3,
+        "choice": {
+          "threshold": 0.006433005564354251,
+          "threshold_window_utility": 105015,
+          "flags": 2525,
+          "delta_vs_always_normal": 323415,
+          "candidate_groups": 184378
+        },
+        "metrics": {
+          "n": 282240,
+          "fraud": 2129,
+          "TP": 2107,
+          "FP": 325,
+          "FN": 22,
+          "score": 101525
+        }
+      },
+      {
+        "outer": 4,
+        "choice": {
+          "threshold": 0.01833162374688075,
+          "threshold_window_utility": 87050,
+          "flags": 1983,
+          "delta_vs_always_normal": 269550,
+          "candidate_groups": 179123
+        },
+        "metrics": {
+          "n": 285655,
+          "fraud": 2225,
+          "TP": 2195,
+          "FP": 175,
+          "FN": 30,
+          "score": 105875
+        }
+      }
+    ],
+    "coverage_slices": {
+      "warmup": {
+        "n": 424556,
+        "fraud": 3445,
+        "TP": 3347,
+        "FP": 784,
+        "FN": 98,
+        "score": 153630
+      },
+      "mature": {
+        "n": 978440,
+        "fraud": 7148,
+        "TP": 7127,
+        "FP": 482,
+        "FN": 21,
+        "score": 351840
+      }
+    },
+    "forward_gain": -1105,
+    "coverage_gain": -1125,
+    "forward_period_gains": [
+      -1000,
+      100,
+      -205
+    ],
+    "early_Q3_gain": 135,
+    "mature_gain": -520,
+    "warmup_gain": -605,
+    "dominated": true
+  }
+]

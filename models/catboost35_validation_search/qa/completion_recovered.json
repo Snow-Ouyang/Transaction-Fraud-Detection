@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "recovery_reason": "Original finish expected absent timestamps/inference in 6 externally reused records; no fits retrained.",
+  "actual_new_fits": 59,
+  "actual_reused_fits": 6,
+  "source_failure_preserved": true
+}

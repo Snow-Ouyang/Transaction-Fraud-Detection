@@ -1,0 +1,16 @@
+{
+  "research_winner": "recent6",
+  "score": 261345,
+  "gain": 150,
+  "stage2": {
+    "id": "lambda5",
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "learning_rate": 0.05
+  },
+  "public_champion": 151190,
+  "production_adoption": false,
+  "interpretation": "Local +150 is one net recovered fraud, concentrated in March2025; no evidence yet of broader temporal robustness. Retain public151190 champion."
+}

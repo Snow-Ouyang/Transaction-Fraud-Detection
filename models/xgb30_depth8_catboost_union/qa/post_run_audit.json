@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "new_fits": 5,
+  "reused_depth8_fits": 5,
+  "union_added": 44,
+  "union_features": 74,
+  "source_hashes_and_candidate_set": true,
+  "fit_only_vocab": true,
+  "native_parameters_ID_probability_hashes": true,
+  "thresholds_and_metrics_recomputed": true,
+  "no_test": true
+}

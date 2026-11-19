@@ -1,0 +1,183 @@
+{
+  "created_utc": "2026-10-24T03:33:10.214109+00:00",
+  "reason": "WinError5 during child mkdir; precise source of denial unproven. Sequential precreation/write probes avoid concurrent parent creation.",
+  "all48_output_directories_write_probed": true,
+  "completed_folds_retained": [
+    {
+      "run_id": "catboost__d6__n400",
+      "fold": 0,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block0\\result.json": "9428c767aa7ac157cc18bf5bdc0a4c52346665886dc652212be905a14e9e87c0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block0\\scores.npz": "549accf4776ec41f3ef3377268785b4fdffd076a0b2544c46ef9bfef665c8bb5",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block0\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block0\\native_parameters.json": "7b06cdbdb46c91f52d1e5f17a70768b1b48dd7be727fa37b2aedeafb34ae375e"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n400",
+      "fold": 1,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block1\\result.json": "d64d2ea7fe209414a4c0310917d973a58b8bac835f00ff6c925e58d18cfd51d0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block1\\scores.npz": "8d01de3e7004e9dfcd28cebdd8e9c66140add9740c725752adbdd290e5e1cb98",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block1\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block1\\native_parameters.json": "7b06cdbdb46c91f52d1e5f17a70768b1b48dd7be727fa37b2aedeafb34ae375e"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n400",
+      "fold": 2,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block2\\result.json": "3b13631ccacda5ac5796887913ec08b0aa2d17ab78144d85a5eeb3692692788e",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block2\\scores.npz": "1d555186c96322177b175881a4a756b363664103c832f38d7c780f61844c52aa",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block2\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block2\\native_parameters.json": "7b06cdbdb46c91f52d1e5f17a70768b1b48dd7be727fa37b2aedeafb34ae375e"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n400",
+      "fold": 3,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block3\\result.json": "a572a6e21b11599bf49ecd30e74652de808408d9b40cf73f1979e1aecbe78b06",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block3\\scores.npz": "a0b5b14d1e3b0cd1f1ba526e511be4148f1b24649270e408edf1a0c7e33d41ab",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block3\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block3\\native_parameters.json": "7b06cdbdb46c91f52d1e5f17a70768b1b48dd7be727fa37b2aedeafb34ae375e"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n400",
+      "fold": 4,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block4\\result.json": "66a8e9c610be032e4653458e38a0c8dbbd0d5d82b3dfec77ba52b802c92fc329",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block4\\scores.npz": "c6d7f1336dc89bdf7d8bb3dcf91a208a6b5710120327bb13b90e305de6bb04a9",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block4\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block4\\native_parameters.json": "7b06cdbdb46c91f52d1e5f17a70768b1b48dd7be727fa37b2aedeafb34ae375e"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n400",
+      "fold": 5,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block5\\result.json": "6f23f739f1fae6436b5fb73e5ca07e7a376c1072317c5fbbc1d2fb7e9fb78163",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block5\\scores.npz": "a0801b3f082e25836ff7683ec9fe91183dc1e10e2fcab8fd46fe89adc95354c1",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block5\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n400\\block5\\native_parameters.json": "7b06cdbdb46c91f52d1e5f17a70768b1b48dd7be727fa37b2aedeafb34ae375e"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n800",
+      "fold": 0,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block0\\result.json": "138c898590f26d672af7c19c181707778afd79dc11a0ee0e8666013d72296604",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block0\\scores.npz": "f865fc8b4b1473c56f8030a46095b16fb24fea80ab65842f23acadfd5e372a18",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block0\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block0\\native_parameters.json": "811844f82cb8eeae75af24b34880c5f8420ad00b04e71bda0cbf087952de5171"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n800",
+      "fold": 1,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block1\\result.json": "7c0a97b63d446de684bc597b878f15dbdcec46ab1f5b8a47bb2d9e7aaabe6ce8",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block1\\scores.npz": "e5ae25cbc59dd0d872557a2c2cc0d02cec14f925c9b91b7df2eadfc127701d09",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block1\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block1\\native_parameters.json": "811844f82cb8eeae75af24b34880c5f8420ad00b04e71bda0cbf087952de5171"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n800",
+      "fold": 2,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block2\\result.json": "5b807595c05e7072f8ff3f60914030425a8139ddf15b81e0e15d7d950aebdaa4",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block2\\scores.npz": "189a0aabb3f1ca1a6d6af84d4101a5581f66885ed2122c238b390d60ffe34fe3",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block2\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block2\\native_parameters.json": "811844f82cb8eeae75af24b34880c5f8420ad00b04e71bda0cbf087952de5171"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n800",
+      "fold": 3,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block3\\result.json": "385bab08c7b3abe2c7ac164dbefb09d8c32228f051a809689cfa024c9d48bc3e",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block3\\scores.npz": "a64f6ebfae3351309953fb220ea2dddb87d0ac6a6062f9f49af7c1d1fb0662db",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block3\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block3\\native_parameters.json": "811844f82cb8eeae75af24b34880c5f8420ad00b04e71bda0cbf087952de5171"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n800",
+      "fold": 4,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block4\\result.json": "b1fa021167318b7c050824679e6025f90594c57ce4ea6f69307ee69940a45ff9",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block4\\scores.npz": "0193fd3e94bf6e43a9b69fd6300c2705490e11db87508f3444118ec6bdcd5b12",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block4\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block4\\native_parameters.json": "811844f82cb8eeae75af24b34880c5f8420ad00b04e71bda0cbf087952de5171"
+      }
+    },
+    {
+      "run_id": "catboost__d6__n800",
+      "fold": 5,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block5\\result.json": "e9ccbaaf3bfe8b153c985d3270967f420af10686e395690c6411d9ca277bed27",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block5\\scores.npz": "a346f486314379b4a15f1424624a61fc6d8d4c4084fef3e18d0b156e8822cd4c",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block5\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d6__n800\\block5\\native_parameters.json": "811844f82cb8eeae75af24b34880c5f8420ad00b04e71bda0cbf087952de5171"
+      }
+    },
+    {
+      "run_id": "catboost__d8__n400",
+      "fold": 0,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block0\\result.json": "ed7e0b709e2fe5f81f3cadc8b868b02fa8b7871dd17da6d5041c48bf31b773ec",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block0\\scores.npz": "3458c704ac249a3982fdd231f738ed87e9cb0fae609be45da1cbe78a82632420",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block0\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block0\\native_parameters.json": "88c448b6fd8cbbe2afb67cb9f95f46ec57d73be428c7dc34557af491f409345b"
+      }
+    },
+    {
+      "run_id": "catboost__d8__n400",
+      "fold": 1,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block1\\result.json": "c9f864178bec67e4a3155ef6a00985f054069ff6d3c9b0f8d912aa8a97f8ec31",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block1\\scores.npz": "aca7fc6a855ac35d6d401cbc069467a6df8c9473e84d643a3d9f3f4db4102b99",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block1\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block1\\native_parameters.json": "88c448b6fd8cbbe2afb67cb9f95f46ec57d73be428c7dc34557af491f409345b"
+      }
+    },
+    {
+      "run_id": "catboost__d8__n400",
+      "fold": 2,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block2\\result.json": "aa093735f43ee3148bf383d04b456f3e77035e1293604967e3b7db100d433570",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block2\\scores.npz": "1fd6dfc680a379af626665bb43f758fc9bbf7afb15843edfaa9dbda150b0e04e",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block2\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block2\\native_parameters.json": "88c448b6fd8cbbe2afb67cb9f95f46ec57d73be428c7dc34557af491f409345b"
+      }
+    },
+    {
+      "run_id": "catboost__d8__n400",
+      "fold": 3,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block3\\result.json": "5af7ee6343c52a84b8f9c04d6413390705f1f33cff4f46b0c1e47c6238b5686e",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block3\\scores.npz": "b7b7f628761ab37fd5ee0eb0bb4c1208f61011467da20415ad1ed60d0d4500f0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block3\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block3\\native_parameters.json": "88c448b6fd8cbbe2afb67cb9f95f46ec57d73be428c7dc34557af491f409345b"
+      }
+    },
+    {
+      "run_id": "catboost__d8__n400",
+      "fold": 4,
+      "hashes": {
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block4\\result.json": "2133fa7162fde9b623cf9637785e0c7a8659017978f434eaa5701b1a181159c3",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block4\\scores.npz": "d96c755b7f46be2c69c8bb48a7d8200a366b05cca2e4a44a2d56e56099fa0938",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block4\\schema.json": "1878618bf23c7b45fa3907a0701c00866a999d15bba6e4d81397e48c20eeabe0",
+        "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_lightweight\\runs\\catboost__d8__n400\\block4\\native_parameters.json": "88c448b6fd8cbbe2afb67cb9f95f46ec57d73be428c7dc34557af491f409345b"
+      }
+    }
+  ],
+  "remaining_fits": 31,
+  "original_failure_sha256": "365dae559d836e5b47a250fb5a2ed5e7044afee57fe3e7a0459697a2801b04be",
+  "frozen_runner_sha256": "4d136837a85e92517d8647ab6f04c6f0ce8a4f5bb903f61b738639f908a42b6d",
+  "frozen_protocol_sha256": "3b0f602ff8b514b9ba7468277b08cc583ffbe5f9ac7f146ec1b6f830bb4b9d45",
+  "recovery_script_sha256": "246009767a756846b34d3db3347e652f3269a9a210e39552f370ce9e5ae27ff2",
+  "model_parameters_features_and_algorithms_unchanged": true
+}

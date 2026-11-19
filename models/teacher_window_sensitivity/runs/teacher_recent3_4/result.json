@@ -1,0 +1,33 @@
+{
+  "stage": "teacher",
+  "name": "recent3",
+  "k": 4,
+  "fit_n": 296575,
+  "fit_seconds": 21.60273390000293,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 10,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "6dc0f3e85868b961f7417662cb7251a8a6b64c5d4df6a15efc952e8baf1d695e",
+  "schema_sha256": "a6bf96b4dfb3537385d4e2bc79478cc2761c5b6c6923fd663c8e8699db4364fd",
+  "native_sha256": "576ba90236bd9e5788dd754798dd2015240e5823ac8592034321dfa2ece0082e"
+}

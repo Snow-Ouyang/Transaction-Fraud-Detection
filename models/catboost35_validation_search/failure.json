@@ -1,0 +1,5 @@
+{
+  "time_utc": "2026-10-27T17:15:47.166255+00:00",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost35_validation_search\\run_search.py\", line 228, in main\n    train(selected['jobs'],'fixed35 selected-policy parameter comparison');finish(selected)\n                                                                           ~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost35_validation_search\\run_search.py\", line 199, in finish\n    training_seconds=record['training_seconds'],inference_seconds=record['inference_seconds'],started_utc=record['started_utc'],ended_utc=record['ended_utc']))\n                                                                                                          ~~~~~~^^^^^^^^^^^^^^^\nKeyError: 'started_utc'\n",
+  "successful_fits_preserved": true
+}

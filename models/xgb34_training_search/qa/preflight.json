@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "inputs": 34,
+  "source_public_score": 145080,
+  "policies": 5,
+  "outer_blocks": [
+    "2024Oct-Dec",
+    "2025Jan-Mar",
+    "2025Apr-Jun"
+  ],
+  "phase1_unique_fits": 35,
+  "reused_fits": 1,
+  "phase1_new_fits": 34,
+  "maximum_additional_param_fits": 168,
+  "max_all_new_fits": 202,
+  "fit_score_disjoint": true,
+  "no_future_outer_fit_or_threshold_labels": true,
+  "no_official_test_access": true,
+  "random_folds_restricted_to_available_past": true
+}

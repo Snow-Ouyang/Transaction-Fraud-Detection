@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "new_fits": 9,
+  "comparisons": 8,
+  "independent_qa_passed": true,
+  "numerical_winner": "recent12+exact",
+  "winner_local_score": 260760,
+  "winner_gain": 5,
+  "production_unchanged": true,
+  "production_local_score": 260755,
+  "public_user_reported": 150945,
+  "no_new_public_score": true
+}

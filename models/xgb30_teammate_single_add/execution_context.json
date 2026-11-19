@@ -1,0 +1,14 @@
+{
+  "status": "complete; independent audit passed",
+  "session_id": 50167,
+  "baseline_score": 260755,
+  "public_score_user_reported": 150945,
+  "features": 30,
+  "candidates": 48,
+  "new_fits": 240,
+  "baseline_reused_fits": 5,
+  "workers": 1,
+  "threads": 4,
+  "competing_catboost_session": 89011,
+  "post_run_audit_passed": true
+}

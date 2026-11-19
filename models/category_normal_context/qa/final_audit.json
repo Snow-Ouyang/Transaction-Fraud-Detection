@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "new_fits": 20,
+  "reused_baseline_fits": 5,
+  "supervised_encoding_independent_rows": 46,
+  "sequence_feature_independent_records": 60,
+  "threshold_curves": 20,
+  "baseline_retained": true,
+  "source_sha256": "417aa6cdfb87342464e031b262b36b64ea65ad3678cb13e621ab1bba4aff364e",
+  "report_sha256": "88506b584fc3b8956845feebfabcc630752eee6115a3c307c9ddac0c5c838b2b"
+}

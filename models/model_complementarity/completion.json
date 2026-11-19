@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "scope": "prediction differences only",
+  "qa_passed": true,
+  "new_fits": 5
+}

@@ -1,0 +1,17 @@
+{
+  "status": "complete; QA passed",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/correlation_joint_prune/run_joint.py",
+  "workers": 6,
+  "threads_per_fit": 4,
+  "joint_configurations": 2,
+  "new_fits": 12,
+  "original_baseline_fits_reused": 12,
+  "progress": "models/correlation_joint_prune/progress.json",
+  "log": "models/correlation_joint_prune/execution.log",
+  "final_qa": "models/correlation_joint_prune/qa/completion.json",
+  "all_single_drop_experiments_interrupted": true,
+  "do_not_duplicate": true,
+  "no_kaggle_or_push": true,
+  "session_id": 39618,
+  "completed_utc": "2026-10-25T01:47:34.554050+00:00"
+}

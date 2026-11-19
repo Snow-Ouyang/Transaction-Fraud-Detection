@@ -1,0 +1,83 @@
+{
+  "status": "complete",
+  "files": [
+    {
+      "path": "runs\\r000_add00__prefix1\\scores.npz",
+      "bytes": 1383635,
+      "sha256": "2fc13169624b04f754775e210dbe150ef57c7400fcc39b8ceec57fc750f9f66a"
+    },
+    {
+      "path": "runs\\r000_add00__prefix2\\scores.npz",
+      "bytes": 1474313,
+      "sha256": "5909306ebef81bf9a4b8429067a2779658c1214d37ce1c3ab3a2ccf7d0b7af86"
+    },
+    {
+      "path": "runs\\r000_add00__prefix3\\scores.npz",
+      "bytes": 1680534,
+      "sha256": "4ec993260eda5b6696cd06e0d420ca0a1c893814ac774a8e0efb12a096bb9fb0"
+    },
+    {
+      "path": "runs\\r000_add00__prefix4\\scores.npz",
+      "bytes": 1029950,
+      "sha256": "1f5cf886f43507a54c3ba0b0307dba8010da1c6744eb9f4301d2a58b9f564581"
+    },
+    {
+      "path": "runs\\r000_add00__prefix5\\scores.npz",
+      "bytes": 1366532,
+      "sha256": "34e1d10949f958f332ac59bb9f9f27fa5195955fc24257a2332cd90a627844dd"
+    },
+    {
+      "path": "runs\\r000_add01__prefix1\\scores.npz",
+      "bytes": 1384378,
+      "sha256": "f06bbb15360a42036cd5e8598fdbb6fc22404de93087894dd343535056720046"
+    },
+    {
+      "path": "runs\\r000_add01__prefix2\\scores.npz",
+      "bytes": 1475796,
+      "sha256": "827308c07117643b1139e751fb2693b601e629395b0a7d54da83725e454941ad"
+    },
+    {
+      "path": "runs\\r000_add01__prefix3\\scores.npz",
+      "bytes": 1679598,
+      "sha256": "9f156cf425416941034004ba8f0c2795483d39855e050dece1820b6d9ef69540"
+    },
+    {
+      "path": "runs\\r000_add01__prefix4\\scores.npz",
+      "bytes": 1029200,
+      "sha256": "e34b757cebc0a69e55f30d8e6d15d4202cf8118a6429552875e8718b77b6ae8f"
+    },
+    {
+      "path": "runs\\r000_add01__prefix5\\scores.npz",
+      "bytes": 1366492,
+      "sha256": "17878d21f4e47b4783813b53c76c074c2b9d8ebafb578356fcc7053c0d6b5c23"
+    },
+    {
+      "path": "runs\\r000_add02__prefix1\\scores.npz",
+      "bytes": 1384192,
+      "sha256": "24e2eaeed93a0ad18f4273e013e4ca9a1378717350c4508e5b5cc0291a7e3ae1"
+    },
+    {
+      "path": "runs\\r000_add02__prefix2\\scores.npz",
+      "bytes": 1473571,
+      "sha256": "84810495d16abc0cf262449153b816d190f6bd8ec7a972c1a2e919a038eed759"
+    },
+    {
+      "path": "runs\\r000_add02__prefix3\\scores.npz",
+      "bytes": 1682319,
+      "sha256": "47c94032d9b116b4bb448a0db08a00a0ee3ea295b4affd43f9a4a3bdf5d7f50b"
+    },
+    {
+      "path": "runs\\r000_add02__prefix4\\scores.npz",
+      "bytes": 1029570,
+      "sha256": "4473a7d2709d4826079c93347f0d250368e940fde4e09cc2ba50a3ae26c734c6"
+    },
+    {
+      "path": "runs\\r000_add02__prefix5\\scores.npz",
+      "bytes": 1366073,
+      "sha256": "12052a47031b44bd90418d22a73dc3850fd1b1db7e67184d16054a9d96223acd"
+    }
+  ],
+  "source_baseline_untouched": true,
+  "note": "Full replay of the pre-cleanup audit requires rebuilding deleted candidate probabilities; existing QA is historical.",
+  "deleted_bytes": 20806153
+}

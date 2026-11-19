@@ -1,0 +1,26 @@
+{
+  "all_passed": true,
+  "family": "sq",
+  "hashes": {
+    "sq_category_js5_vs20": "0b9f1f3c58261da3b0d2f6fc23f90540a07e98c9af56f436d1da6cbfc82d2152"
+  },
+  "historical_NPY_exact": true,
+  "real_reference_IDs": [
+    0,
+    1,
+    11458,
+    11459,
+    16456,
+    16457,
+    205965,
+    237065,
+    583210,
+    730619,
+    1119810,
+    1402995
+  ],
+  "mature_prefix_rows": [
+    1087035,
+    1315218
+  ]
+}

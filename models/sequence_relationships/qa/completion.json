@@ -1,0 +1,8 @@
+{
+  "all_passed": true,
+  "new_fits": 20,
+  "reused_fits": 5,
+  "threshold_curves": 20,
+  "baseline32_exact": true,
+  "source_hashes": true
+}

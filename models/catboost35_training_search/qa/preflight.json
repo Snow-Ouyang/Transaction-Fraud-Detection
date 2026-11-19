@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "inputs": 35,
+  "baseline_score": 259850,
+  "new_fits": 39,
+  "fit_only_vocab": true,
+  "prior_only": true,
+  "no_test": true
+}

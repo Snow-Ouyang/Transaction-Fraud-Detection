@@ -1,0 +1,36 @@
+{
+  "rows": 469843,
+  "xgb_flags": 12629,
+  "peer_flags": 13360,
+  "disagreements": 3419,
+  "disagreement_rate": 0.007276898878987236,
+  "cells": [
+    {
+      "xgb_flag": false,
+      "peer_flag": false,
+      "n": 455139
+    },
+    {
+      "xgb_flag": false,
+      "peer_flag": true,
+      "n": 2075
+    },
+    {
+      "xgb_flag": true,
+      "peer_flag": false,
+      "n": 1344
+    },
+    {
+      "xgb_flag": true,
+      "peer_flag": true,
+      "n": 11285
+    }
+  ],
+  "xgb_path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\outputs\\submission_xgb30_context_forward_20261026\\xgboost\\submission_xgboost30_context_forward_ready.csv",
+  "peer_path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\outputs\\submission_teammate46_20261029\\submission_teammate46.csv",
+  "xgb_sha256": "a1b561e11cdcf0567e7b5699c9b4c154fd6ebb722b7a24de4f4c52f4ff359858",
+  "peer_sha256": "a7688f5813faa706dd1712a1b2b1a2d0cc138964b0cb3d240f35e01b20b89f99",
+  "labels_available": false,
+  "limitations": "Saved production pipelines have different threshold selection policies: XGB forward vs peer six-block OOF. This compares actual saved decisions; no error/recall/FPR or causal model attribution can be inferred.",
+  "no_new_inference_or_blend": true
+}

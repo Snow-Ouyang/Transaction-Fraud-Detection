@@ -1,0 +1,23 @@
+{
+  "authorization": "User explicitly asks continue autonomous feature design anditeration with independent single-add validation;retaincurrent30 andprior>=200/.95 criteria.",
+  "initial_features": 30,
+  "initial_local_score": 260755,
+  "public_user_reported_score": 150945,
+  "minimum_gain": 200,
+  "correlation_threshold": 0.95,
+  "workers": 6,
+  "threads": 4,
+  "budget_start_utc": "2026-10-26T15:24:06.789825+00:00",
+  "dispatch_deadline_utc": "2026-10-26T21:24:06.789825+00:00",
+  "hard_training_deadline_utc": "2026-10-26T22:04:06.789825+00:00",
+  "budget_note": "Bounded two-batch experiment;stop early onexhaustion;budget stop never calledconvergence;final audit may follow training.",
+  "batches": 2,
+  "candidate_counts": [
+    48,
+    18
+  ],
+  "selection": "Highestgain>=200 once per complete round;rescreen andrefit allremaining eligible;no mechanical union",
+  "no_official_test": true,
+  "no_submission": true,
+  "no_hyperparameters": true
+}

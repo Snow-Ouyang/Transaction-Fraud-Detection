@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 109,
+  "unchanged32": true,
+  "no_new_features": true,
+  "fit_only_routing_support": true,
+  "previous_negative_raw_category_not_repeated": true,
+  "total_expert_fit_rows": 7439260
+}

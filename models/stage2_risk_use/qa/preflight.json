@@ -1,0 +1,6 @@
+{
+  "all_passed": true,
+  "new_fits": 18,
+  "current_score_strictly_forward": true,
+  "baseline_stage2_lambda": 5
+}

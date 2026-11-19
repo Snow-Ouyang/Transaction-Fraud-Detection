@@ -1,0 +1,11 @@
+{
+  "status": "superseded_by_user_new_backward_rule",
+  "do_not_duplicate": true,
+  "controller_session_id": 24400,
+  "completed_feature_session_id": 72965,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/catboost40_revisit/run_pipeline.py",
+  "followup_automation_id": "catboost40-xgb",
+  "do_not_restart": true,
+  "successful_fits_preserved": 14,
+  "automatic_addition_cancelled": true
+}

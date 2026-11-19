@@ -1,0 +1,752 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "weekday",
+    "merchant",
+    "job",
+    "city",
+    "zip",
+    "gender",
+    "state"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "folds": [
+    {
+      "name": "D1",
+      "fit_end": "2024-10-01",
+      "threshold_end": "2024-11-01",
+      "dev_start": "2024-11-01",
+      "dev_end": "2025-01-01"
+    },
+    {
+      "name": "D2",
+      "fit_end": "2025-01-01",
+      "threshold_end": "2025-02-01",
+      "dev_start": "2025-02-01",
+      "dev_end": "2025-04-01"
+    },
+    {
+      "name": "D3",
+      "fit_end": "2025-04-01",
+      "threshold_end": "2025-05-01",
+      "dev_start": "2025-05-01",
+      "dev_end": "2025-06-01"
+    }
+  ],
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "experiment": "v8_raw_third_tier",
+  "workers": 4,
+  "primary": "Equal-window mean absolute score/10000. Pooled total leader locked separately.",
+  "selection": "Rank baseline, every predeclared branch and conditional union by mean score, worst window, fewer inputs, run id. Report all gains; no auxiliary-metric veto.",
+  "stability": "Display mean-positive and >=2/3 positive-window flag; not a hidden selection gate.",
+  "raw_only": "Only seven literal original CSV fields. No distance/log/binning/normalization/crosses/new histories or target encoding. Native categorical adapters unchanged.",
+  "fixed": "Exact selected CBT01 and XGT02 numeric hyperparameters, existing feature order, seed and windows unchanged. No new parameter tuning.",
+  "thresholds": "Exact score optimum only on preceding calibration window; equal utility fewer flags.",
+  "union_rule": "After all 14 initial branches: per family union only the mean-positive groups among five disjoint natural groups, if at least two groups. Deduplicate against the seven initial sets. At most one new union per family; no iterative subsets.",
+  "june": "Previously observed diagnosis. All mean/pooled choices locked before any new June predictions. No reselection.",
+  "official_test": "Never loaded/scored/submitted; no GitHub push.",
+  "output": "Markdown/JSON and necessary local machine artifacts only.",
+  "raw_fields": [
+    "gender",
+    "state",
+    "city_pop",
+    "lat",
+    "long",
+    "merch_lat",
+    "merch_long"
+  ],
+  "groups": [
+    {
+      "id": "gender",
+      "add": [
+        "gender"
+      ]
+    },
+    {
+      "id": "state",
+      "add": [
+        "state"
+      ]
+    },
+    {
+      "id": "population",
+      "add": [
+        "city_pop"
+      ]
+    },
+    {
+      "id": "customer_coordinates",
+      "add": [
+        "lat",
+        "long"
+      ]
+    },
+    {
+      "id": "merchant_coordinates",
+      "add": [
+        "merch_lat",
+        "merch_long"
+      ]
+    },
+    {
+      "id": "all_coordinates",
+      "add": [
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ]
+    },
+    {
+      "id": "all_raw",
+      "add": [
+        "gender",
+        "state",
+        "city_pop",
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ]
+    }
+  ],
+  "union_source_groups": [
+    "gender",
+    "state",
+    "population",
+    "customer_coordinates",
+    "merchant_coordinates"
+  ],
+  "baselines": {
+    "catboost": {
+      "folder": "models/parameter_retuning/runs/CBT01",
+      "run_id": "CBT01",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "tag": "CBR"
+    },
+    "xgboost": {
+      "folder": "models/parameter_retuning/runs/XGT02",
+      "run_id": "XGT02",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "tag": "XGR"
+    }
+  },
+  "jobs": [
+    {
+      "run_id": "CBR__gender",
+      "family": "catboost",
+      "group": "gender",
+      "added": [
+        "gender"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "gender"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBR__state",
+      "family": "catboost",
+      "group": "state",
+      "added": [
+        "state"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "state"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBR__population",
+      "family": "catboost",
+      "group": "population",
+      "added": [
+        "city_pop"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "city_pop"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBR__customer_coordinates",
+      "family": "catboost",
+      "group": "customer_coordinates",
+      "added": [
+        "lat",
+        "long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "lat",
+        "long"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBR__merchant_coordinates",
+      "family": "catboost",
+      "group": "merchant_coordinates",
+      "added": [
+        "merch_lat",
+        "merch_long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "merch_lat",
+        "merch_long"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBR__all_coordinates",
+      "family": "catboost",
+      "group": "all_coordinates",
+      "added": [
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBR__all_raw",
+      "family": "catboost",
+      "group": "all_raw",
+      "added": [
+        "gender",
+        "state",
+        "city_pop",
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "gender",
+        "state",
+        "city_pop",
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGR__gender",
+      "family": "xgboost",
+      "group": "gender",
+      "added": [
+        "gender"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "gender"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGR__state",
+      "family": "xgboost",
+      "group": "state",
+      "added": [
+        "state"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "state"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGR__population",
+      "family": "xgboost",
+      "group": "population",
+      "added": [
+        "city_pop"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "city_pop"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGR__customer_coordinates",
+      "family": "xgboost",
+      "group": "customer_coordinates",
+      "added": [
+        "lat",
+        "long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "lat",
+        "long"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGR__merchant_coordinates",
+      "family": "xgboost",
+      "group": "merchant_coordinates",
+      "added": [
+        "merch_lat",
+        "merch_long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "merch_lat",
+        "merch_long"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGR__all_coordinates",
+      "family": "xgboost",
+      "group": "all_coordinates",
+      "added": [
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGR__all_raw",
+      "family": "xgboost",
+      "group": "all_raw",
+      "added": [
+        "gender",
+        "state",
+        "city_pop",
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "gender",
+        "state",
+        "city_pop",
+        "lat",
+        "long",
+        "merch_lat",
+        "merch_long"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    }
+  ]
+}

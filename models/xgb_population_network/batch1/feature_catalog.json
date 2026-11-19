@@ -1,0 +1,807 @@
+{
+  "declared": [
+    {
+      "name": "pn1_merchant_1d_log_unique_customers",
+      "context": "merchant",
+      "days": 1,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_merchant_1d_customer_hhi",
+      "context": "merchant",
+      "days": 1,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_merchant_1d_first_visit_fraction",
+      "context": "merchant",
+      "days": 1,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_merchant_1d_current_customer_share",
+      "context": "merchant",
+      "days": 1,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_merchant_1d_transactions_per_customer",
+      "context": "merchant",
+      "days": 1,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_merchant_7d_log_unique_customers",
+      "context": "merchant",
+      "days": 7,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_merchant_7d_customer_hhi",
+      "context": "merchant",
+      "days": 7,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_merchant_7d_first_visit_fraction",
+      "context": "merchant",
+      "days": 7,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_merchant_7d_current_customer_share",
+      "context": "merchant",
+      "days": 7,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_merchant_7d_transactions_per_customer",
+      "context": "merchant",
+      "days": 7,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_category_1d_log_unique_customers",
+      "context": "category",
+      "days": 1,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_category_1d_customer_hhi",
+      "context": "category",
+      "days": 1,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_category_1d_first_visit_fraction",
+      "context": "category",
+      "days": 1,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_category_1d_current_customer_share",
+      "context": "category",
+      "days": 1,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_category_1d_transactions_per_customer",
+      "context": "category",
+      "days": 1,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_category_7d_log_unique_customers",
+      "context": "category",
+      "days": 7,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_category_7d_customer_hhi",
+      "context": "category",
+      "days": 7,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_category_7d_first_visit_fraction",
+      "context": "category",
+      "days": 7,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_category_7d_current_customer_share",
+      "context": "category",
+      "days": 7,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_category_7d_transactions_per_customer",
+      "context": "category",
+      "days": 7,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_category_band_1d_log_unique_customers",
+      "context": "category_band",
+      "days": 1,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_category_band_1d_customer_hhi",
+      "context": "category_band",
+      "days": 1,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_category_band_1d_first_visit_fraction",
+      "context": "category_band",
+      "days": 1,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_category_band_1d_current_customer_share",
+      "context": "category_band",
+      "days": 1,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_category_band_1d_transactions_per_customer",
+      "context": "category_band",
+      "days": 1,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_category_band_7d_log_unique_customers",
+      "context": "category_band",
+      "days": 7,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_category_band_7d_customer_hhi",
+      "context": "category_band",
+      "days": 7,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_category_band_7d_first_visit_fraction",
+      "context": "category_band",
+      "days": 7,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_category_band_7d_current_customer_share",
+      "context": "category_band",
+      "days": 7,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_category_band_7d_transactions_per_customer",
+      "context": "category_band",
+      "days": 7,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_category_state_1d_log_unique_customers",
+      "context": "category_state",
+      "days": 1,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_category_state_1d_customer_hhi",
+      "context": "category_state",
+      "days": 1,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_category_state_1d_first_visit_fraction",
+      "context": "category_state",
+      "days": 1,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_category_state_1d_current_customer_share",
+      "context": "category_state",
+      "days": 1,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_category_state_1d_transactions_per_customer",
+      "context": "category_state",
+      "days": 1,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_category_state_7d_log_unique_customers",
+      "context": "category_state",
+      "days": 7,
+      "op": "log_unique_customers"
+    },
+    {
+      "name": "pn1_category_state_7d_customer_hhi",
+      "context": "category_state",
+      "days": 7,
+      "op": "customer_hhi"
+    },
+    {
+      "name": "pn1_category_state_7d_first_visit_fraction",
+      "context": "category_state",
+      "days": 7,
+      "op": "first_visit_fraction"
+    },
+    {
+      "name": "pn1_category_state_7d_current_customer_share",
+      "context": "category_state",
+      "days": 7,
+      "op": "current_customer_share"
+    },
+    {
+      "name": "pn1_category_state_7d_transactions_per_customer",
+      "context": "category_state",
+      "days": 7,
+      "op": "transactions_per_customer"
+    },
+    {
+      "name": "pn1_merchant_unique_rate_1h_vs1d",
+      "context": "merchant",
+      "op": "unique_rate_1h_vs1d"
+    },
+    {
+      "name": "pn1_merchant_first_visit_shift_1h_vs1d",
+      "context": "merchant",
+      "op": "first_visit_shift_1h_vs1d"
+    },
+    {
+      "name": "pn1_category_unique_rate_1h_vs1d",
+      "context": "category",
+      "op": "unique_rate_1h_vs1d"
+    },
+    {
+      "name": "pn1_category_first_visit_shift_1h_vs1d",
+      "context": "category",
+      "op": "first_visit_shift_1h_vs1d"
+    },
+    {
+      "name": "pn1_category_band_unique_rate_1h_vs1d",
+      "context": "category_band",
+      "op": "unique_rate_1h_vs1d"
+    },
+    {
+      "name": "pn1_category_band_first_visit_shift_1h_vs1d",
+      "context": "category_band",
+      "op": "first_visit_shift_1h_vs1d"
+    },
+    {
+      "name": "pn1_category_state_unique_rate_1h_vs1d",
+      "context": "category_state",
+      "op": "unique_rate_1h_vs1d"
+    },
+    {
+      "name": "pn1_category_state_first_visit_shift_1h_vs1d",
+      "context": "category_state",
+      "op": "first_visit_shift_1h_vs1d"
+    }
+  ],
+  "retained": [
+    {
+      "name": "pn1_merchant_1d_log_unique_customers",
+      "context": "merchant",
+      "days": 1,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_1d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0076807061459904374
+    },
+    {
+      "name": "pn1_merchant_1d_customer_hhi",
+      "context": "merchant",
+      "days": 1,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_1d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0076807061459904374
+    },
+    {
+      "name": "pn1_merchant_1d_first_visit_fraction",
+      "context": "merchant",
+      "days": 1,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_1d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0076807061459904374
+    },
+    {
+      "name": "pn1_merchant_1d_current_customer_share",
+      "context": "merchant",
+      "days": 1,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_1d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0076807061459904374
+    },
+    {
+      "name": "pn1_merchant_1d_transactions_per_customer",
+      "context": "merchant",
+      "days": 1,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_1d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0076807061459904374
+    },
+    {
+      "name": "pn1_merchant_7d_log_unique_customers",
+      "context": "merchant",
+      "days": 7,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_7d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004786898893510744
+    },
+    {
+      "name": "pn1_merchant_7d_customer_hhi",
+      "context": "merchant",
+      "days": 7,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_7d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004786898893510744
+    },
+    {
+      "name": "pn1_merchant_7d_first_visit_fraction",
+      "context": "merchant",
+      "days": 7,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_7d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004786898893510744
+    },
+    {
+      "name": "pn1_merchant_7d_current_customer_share",
+      "context": "merchant",
+      "days": 7,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_7d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004786898893510744
+    },
+    {
+      "name": "pn1_merchant_7d_transactions_per_customer",
+      "context": "merchant",
+      "days": 7,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_7d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004786898893510744
+    },
+    {
+      "name": "pn1_category_1d_log_unique_customers",
+      "context": "category",
+      "days": 1,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_1d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0010919489435465247
+    },
+    {
+      "name": "pn1_category_1d_customer_hhi",
+      "context": "category",
+      "days": 1,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_1d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0010919489435465247
+    },
+    {
+      "name": "pn1_category_1d_first_visit_fraction",
+      "context": "category",
+      "days": 1,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_1d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0010919489435465247
+    },
+    {
+      "name": "pn1_category_1d_current_customer_share",
+      "context": "category",
+      "days": 1,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_1d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0010919489435465247
+    },
+    {
+      "name": "pn1_category_1d_transactions_per_customer",
+      "context": "category",
+      "days": 1,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_1d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0010919489435465247
+    },
+    {
+      "name": "pn1_category_7d_log_unique_customers",
+      "context": "category",
+      "days": 7,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_7d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00010762682145922012
+    },
+    {
+      "name": "pn1_category_7d_customer_hhi",
+      "context": "category",
+      "days": 7,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_7d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00010762682145922012
+    },
+    {
+      "name": "pn1_category_7d_first_visit_fraction",
+      "context": "category",
+      "days": 7,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_7d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00010762682145922012
+    },
+    {
+      "name": "pn1_category_7d_current_customer_share",
+      "context": "category",
+      "days": 7,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_7d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00010762682145922012
+    },
+    {
+      "name": "pn1_category_7d_transactions_per_customer",
+      "context": "category",
+      "days": 7,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_7d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00010762682145922012
+    },
+    {
+      "name": "pn1_category_band_1d_log_unique_customers",
+      "context": "category_band",
+      "days": 1,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_1d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002028516118363844
+    },
+    {
+      "name": "pn1_category_band_1d_customer_hhi",
+      "context": "category_band",
+      "days": 1,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_1d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002028516118363844
+    },
+    {
+      "name": "pn1_category_band_1d_first_visit_fraction",
+      "context": "category_band",
+      "days": 1,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_1d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002028516118363844
+    },
+    {
+      "name": "pn1_category_band_1d_current_customer_share",
+      "context": "category_band",
+      "days": 1,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_1d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002028516118363844
+    },
+    {
+      "name": "pn1_category_band_1d_transactions_per_customer",
+      "context": "category_band",
+      "days": 1,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_1d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002028516118363844
+    },
+    {
+      "name": "pn1_category_band_7d_log_unique_customers",
+      "context": "category_band",
+      "days": 7,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_7d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0004568794208964245
+    },
+    {
+      "name": "pn1_category_band_7d_customer_hhi",
+      "context": "category_band",
+      "days": 7,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_7d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0004568794208964245
+    },
+    {
+      "name": "pn1_category_band_7d_first_visit_fraction",
+      "context": "category_band",
+      "days": 7,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_7d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0004568794208964245
+    },
+    {
+      "name": "pn1_category_band_7d_current_customer_share",
+      "context": "category_band",
+      "days": 7,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_7d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0004568794208964245
+    },
+    {
+      "name": "pn1_category_band_7d_transactions_per_customer",
+      "context": "category_band",
+      "days": 7,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_7d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0004568794208964245
+    },
+    {
+      "name": "pn1_category_state_1d_log_unique_customers",
+      "context": "category_state",
+      "days": 1,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_1d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.005191746804695095
+    },
+    {
+      "name": "pn1_category_state_1d_customer_hhi",
+      "context": "category_state",
+      "days": 1,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_1d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.005191746804695095
+    },
+    {
+      "name": "pn1_category_state_1d_first_visit_fraction",
+      "context": "category_state",
+      "days": 1,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_1d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.005191746804695095
+    },
+    {
+      "name": "pn1_category_state_1d_current_customer_share",
+      "context": "category_state",
+      "days": 1,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_1d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.005191746804695095
+    },
+    {
+      "name": "pn1_category_state_1d_transactions_per_customer",
+      "context": "category_state",
+      "days": 1,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_1d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.005191746804695095
+    },
+    {
+      "name": "pn1_category_state_7d_log_unique_customers",
+      "context": "category_state",
+      "days": 7,
+      "op": "log_unique_customers",
+      "definition": "log1p distinct customers in strict past window/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_7d_log_unique_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002972210897251311
+    },
+    {
+      "name": "pn1_category_state_7d_customer_hhi",
+      "context": "category_state",
+      "days": 7,
+      "op": "customer_hhi",
+      "definition": "Sum of squared transaction shares per customer.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_7d_customer_hhi.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002972210897251311
+    },
+    {
+      "name": "pn1_category_state_7d_first_visit_fraction",
+      "context": "category_state",
+      "days": 7,
+      "op": "first_visit_fraction",
+      "definition": "Fraction of past-window events occurring at that customer first-ever second in this context;ties all marked before any updates.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_7d_first_visit_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002972210897251311
+    },
+    {
+      "name": "pn1_category_state_7d_current_customer_share",
+      "context": "category_state",
+      "days": 7,
+      "op": "current_customer_share",
+      "definition": "Current customer prior-event count / all prior context events in window.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_7d_current_customer_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002972210897251311
+    },
+    {
+      "name": "pn1_category_state_7d_transactions_per_customer",
+      "context": "category_state",
+      "days": 7,
+      "op": "transactions_per_customer",
+      "definition": "Window transaction count / distinct customer count.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_7d_transactions_per_customer.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002972210897251311
+    },
+    {
+      "name": "pn1_merchant_unique_rate_1h_vs1d",
+      "context": "merchant",
+      "op": "unique_rate_1h_vs1d",
+      "definition": "log((unique customers1h+.5)/(unique customers1d/24+.5)).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_unique_rate_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "pn1_merchant_first_visit_shift_1h_vs1d",
+      "context": "merchant",
+      "op": "first_visit_shift_1h_vs1d",
+      "definition": "New-relationship-event fraction1h minus fraction1d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_merchant_first_visit_shift_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.1559427111695258
+    },
+    {
+      "name": "pn1_category_unique_rate_1h_vs1d",
+      "context": "category",
+      "op": "unique_rate_1h_vs1d",
+      "definition": "log((unique customers1h+.5)/(unique customers1d/24+.5)).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_unique_rate_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "pn1_category_first_visit_shift_1h_vs1d",
+      "context": "category",
+      "op": "first_visit_shift_1h_vs1d",
+      "definition": "New-relationship-event fraction1h minus fraction1d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_first_visit_shift_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0048360793615947585
+    },
+    {
+      "name": "pn1_category_band_unique_rate_1h_vs1d",
+      "context": "category_band",
+      "op": "unique_rate_1h_vs1d",
+      "definition": "log((unique customers1h+.5)/(unique customers1d/24+.5)).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_unique_rate_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "pn1_category_band_first_visit_shift_1h_vs1d",
+      "context": "category_band",
+      "op": "first_visit_shift_1h_vs1d",
+      "definition": "New-relationship-event fraction1h minus fraction1d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_band_first_visit_shift_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006196738978585826
+    },
+    {
+      "name": "pn1_category_state_unique_rate_1h_vs1d",
+      "context": "category_state",
+      "op": "unique_rate_1h_vs1d",
+      "definition": "log((unique customers1h+.5)/(unique customers1d/24+.5)).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_unique_rate_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "pn1_category_state_first_visit_shift_1h_vs1d",
+      "context": "category_state",
+      "op": "first_visit_shift_1h_vs1d",
+      "definition": "New-relationship-event fraction1h minus fraction1d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch1\\columns\\pn1_category_state_first_visit_shift_1h_vs1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.12448930716837396
+    }
+  ],
+  "excluded": []
+}

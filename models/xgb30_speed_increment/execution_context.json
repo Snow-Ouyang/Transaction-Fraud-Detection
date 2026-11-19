@@ -1,0 +1,15 @@
+{
+  "status": "superseded before any training;covered by full30 LOFO",
+  "inputs_with": 30,
+  "inputs_without": 29,
+  "baseline_score_with_speed": 260755,
+  "new_fits": 5,
+  "reused_fits": 5,
+  "workers": 6,
+  "threads": 4,
+  "do_not_duplicate": true,
+  "no_official_test": true,
+  "no_prediction": true,
+  "new_fits_started": 0,
+  "superseded_by": "models/xgb30_context_full_lofo"
+}

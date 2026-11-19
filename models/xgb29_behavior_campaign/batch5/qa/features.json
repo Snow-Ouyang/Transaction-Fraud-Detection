@@ -1,0 +1,19 @@
+{
+  "all_passed": true,
+  "batch": 5,
+  "rows": 1402996,
+  "declared": 36,
+  "retained": 36,
+  "excluded": 0,
+  "synthetic_reference_points": 6,
+  "real_reference_points": 20,
+  "real_same_second_points": 6,
+  "mature_prefix_rows": [
+    1087035,
+    1315218
+  ],
+  "label_rejected": true,
+  "same_second_reordering": true,
+  "full_training_correlations": true,
+  "no_official_test": true
+}

@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "folds": 120,
+  "maximum_absolute_difference": 9.094947017729282e-13,
+  "absolute_tolerance": 1e-09,
+  "nonexact_folds": 22,
+  "reason": "Equivalent float operation order u/n*10000 versus u*10000/n",
+  "original_runner_preserved": true,
+  "original_runner_sha256": "5c60280d5e3683621433217d62b5bdeddd78fc685cd052f214a8795e425b6857",
+  "finalizer_sha256": "7611216b77ab1b118a79edffdccfe1c3df2f9f90a817eaf6ddf81ce7f8470099",
+  "new_fits": 0
+}

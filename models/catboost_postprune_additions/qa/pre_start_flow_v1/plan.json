@@ -1,0 +1,15 @@
+{
+  "authorization": "User adds past weak-positive (<200) XGB features to post-CB-pruning independent single-add list",
+  "status": "waiting_for_catboost40_backward_termination_and_full_QA",
+  "do_not_interrupt_running_prune": true,
+  "prune_model_source": "models/catboost40_backward/selected_model.json.model (final slim,not silently best-score-path)",
+  "weak_feature_count": 17,
+  "baseline": "Reuse successful5prefix probabilities of finalslim;no baseline retraining",
+  "independent_additions": true,
+  "no_automatic_cumulative_selection": true,
+  "parameters": "Same CBd7/600/LR.05/L2=30/has_timeTrue/seed7406/unweighted",
+  "validation": "Same prior-only forward/common3outer pooledscore",
+  "post_threshold": "Report all candidate gains,do not impose XGB200 as a hidden CB-add veto",
+  "reconstruct": "Only missing selected-column caches from original builders;compare historical npy hashes/provenance and causal/label/prefix QA before fitting;no broad cache restore",
+  "no_test_prediction_submission_push_HPO_weights": true
+}

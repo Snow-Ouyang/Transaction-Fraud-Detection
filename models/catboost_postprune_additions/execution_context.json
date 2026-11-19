@@ -1,0 +1,9 @@
+{
+  "status": "superseded_by_user",
+  "reason": "User stopped round3, reverted nf_person_cell_shrunk_z, retains completed29 candidate results, expands teammate pool",
+  "baseline_inputs": 34,
+  "baseline_score": 259565,
+  "original_state_preserved": true,
+  "original_round002_results_sha256": "0094123f83d783c63248d05bf061fcfd086c4b9b8e1eb9c6974ad0d686e239d1",
+  "new_directory": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded"
+}

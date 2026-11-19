@@ -1,0 +1,32 @@
+{
+  "name": "slower1200",
+  "k": 1,
+  "fit_n": 182306,
+  "parameters": {
+    "learning_rate": 0.03333333333333333,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 1200,
+    "reg_lambda": 10,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 17.61370899999747,
+  "score_sha256": "1f4ef6d07292e7a73db622c742d0b431e25cc7597c7e84413ced7184720a9865",
+  "schema_sha256": "bf055add5434ff3a7448f020157d0647de3fa49265839189fac9fdb699e41a77",
+  "native_sha256": "522b652b18656429cb2fc3d3950323522dd1e6b960f7a6bf8f04788a1146b60c"
+}

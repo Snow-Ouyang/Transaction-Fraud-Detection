@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "new_fits": 30,
+  "reused_fits": 5,
+  "independent_threshold_curves": 28,
+  "baseline_exact": true,
+  "source_hashes": true,
+  "winner": "lambda5",
+  "gain": 175
+}

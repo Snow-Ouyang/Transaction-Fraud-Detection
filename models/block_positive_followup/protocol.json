@@ -1,0 +1,4868 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "city",
+    "hour",
+    "job",
+    "merchant",
+    "peer__category",
+    "weekday",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "columns": {
+    "amount_excess_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_000.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_000.npy"
+    },
+    "amount_excess_personal": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_001.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_001.npy"
+    },
+    "amount_excess_recent7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_002.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_002.npy"
+    },
+    "amount_to_mean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_003.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_003.npy"
+    },
+    "amount_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_004.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_004.npy"
+    },
+    "amount_to_shrunk_category_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_005.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_005.npy"
+    },
+    "amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_006.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_006.npy"
+    },
+    "amt_over_personal_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_007.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_007.npy"
+    },
+    "category_history_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_008.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_008.npy"
+    },
+    "category_mean_to_personal_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_009.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_009.npy"
+    },
+    "category_mean_to_recent_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_010.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_010.npy"
+    },
+    "category_past_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_011.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_011.npy"
+    },
+    "count_1h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_012.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_012.npy"
+    },
+    "count_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_013.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_013.npy"
+    },
+    "distinct_merchants_1h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_014.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_014.npy"
+    },
+    "gap_recent_activity_scale": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_015.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_015.npy"
+    },
+    "gap_seconds": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_016.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_016.npy"
+    },
+    "global_category_logcount_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_017.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_017.npy"
+    },
+    "global_category_logmean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_018.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_018.npy"
+    },
+    "global_hour_logcount_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_019.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_019.npy"
+    },
+    "global_hour_logcount_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_020.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_020.npy"
+    },
+    "global_hour_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_021.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_021.npy"
+    },
+    "global_job_logcount_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_022.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_022.npy"
+    },
+    "global_merchant_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_023.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_023.npy"
+    },
+    "global_merchant_share_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_024.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_024.npy"
+    },
+    "global_state_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_025.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_025.npy"
+    },
+    "global_state_share_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_026.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_026.npy"
+    },
+    "has_customer_history": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_027.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_027.npy"
+    },
+    "home_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_028.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_028.npy"
+    },
+    "hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_029.npy",
+      "categorical": true,
+      "dtype": "<U2",
+      "source_path": "columns/feature_029.npy"
+    },
+    "hour_activity_acceleration": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_030.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_030.npy"
+    },
+    "hour_cos": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_031.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_031.npy"
+    },
+    "hour_sin": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_032.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_032.npy"
+    },
+    "hour_unusualness": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_033.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_033.npy"
+    },
+    "logamt_vs_global_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_034.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_034.npy"
+    },
+    "mean_7d_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_035.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_035.npy"
+    },
+    "merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_036.npy",
+      "categorical": true,
+      "dtype": "<U43",
+      "source_path": "columns/feature_036.npy"
+    },
+    "merchant_speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_037.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_037.npy"
+    },
+    "new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_038.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_038.npy"
+    },
+    "past_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_039.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_039.npy"
+    },
+    "past_mean_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_040.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_040.npy"
+    },
+    "peer__amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_041.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_041.npy"
+    },
+    "peer__amt_over_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_042.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_042.npy"
+    },
+    "peer__amt_rank_card": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_043.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_043.npy"
+    },
+    "peer__amt_ratio_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_044.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_044.npy"
+    },
+    "peer__amt_ratio_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_045.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_045.npy"
+    },
+    "peer__amt_vs_cat_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_046.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_046.npy"
+    },
+    "peer__amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_047.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_047.npy"
+    },
+    "peer__card_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_048.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_048.npy"
+    },
+    "peer__cat_lamt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_049.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_049.npy"
+    },
+    "peer__category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_050.npy",
+      "categorical": true,
+      "dtype": "<U14",
+      "source_path": "columns/feature_050.npy"
+    },
+    "peer__cnt_1h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_051.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_051.npy"
+    },
+    "peer__cnt_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_052.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_052.npy"
+    },
+    "peer__dist_home_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_053.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_053.npy"
+    },
+    "peer__dist_prev_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_054.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_054.npy"
+    },
+    "peer__dow": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_055.npy",
+      "categorical": false,
+      "dtype": "int32",
+      "source_path": "columns/feature_055.npy"
+    },
+    "peer__hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_056.npy",
+      "categorical": false,
+      "dtype": "int32",
+      "source_path": "columns/feature_056.npy"
+    },
+    "peer__is_weekend": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_057.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_057.npy"
+    },
+    "peer__lcnt_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_058.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_058.npy"
+    },
+    "peer__lcnt_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_059.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_059.npy"
+    },
+    "peer__lcnt_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_060.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_060.npy"
+    },
+    "peer__lcnt_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_061.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_061.npy"
+    },
+    "peer__lcnt_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_062.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_062.npy"
+    },
+    "peer__lcnt_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_063.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_063.npy"
+    },
+    "peer__lcnt_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_064.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_064.npy"
+    },
+    "peer__lcnt_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_065.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_065.npy"
+    },
+    "peer__lcnt_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_066.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_066.npy"
+    },
+    "peer__lcnt_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_067.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_067.npy"
+    },
+    "peer__log_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_068.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_068.npy"
+    },
+    "peer__mean_amt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_069.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_069.npy"
+    },
+    "peer__mean_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_070.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_070.npy"
+    },
+    "peer__ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_071.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_071.npy"
+    },
+    "peer__new_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_072.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_072.npy"
+    },
+    "peer__new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_073.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_073.npy"
+    },
+    "peer__night_frac_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_074.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_074.npy"
+    },
+    "peer__nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_075.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_075.npy"
+    },
+    "peer__rel_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_076.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_076.npy"
+    },
+    "peer__rel_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_077.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_077.npy"
+    },
+    "peer__rel_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_078.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_078.npy"
+    },
+    "peer__rel_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_079.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_079.npy"
+    },
+    "peer__rel_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_080.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_080.npy"
+    },
+    "peer__rel_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_081.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_081.npy"
+    },
+    "peer__rel_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_082.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_082.npy"
+    },
+    "peer__rel_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_083.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_083.npy"
+    },
+    "peer__rel_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_084.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_084.npy"
+    },
+    "peer__rel_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_085.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_085.npy"
+    },
+    "peer__secs_same_cat": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_086.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_086.npy"
+    },
+    "peer__secs_since_prev": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_087.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_087.npy"
+    },
+    "peer__speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_088.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_088.npy"
+    },
+    "peer__std_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_089.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_089.npy"
+    },
+    "peer__sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_090.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_090.npy"
+    },
+    "personal_amt_rank": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_091.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_091.npy"
+    },
+    "personal_amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_092.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_092.npy"
+    },
+    "personal_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_093.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_093.npy"
+    },
+    "personal_ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_094.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_094.npy"
+    },
+    "personal_night_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_095.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_095.npy"
+    },
+    "personal_nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_096.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_096.npy"
+    },
+    "personal_std_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_097.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_097.npy"
+    },
+    "personal_sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_098.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_098.npy"
+    },
+    "previous_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_099.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_099.npy"
+    },
+    "seconds_same_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_100.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_100.npy"
+    },
+    "supported_category_amount_deviation": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_101.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_101.npy"
+    },
+    "weekday": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_102.npy",
+      "categorical": true,
+      "dtype": "<U1",
+      "source_path": "columns/feature_102.npy"
+    }
+  },
+  "models": {
+    "catboost": {
+      "family": "catboost",
+      "run_id": "catboost__baseline",
+      "kind": "baseline",
+      "changed": null,
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "peer__rel_merchant_1d"
+      ],
+      "config": {
+        "id": "FINE_D7_N600",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "threshold_choice": {
+        "threshold": 0.05505803892248878,
+        "threshold_window_utility": 477600,
+        "flags": 14648,
+        "delta_vs_always_normal": 1536900,
+        "candidate_groups": 1402957
+      },
+      "metrics": {
+        "n": 1402996,
+        "fraud": 10593,
+        "normal": 1392403,
+        "threshold": 0.05505803892248878,
+        "TP": 10388,
+        "FP": 4260,
+        "FN": 205,
+        "TN": 1388143,
+        "flags": 14648,
+        "utility": 477600,
+        "always_normal_utility": -1059300,
+        "delta_vs_always_normal": 1536900,
+        "utility_per_10000": 3404.1437039022203,
+        "delta_per_10000": 10954.414695408967,
+        "precision": 0.7091753140360458,
+        "recall": 0.9806475974700274,
+        "false_positive_rate": 0.0030594590790166353,
+        "false_positives_per_10000_normal": 30.594590790166354,
+        "accuracy": 0.9968175247826794,
+        "f1": 0.8231052652430569,
+        "average_precision": 0.9808193457989165,
+        "roc_auc": 0.9995133059084005,
+        "logloss": 0.0031328809652992093,
+        "brier_score": 0.0008258618354729802,
+        "true_positive_gain": 519400,
+        "false_negative_cost": -20500,
+        "false_positive_cost": -21300
+      },
+      "block_metrics": [
+        {
+          "n": 182306,
+          "fraud": 1639,
+          "normal": 180667,
+          "threshold": 0.05505803892248878,
+          "TP": 1592,
+          "FP": 3281,
+          "FN": 47,
+          "TN": 177386,
+          "flags": 4873,
+          "utility": 58495,
+          "always_normal_utility": -163900,
+          "delta_vs_always_normal": 222395,
+          "utility_per_10000": 3208.6162825140145,
+          "delta_per_10000": 12198.99509615701,
+          "precision": 0.32669813256720703,
+          "recall": 0.9713239780353874,
+          "false_positive_rate": 0.01816048309873967,
+          "false_positives_per_10000_normal": 181.6048309873967,
+          "accuracy": 0.9817449782234265,
+          "f1": 0.48894348894348894,
+          "average_precision": 0.9392355822121825,
+          "roc_auc": 0.9972306402956763,
+          "logloss": 0.013757381441475033,
+          "brier_score": 0.0039065171196644745,
+          "true_positive_gain": 79600,
+          "false_negative_cost": -4700,
+          "false_positive_cost": -16405
+        },
+        {
+          "n": 242250,
+          "fraud": 1806,
+          "normal": 240444,
+          "threshold": 0.05505803892248878,
+          "TP": 1719,
+          "FP": 350,
+          "FN": 87,
+          "TN": 240094,
+          "flags": 2069,
+          "utility": 75500,
+          "always_normal_utility": -180600,
+          "delta_vs_always_normal": 256100,
+          "utility_per_10000": 3116.6150670794636,
+          "delta_per_10000": 10571.72342621259,
+          "precision": 0.8308361527307878,
+          "recall": 0.9518272425249169,
+          "false_positive_rate": 0.0014556403985959308,
+          "false_positives_per_10000_normal": 14.556403985959308,
+          "accuracy": 0.9981960784313726,
+          "f1": 0.8872258064516129,
+          "average_precision": 0.9711457259640507,
+          "roc_auc": 0.9993633018303366,
+          "logloss": 0.0034629082546415784,
+          "brier_score": 0.0008174156466624056,
+          "true_positive_gain": 85950,
+          "false_negative_cost": -8700,
+          "false_positive_cost": -1750
+        },
+        {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.05505803892248878,
+          "TP": 1840,
+          "FP": 278,
+          "FN": 39,
+          "TN": 256278,
+          "flags": 2118,
+          "utility": 86710,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 274610,
+          "utility_per_10000": 3355.19569717724,
+          "delta_per_10000": 10625.882717124228,
+          "precision": 0.8687440982058546,
+          "recall": 0.9792442788717403,
+          "false_positive_rate": 0.0010835840908027877,
+          "false_positives_per_10000_normal": 10.835840908027876,
+          "accuracy": 0.9987733859577843,
+          "f1": 0.9206905178884163,
+          "average_precision": 0.9868425000740786,
+          "roc_auc": 0.9996096490175952,
+          "logloss": 0.002221309881955389,
+          "brier_score": 0.0005714895726711434,
+          "true_positive_gain": 92000,
+          "false_negative_cost": -3900,
+          "false_positive_cost": -1390
+        },
+        {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.05505803892248878,
+          "TP": 1886,
+          "FP": 199,
+          "FN": 11,
+          "TN": 294479,
+          "flags": 2085,
+          "utility": 92205,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 281905,
+          "utility_per_10000": 3108.9943521874734,
+          "delta_per_10000": 9505.352777543623,
+          "precision": 0.9045563549160671,
+          "recall": 0.9942013705851345,
+          "false_positive_rate": 0.0006753133929238015,
+          "false_positives_per_10000_normal": 6.7531339292380155,
+          "accuracy": 0.9992919160414735,
+          "f1": 0.9472626820693119,
+          "average_precision": 0.9977177685512965,
+          "roc_auc": 0.9999576657895605,
+          "logloss": 0.0006584974317852221,
+          "brier_score": 0.00013311301953114355,
+          "true_positive_gain": 94300,
+          "false_negative_cost": -1100,
+          "false_positive_cost": -995
+        },
+        {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.05505803892248878,
+          "TP": 1799,
+          "FP": 93,
+          "FN": 13,
+          "TN": 179896,
+          "flags": 1892,
+          "utility": 88185,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 269385,
+          "utility_per_10000": 4850.633384854868,
+          "delta_per_10000": 14817.575260862153,
+          "precision": 0.9508456659619451,
+          "recall": 0.9928256070640177,
+          "false_positive_rate": 0.0005166982426703854,
+          "false_positives_per_10000_normal": 5.166982426703854,
+          "accuracy": 0.9994169449012932,
+          "f1": 0.9713822894168467,
+          "average_precision": 0.9976273203402082,
+          "roc_auc": 0.9997940118170332,
+          "logloss": 0.0008973646721392686,
+          "brier_score": 0.00019892645103286772,
+          "true_positive_gain": 89950,
+          "false_negative_cost": -1300,
+          "false_positive_cost": -465
+        },
+        {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.05505803892248878,
+          "TP": 1552,
+          "FP": 59,
+          "FN": 8,
+          "TN": 240010,
+          "flags": 1611,
+          "utility": 76505,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 232505,
+          "utility_per_10000": 3166.2176311618223,
+          "delta_per_10000": 9622.396318322719,
+          "precision": 0.9633767846058349,
+          "recall": 0.9948717948717949,
+          "false_positive_rate": 0.00024576267656382125,
+          "false_positives_per_10000_normal": 2.4576267656382127,
+          "accuracy": 0.9997227154025387,
+          "f1": 0.9788710186061179,
+          "average_precision": 0.998605137701349,
+          "roc_auc": 0.9999848894938431,
+          "logloss": 0.00047997908818902206,
+          "brier_score": 0.00010406231079377026,
+          "true_positive_gain": 77600,
+          "false_negative_cost": -800,
+          "false_positive_cost": -295
+        }
+      ],
+      "equal_block_mean": 3467.7120691624805,
+      "source_run": "catboost__add__peer__rel_merchant_1d"
+    },
+    "xgboost": {
+      "family": "xgboost",
+      "run_id": "xgboost__baseline",
+      "kind": "baseline",
+      "changed": null,
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "threshold_choice": {
+        "threshold": 0.022926240228116512,
+        "threshold_window_utility": 492855,
+        "flags": 13333,
+        "delta_vs_always_normal": 1552155,
+        "candidate_groups": 1269304
+      },
+      "metrics": {
+        "n": 1402996,
+        "fraud": 10593,
+        "normal": 1392403,
+        "threshold": 0.022926240228116512,
+        "TP": 10444,
+        "FP": 2889,
+        "FN": 149,
+        "TN": 1389514,
+        "flags": 13333,
+        "utility": 492855,
+        "always_normal_utility": -1059300,
+        "delta_vs_always_normal": 1552155,
+        "utility_per_10000": 3512.875303992314,
+        "delta_per_10000": 11063.14629549906,
+        "precision": 0.7833195829895747,
+        "recall": 0.9859341074294345,
+        "false_positive_rate": 0.0020748303472486055,
+        "false_positives_per_10000_normal": 20.748303472486054,
+        "accuracy": 0.9978346338834894,
+        "f1": 0.8730251609128145,
+        "average_precision": 0.9822128666272213,
+        "roc_auc": 0.9995979228759558,
+        "logloss": 0.0038374526505338333,
+        "brier_score": 0.0009088188967189851,
+        "true_positive_gain": 522200,
+        "false_negative_cost": -14900,
+        "false_positive_cost": -14445
+      },
+      "block_metrics": [
+        {
+          "n": 182306,
+          "fraud": 1639,
+          "normal": 180667,
+          "threshold": 0.022926240228116512,
+          "TP": 1590,
+          "FP": 2093,
+          "FN": 49,
+          "TN": 178574,
+          "flags": 3683,
+          "utility": 64135,
+          "always_normal_utility": -163900,
+          "delta_vs_always_normal": 228035,
+          "utility_per_10000": 3517.9862429102714,
+          "delta_per_10000": 12508.365056553268,
+          "precision": 0.4317132772196579,
+          "recall": 0.9701037217815741,
+          "false_positive_rate": 0.011584849474447463,
+          "false_positives_per_10000_normal": 115.84849474447464,
+          "accuracy": 0.9882505238445252,
+          "f1": 0.5975197294250282,
+          "average_precision": 0.9196286871803886,
+          "roc_auc": 0.9965955132843058,
+          "logloss": 0.021682232049916792,
+          "brier_score": 0.005209313319911977,
+          "true_positive_gain": 79500,
+          "false_negative_cost": -4900,
+          "false_positive_cost": -10465
+        },
+        {
+          "n": 242250,
+          "fraud": 1806,
+          "normal": 240444,
+          "threshold": 0.022926240228116512,
+          "TP": 1749,
+          "FP": 327,
+          "FN": 57,
+          "TN": 240117,
+          "flags": 2076,
+          "utility": 80115,
+          "always_normal_utility": -180600,
+          "delta_vs_always_normal": 260715,
+          "utility_per_10000": 3307.1207430340555,
+          "delta_per_10000": 10762.229102167183,
+          "precision": 0.8424855491329479,
+          "recall": 0.96843853820598,
+          "false_positive_rate": 0.001359984029545341,
+          "false_positives_per_10000_normal": 13.599840295453411,
+          "accuracy": 0.9984148606811145,
+          "f1": 0.9010819165378671,
+          "average_precision": 0.980477365182356,
+          "roc_auc": 0.9994259028880735,
+          "logloss": 0.002954804364253648,
+          "brier_score": 0.000667439431017537,
+          "true_positive_gain": 87450,
+          "false_negative_cost": -5700,
+          "false_positive_cost": -1635
+        },
+        {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.022926240228116512,
+          "TP": 1850,
+          "FP": 129,
+          "FN": 29,
+          "TN": 256427,
+          "flags": 1979,
+          "utility": 88955,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 276855,
+          "utility_per_10000": 3442.0647358136475,
+          "delta_per_10000": 10712.751755760637,
+          "precision": 0.9348155634158666,
+          "recall": 0.9845662586482171,
+          "false_positive_rate": 0.0005028142004084878,
+          "false_positives_per_10000_normal": 5.028142004084878,
+          "accuracy": 0.9993886277013563,
+          "f1": 0.9590461378952825,
+          "average_precision": 0.9933863459894301,
+          "roc_auc": 0.9997720656941022,
+          "logloss": 0.0015350197132009955,
+          "brier_score": 0.0003538013707048525,
+          "true_positive_gain": 92500,
+          "false_negative_cost": -2900,
+          "false_positive_cost": -645
+        },
+        {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.022926240228116512,
+          "TP": 1892,
+          "FP": 167,
+          "FN": 5,
+          "TN": 294511,
+          "flags": 2059,
+          "utility": 93265,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 282965,
+          "utility_per_10000": 3144.735732951193,
+          "delta_per_10000": 9541.094158307342,
+          "precision": 0.9188926663428849,
+          "recall": 0.9973642593568793,
+          "false_positive_rate": 0.000566720284513944,
+          "false_positives_per_10000_normal": 5.667202845139441,
+          "accuracy": 0.999420045519683,
+          "f1": 0.9565217391304348,
+          "average_precision": 0.9986525882601055,
+          "roc_auc": 0.9999827514702279,
+          "logloss": 0.000449866261821607,
+          "brier_score": 0.00010814105609643318,
+          "true_positive_gain": 94600,
+          "false_negative_cost": -500,
+          "false_positive_cost": -835
+        },
+        {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.022926240228116512,
+          "TP": 1807,
+          "FP": 104,
+          "FN": 5,
+          "TN": 179885,
+          "flags": 1911,
+          "utility": 89330,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 270530,
+          "utility_per_10000": 4913.614336554805,
+          "delta_per_10000": 14880.556212562085,
+          "precision": 0.9455782312925171,
+          "recall": 0.9972406181015453,
+          "false_positive_rate": 0.0005778130885776353,
+          "false_positives_per_10000_normal": 5.778130885776353,
+          "accuracy": 0.9994004433418958,
+          "f1": 0.9707225355895783,
+          "average_precision": 0.9983817979524632,
+          "roc_auc": 0.9999146287048668,
+          "logloss": 0.0006613034687825914,
+          "brier_score": 0.00014828074514828534,
+          "true_positive_gain": 90350,
+          "false_negative_cost": -500,
+          "false_positive_cost": -520
+        },
+        {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.022926240228116512,
+          "TP": 1556,
+          "FP": 69,
+          "FN": 4,
+          "TN": 240000,
+          "flags": 1625,
+          "utility": 77055,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 233055,
+          "utility_per_10000": 3188.979799610146,
+          "delta_per_10000": 9645.15848677104,
+          "precision": 0.9575384615384616,
+          "recall": 0.9974358974358974,
+          "false_positive_rate": 0.0002874173675068418,
+          "false_positives_per_10000_normal": 2.874173675068418,
+          "accuracy": 0.9996978839460495,
+          "f1": 0.9770800627943486,
+          "average_precision": 0.9991203720097739,
+          "roc_auc": 0.9999865423306183,
+          "logloss": 0.00026892809822828037,
+          "brier_score": 5.474848573088194e-05,
+          "true_positive_gain": 77800,
+          "false_negative_cost": -400,
+          "false_positive_cost": -345
+        }
+      ],
+      "equal_block_mean": 3585.7502651456866,
+      "source_run": "xgboost__add__peer__rel_category_1d"
+    }
+  },
+  "high_baselines": {
+    "catboost": {
+      "family": "catboost",
+      "run_id": "catboost__high_baseline",
+      "kind": "baseline",
+      "changed": null,
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "peer__rel_merchant_1d"
+      ],
+      "config": {
+        "id": "LIGHT_D8_N800",
+        "depth": 8,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "threshold_choice": {
+        "threshold": 0.058397441480168844,
+        "threshold_window_utility": 477280,
+        "flags": 14898,
+        "delta_vs_always_normal": 1536580,
+        "candidate_groups": 1402980
+      },
+      "metrics": {
+        "n": 1402996,
+        "fraud": 10593,
+        "normal": 1392403,
+        "threshold": 0.058397441480168844,
+        "TP": 10394,
+        "FP": 4504,
+        "FN": 199,
+        "TN": 1387899,
+        "flags": 14898,
+        "utility": 477280,
+        "always_normal_utility": -1059300,
+        "delta_vs_always_normal": 1536580,
+        "utility_per_10000": 3401.862870599774,
+        "delta_per_10000": 10952.13386210652,
+        "precision": 0.6976775406094777,
+        "recall": 0.9812140092513925,
+        "false_positive_rate": 0.0032346957023218132,
+        "false_positives_per_10000_normal": 32.34695702321813,
+        "accuracy": 0.9966478878058098,
+        "f1": 0.8155035110431132,
+        "average_precision": 0.9803036096382924,
+        "roc_auc": 0.9995040830923685,
+        "logloss": 0.0032265106582178046,
+        "brier_score": 0.0008496110131517318,
+        "true_positive_gain": 519700,
+        "false_negative_cost": -19900,
+        "false_positive_cost": -22520
+      },
+      "block_metrics": [
+        {
+          "n": 182306,
+          "fraud": 1639,
+          "normal": 180667,
+          "threshold": 0.058397441480168844,
+          "TP": 1595,
+          "FP": 3605,
+          "FN": 44,
+          "TN": 177062,
+          "flags": 5200,
+          "utility": 57325,
+          "always_normal_utility": -163900,
+          "delta_vs_always_normal": 221225,
+          "utility_per_10000": 3144.4384715807487,
+          "delta_per_10000": 12134.817285223744,
+          "precision": 0.30673076923076925,
+          "recall": 0.9731543624161074,
+          "false_positive_rate": 0.019953837723546634,
+          "false_positives_per_10000_normal": 199.53837723546636,
+          "accuracy": 0.9799842023850011,
+          "f1": 0.46644246234829656,
+          "average_precision": 0.9400060299433629,
+          "roc_auc": 0.9973908324043614,
+          "logloss": 0.01444257055131986,
+          "brier_score": 0.004068953652734154,
+          "true_positive_gain": 79750,
+          "false_negative_cost": -4400,
+          "false_positive_cost": -18025
+        },
+        {
+          "n": 242250,
+          "fraud": 1806,
+          "normal": 240444,
+          "threshold": 0.058397441480168844,
+          "TP": 1716,
+          "FP": 365,
+          "FN": 90,
+          "TN": 240079,
+          "flags": 2081,
+          "utility": 74975,
+          "always_normal_utility": -180600,
+          "delta_vs_always_normal": 255575,
+          "utility_per_10000": 3094.943240454076,
+          "delta_per_10000": 10550.051599587203,
+          "precision": 0.8246035559827006,
+          "recall": 0.9501661129568106,
+          "false_positive_rate": 0.001518024987107185,
+          "false_positives_per_10000_normal": 15.180249871071851,
+          "accuracy": 0.9981217750257998,
+          "f1": 0.882943143812709,
+          "average_precision": 0.9675602570282233,
+          "roc_auc": 0.9991867872969521,
+          "logloss": 0.003686953821911341,
+          "brier_score": 0.000857342724330115,
+          "true_positive_gain": 85800,
+          "false_negative_cost": -9000,
+          "false_positive_cost": -1825
+        },
+        {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.058397441480168844,
+          "TP": 1838,
+          "FP": 269,
+          "FN": 41,
+          "TN": 256287,
+          "flags": 2107,
+          "utility": 86455,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 274355,
+          "utility_per_10000": 3345.328612610521,
+          "delta_per_10000": 10616.01563255751,
+          "precision": 0.8723303274798292,
+          "recall": 0.9781798829164449,
+          "false_positive_rate": 0.0010485040303091723,
+          "false_positives_per_10000_normal": 10.485040303091722,
+          "accuracy": 0.9988004720722812,
+          "f1": 0.9222277972905168,
+          "average_precision": 0.985890530251139,
+          "roc_auc": 0.9996215975214354,
+          "logloss": 0.00234510618021524,
+          "brier_score": 0.0006081323848359223,
+          "true_positive_gain": 91900,
+          "false_negative_cost": -4100,
+          "false_positive_cost": -1345
+        },
+        {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.058397441480168844,
+          "TP": 1890,
+          "FP": 139,
+          "FN": 7,
+          "TN": 294539,
+          "flags": 2029,
+          "utility": 93105,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 282805,
+          "utility_per_10000": 3139.3408075528955,
+          "delta_per_10000": 9535.699232909044,
+          "precision": 0.9314933464760966,
+          "recall": 0.996309963099631,
+          "false_positive_rate": 0.00047170131465531866,
+          "false_positives_per_10000_normal": 4.717013146553187,
+          "accuracy": 0.9995077130574054,
+          "f1": 0.9628120224146715,
+          "average_precision": 0.9983188924832198,
+          "roc_auc": 0.999952495881757,
+          "logloss": 0.0005288017231741449,
+          "brier_score": 0.0001085485689808851,
+          "true_positive_gain": 94500,
+          "false_negative_cost": -700,
+          "false_positive_cost": -695
+        },
+        {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.058397441480168844,
+          "TP": 1802,
+          "FP": 86,
+          "FN": 10,
+          "TN": 179903,
+          "flags": 1888,
+          "utility": 88670,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 269870,
+          "utility_per_10000": 4877.310905880606,
+          "delta_per_10000": 14844.252781887888,
+          "precision": 0.9544491525423728,
+          "recall": 0.9944812362030905,
+          "false_positive_rate": 0.00047780697709304455,
+          "false_positives_per_10000_normal": 4.778069770930445,
+          "accuracy": 0.9994719500992844,
+          "f1": 0.9740540540540541,
+          "average_precision": 0.9980277945228178,
+          "roc_auc": 0.9998213221688541,
+          "logloss": 0.0007760200037462293,
+          "brier_score": 0.00017348405021142183,
+          "true_positive_gain": 90100,
+          "false_negative_cost": -1000,
+          "false_positive_cost": -430
+        },
+        {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.058397441480168844,
+          "TP": 1553,
+          "FP": 40,
+          "FN": 7,
+          "TN": 240029,
+          "flags": 1593,
+          "utility": 76750,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 232750,
+          "utility_per_10000": 3176.35714256153,
+          "delta_per_10000": 9632.535829722427,
+          "precision": 0.9748901443816698,
+          "recall": 0.9955128205128205,
+          "false_positive_rate": 0.0001666187637720822,
+          "false_positives_per_10000_normal": 1.666187637720822,
+          "accuracy": 0.9998054869241688,
+          "f1": 0.9850935616872819,
+          "average_precision": 0.9989285494509129,
+          "roc_auc": 0.9999892739170821,
+          "logloss": 0.0004001242305958457,
+          "brier_score": 8.94754143353599e-05,
+          "true_positive_gain": 77650,
+          "false_negative_cost": -700,
+          "false_positive_cost": -200
+        }
+      ],
+      "equal_block_mean": 3462.9531967733965,
+      "source_run": "catboost__high_confirmation"
+    },
+    "xgboost": {
+      "family": "xgboost",
+      "run_id": "xgboost__high_baseline",
+      "kind": "baseline",
+      "changed": null,
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1200",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "threshold_choice": {
+        "threshold": 0.017855633050203323,
+        "threshold_window_utility": 493025,
+        "flags": 13547,
+        "delta_vs_always_normal": 1552325,
+        "candidate_groups": 1269845
+      },
+      "metrics": {
+        "n": 1402996,
+        "fraud": 10593,
+        "normal": 1392403,
+        "threshold": 0.017855633050203323,
+        "TP": 10452,
+        "FP": 3095,
+        "FN": 141,
+        "TN": 1389308,
+        "flags": 13547,
+        "utility": 493025,
+        "always_normal_utility": -1059300,
+        "delta_vs_always_normal": 1552325,
+        "utility_per_10000": 3514.086996684239,
+        "delta_per_10000": 11064.357988190985,
+        "precision": 0.7715361334612829,
+        "recall": 0.9866893231379212,
+        "false_positive_rate": 0.0022227760210226494,
+        "false_positives_per_10000_normal": 22.227760210226496,
+        "accuracy": 0.9976935073229004,
+        "f1": 0.8659486329743165,
+        "average_precision": 0.9803425533675953,
+        "roc_auc": 0.9995807884208822,
+        "logloss": 0.004310712222213607,
+        "brier_score": 0.0009485571997056758,
+        "true_positive_gain": 522600,
+        "false_negative_cost": -14100,
+        "false_positive_cost": -15475
+      },
+      "block_metrics": [
+        {
+          "n": 182306,
+          "fraud": 1639,
+          "normal": 180667,
+          "threshold": 0.017855633050203323,
+          "TP": 1595,
+          "FP": 2214,
+          "FN": 44,
+          "TN": 178453,
+          "flags": 3809,
+          "utility": 64280,
+          "always_normal_utility": -163900,
+          "delta_vs_always_normal": 228180,
+          "utility_per_10000": 3525.939903239608,
+          "delta_per_10000": 12516.318716882604,
+          "precision": 0.4187450774481491,
+          "recall": 0.9731543624161074,
+          "false_positive_rate": 0.01225458993618093,
+          "false_positives_per_10000_normal": 122.54589936180929,
+          "accuracy": 0.9876142310181782,
+          "f1": 0.5855359765051396,
+          "average_precision": 0.9105889940584012,
+          "roc_auc": 0.9964812546206778,
+          "logloss": 0.02525422298846695,
+          "brier_score": 0.005523463424632498,
+          "true_positive_gain": 79750,
+          "false_negative_cost": -4400,
+          "false_positive_cost": -11070
+        },
+        {
+          "n": 242250,
+          "fraud": 1806,
+          "normal": 240444,
+          "threshold": 0.017855633050203323,
+          "TP": 1751,
+          "FP": 354,
+          "FN": 55,
+          "TN": 240090,
+          "flags": 2105,
+          "utility": 80280,
+          "always_normal_utility": -180600,
+          "delta_vs_always_normal": 260880,
+          "utility_per_10000": 3313.9318885448915,
+          "delta_per_10000": 10769.040247678018,
+          "precision": 0.8318289786223277,
+          "recall": 0.969545957918051,
+          "false_positive_rate": 0.0014722762888655986,
+          "false_positives_per_10000_normal": 14.722762888655986,
+          "accuracy": 0.9983116615067079,
+          "f1": 0.8954231654308361,
+          "average_precision": 0.9803272044374876,
+          "roc_auc": 0.9994188492153304,
+          "logloss": 0.0030222573214180137,
+          "brier_score": 0.0006701596223647244,
+          "true_positive_gain": 87550,
+          "false_negative_cost": -5500,
+          "false_positive_cost": -1770
+        },
+        {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.017855633050203323,
+          "TP": 1850,
+          "FP": 156,
+          "FN": 29,
+          "TN": 256400,
+          "flags": 2006,
+          "utility": 88820,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 276720,
+          "utility_per_10000": 3436.8409851606784,
+          "delta_per_10000": 10707.528005107668,
+          "precision": 0.922233300099701,
+          "recall": 0.9845662586482171,
+          "false_positive_rate": 0.0006080543818893341,
+          "false_positives_per_10000_normal": 6.080543818893341,
+          "accuracy": 0.9992841526882968,
+          "f1": 0.9523809523809523,
+          "average_precision": 0.9933864957245717,
+          "roc_auc": 0.9997683380098311,
+          "logloss": 0.0015531310679497013,
+          "brier_score": 0.0003518358458804501,
+          "true_positive_gain": 92500,
+          "false_negative_cost": -2900,
+          "false_positive_cost": -780
+        },
+        {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.017855633050203323,
+          "TP": 1892,
+          "FP": 184,
+          "FN": 5,
+          "TN": 294494,
+          "flags": 2076,
+          "utility": 93180,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 282880,
+          "utility_per_10000": 3141.8696788333473,
+          "delta_per_10000": 9538.228104189497,
+          "precision": 0.9113680154142582,
+          "recall": 0.9973642593568793,
+          "false_positive_rate": 0.0006244103733566809,
+          "false_positives_per_10000_normal": 6.244103733566809,
+          "accuracy": 0.9993627244373261,
+          "f1": 0.9524288950415303,
+          "average_precision": 0.9986910548473698,
+          "roc_auc": 0.9999829518265164,
+          "logloss": 0.0004462464807322468,
+          "brier_score": 0.00010771536741011352,
+          "true_positive_gain": 94600,
+          "false_negative_cost": -500,
+          "false_positive_cost": -920
+        },
+        {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.017855633050203323,
+          "TP": 1807,
+          "FP": 113,
+          "FN": 5,
+          "TN": 179876,
+          "flags": 1920,
+          "utility": 89285,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 270485,
+          "utility_per_10000": 4911.1391026452,
+          "delta_per_10000": 14878.080978652484,
+          "precision": 0.9411458333333333,
+          "recall": 0.9972406181015453,
+          "false_positive_rate": 0.0006278161443199307,
+          "false_positives_per_10000_normal": 6.2781614431993065,
+          "accuracy": 0.9993509386637037,
+          "f1": 0.9683815648445874,
+          "average_precision": 0.9984580592587161,
+          "roc_auc": 0.9999247777185108,
+          "logloss": 0.0006375829859605406,
+          "brier_score": 0.00014314984239441783,
+          "true_positive_gain": 90350,
+          "false_negative_cost": -500,
+          "false_positive_cost": -565
+        },
+        {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.017855633050203323,
+          "TP": 1557,
+          "FP": 74,
+          "FN": 3,
+          "TN": 239995,
+          "flags": 1631,
+          "utility": 77180,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 233180,
+          "utility_per_10000": 3194.153019712038,
+          "delta_per_10000": 9650.331706872934,
+          "precision": 0.9546290619251993,
+          "recall": 0.9980769230769231,
+          "false_positive_rate": 0.0003082447129783521,
+          "false_positives_per_10000_normal": 3.082447129783521,
+          "accuracy": 0.9996813296417235,
+          "f1": 0.9758696333437794,
+          "average_precision": 0.999144602801025,
+          "roc_auc": 0.9999860884012941,
+          "logloss": 0.00025713631504693373,
+          "brier_score": 5.222096243596992e-05,
+          "true_positive_gain": 77850,
+          "false_negative_cost": -300,
+          "false_positive_cost": -370
+        }
+      ],
+      "equal_block_mean": 3587.3124296892943,
+      "source_run": "xgboost__high_confirmation"
+    }
+  },
+  "workers": 6,
+  "threads_per_fit": 4,
+  "drop_jobs": [
+    {
+      "family": "catboost",
+      "run_id": "catboost__drop__past_count",
+      "kind": "drop",
+      "changed": "past_count",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "peer__rel_merchant_1d"
+      ],
+      "config": {
+        "id": "FINE_D7_N600",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "previous_run": "catboost__drop__past_count",
+      "previous_gain": 3575
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__past_count",
+      "kind": "drop",
+      "changed": "past_count",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__past_count",
+      "previous_gain": 3165
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__merchant",
+      "kind": "drop",
+      "changed": "merchant",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__merchant",
+      "previous_gain": 2725
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__amount_to_past_mean",
+      "kind": "drop",
+      "changed": "amount_to_past_mean",
+      "features": [
+        "amt",
+        "hour",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__amount_to_past_mean",
+      "previous_gain": 990
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__weekday",
+      "kind": "drop",
+      "changed": "weekday",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__weekday",
+      "previous_gain": 980
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__amount_to_shrunk_category_mean",
+      "kind": "drop",
+      "changed": "amount_to_shrunk_category_mean",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__amount_to_shrunk_category_mean",
+      "previous_gain": 690
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__category_mean_to_recent_mean",
+      "kind": "drop",
+      "changed": "category_mean_to_recent_mean",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__category_mean_to_recent_mean",
+      "previous_gain": 615
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__amount_excess_category",
+      "kind": "drop",
+      "changed": "amount_excess_category",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__amount_excess_category",
+      "previous_gain": 490
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__hour_activity_acceleration",
+      "kind": "drop",
+      "changed": "hour_activity_acceleration",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__hour_activity_acceleration",
+      "previous_gain": 460
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__personal_amt_rank",
+      "kind": "drop",
+      "changed": "personal_amt_rank",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__personal_amt_rank",
+      "previous_gain": 460
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__count_1h",
+      "kind": "drop",
+      "changed": "count_1h",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__count_1h",
+      "previous_gain": 285
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__hour",
+      "kind": "drop",
+      "changed": "hour",
+      "features": [
+        "amt",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__hour",
+      "previous_gain": 280
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__hour_cos",
+      "kind": "drop",
+      "changed": "hour_cos",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__hour_cos",
+      "previous_gain": 90
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__personal_nmerch_24h",
+      "kind": "drop",
+      "changed": "personal_nmerch_24h",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__personal_nmerch_24h",
+      "previous_gain": 55
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__drop__personal_max_prior",
+      "kind": "drop",
+      "changed": "personal_max_prior",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d",
+        "peer__rel_category_1d"
+      ],
+      "config": {
+        "id": "FINE_D5_N1000",
+        "max_depth": 5,
+        "n_estimators": 1000,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "previous_run": "xgboost__drop__personal_max_prior",
+      "previous_gain": 25
+    }
+  ],
+  "addition_candidates": {
+    "catboost": [
+      {
+        "feature": "peer__rel_category_1d",
+        "previous_gain": 6015,
+        "previous_run": "catboost__add__peer__rel_category_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_category_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_merchant_7d",
+        "previous_gain": 5540,
+        "previous_run": "catboost__add__peer__lcnt_merchant_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_merchant_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_category_1d",
+        "previous_gain": 5505,
+        "previous_run": "catboost__add__peer__lcnt_category_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_category_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_merchant_1d",
+        "previous_gain": 5205,
+        "previous_run": "catboost__add__peer__lcnt_merchant_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_merchant_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_category_7d",
+        "previous_gain": 4410,
+        "previous_run": "catboost__add__peer__rel_category_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_category_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_merchant_7d",
+        "previous_gain": 3885,
+        "previous_run": "catboost__add__peer__rel_merchant_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_merchant_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "global_category_logcount_7d",
+        "previous_gain": 3660,
+        "previous_run": "catboost__add__global_category_logcount_7d",
+        "candidate_sources": [
+          {
+            "source": "historical_neutral",
+            "original_feature": "global_category_logcount_7d"
+          }
+        ]
+      },
+      {
+        "feature": "peer__new_category",
+        "previous_gain": 3580,
+        "previous_run": "catboost__add__peer__new_category",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "new_category",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__amt_ratio_prior",
+        "previous_gain": 3065,
+        "previous_run": "catboost__add__peer__amt_ratio_prior",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "amt_ratio_prior",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__amt_rank_card",
+        "previous_gain": 2905,
+        "previous_run": "catboost__add__peer__amt_rank_card",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "amt_rank_card",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__secs_same_cat",
+        "previous_gain": 2870,
+        "previous_run": "catboost__add__peer__secs_same_cat",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "secs_same_cat",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__card_max_prior",
+        "previous_gain": 2625,
+        "previous_run": "catboost__add__peer__card_max_prior",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "card_max_prior",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__secs_since_prev",
+        "previous_gain": 2385,
+        "previous_run": "catboost__add__peer__secs_since_prev",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "secs_since_prev",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__log_amt",
+        "previous_gain": 2250,
+        "previous_run": "catboost__add__peer__log_amt",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "log_amt",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__speed_kmh",
+        "previous_gain": 2250,
+        "previous_run": "catboost__add__peer__speed_kmh",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "speed_kmh",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__hour",
+        "previous_gain": 2230,
+        "previous_run": "catboost__add__peer__hour",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "hour",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__sum_24h",
+        "previous_gain": 2215,
+        "previous_run": "catboost__add__peer__sum_24h",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "sum_24h",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_category_7d",
+        "previous_gain": 2060,
+        "previous_run": "catboost__add__peer__lcnt_category_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_category_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__night_frac_prior",
+        "previous_gain": 1775,
+        "previous_run": "catboost__add__peer__night_frac_prior",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "night_frac_prior",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__amt_vs_cat_7d",
+        "previous_gain": 1630,
+        "previous_run": "catboost__add__peer__amt_vs_cat_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "amt_vs_cat_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__amt_z",
+        "previous_gain": 1470,
+        "previous_run": "catboost__add__peer__amt_z",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "amt_z",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_job_7d",
+        "previous_gain": 1460,
+        "previous_run": "catboost__add__peer__rel_job_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_job_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_hour_1d",
+        "previous_gain": 1445,
+        "previous_run": "catboost__add__peer__lcnt_hour_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_hour_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__amt_ratio_7d",
+        "previous_gain": 1345,
+        "previous_run": "catboost__add__peer__amt_ratio_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "amt_ratio_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__cat_lamt_7d",
+        "previous_gain": 1180,
+        "previous_run": "catboost__add__peer__cat_lamt_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "cat_lamt_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__mean_amt_7d",
+        "previous_gain": 1080,
+        "previous_run": "catboost__add__peer__mean_amt_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "mean_amt_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__is_weekend",
+        "previous_gain": 995,
+        "previous_run": "catboost__add__peer__is_weekend",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "is_weekend",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__ncat_24h",
+        "previous_gain": 970,
+        "previous_run": "catboost__add__peer__ncat_24h",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "ncat_24h",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__dist_home_merch",
+        "previous_gain": 950,
+        "previous_run": "catboost__add__peer__dist_home_merch",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "dist_home_merch",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_state_7d",
+        "previous_gain": 905,
+        "previous_run": "catboost__add__peer__lcnt_state_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_state_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__cnt_24h",
+        "previous_gain": 785,
+        "previous_run": "catboost__add__peer__cnt_24h",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "cnt_24h",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__amt_over_max",
+        "previous_gain": 735,
+        "previous_run": "catboost__add__peer__amt_over_max",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "amt_over_max",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_hour_7d",
+        "previous_gain": 545,
+        "previous_run": "catboost__add__peer__rel_hour_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_hour_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__dist_prev_merch",
+        "previous_gain": 440,
+        "previous_run": "catboost__add__peer__dist_prev_merch",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "dist_prev_merch",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_state_7d",
+        "previous_gain": 430,
+        "previous_run": "catboost__add__peer__rel_state_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_state_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__nmerch_24h",
+        "previous_gain": 260,
+        "previous_run": "catboost__add__peer__nmerch_24h",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "nmerch_24h",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__dow",
+        "previous_gain": 130,
+        "previous_run": "catboost__add__peer__dow",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "dow",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__mean_amt_prior",
+        "previous_gain": 25,
+        "previous_run": "catboost__add__peer__mean_amt_prior",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "mean_amt_prior",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_job_1d",
+        "previous_gain": 10,
+        "previous_run": "catboost__add__peer__lcnt_job_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_job_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      }
+    ],
+    "xgboost": [
+      {
+        "feature": "peer__rel_category_7d",
+        "previous_gain": 10555,
+        "previous_run": "xgboost__add__peer__rel_category_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_category_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_category_1d",
+        "previous_gain": 10040,
+        "previous_run": "xgboost__add__peer__lcnt_category_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_category_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "global_merchant_share_7d",
+        "previous_gain": 9920,
+        "previous_run": "xgboost__add__global_merchant_share_7d",
+        "candidate_sources": [
+          {
+            "source": "historical_neutral",
+            "original_feature": "global_merchant_share_7d"
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_merchant_1d",
+        "previous_gain": 9795,
+        "previous_run": "xgboost__add__peer__lcnt_merchant_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_merchant_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_merchant_7d",
+        "previous_gain": 9725,
+        "previous_run": "xgboost__add__peer__rel_merchant_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_merchant_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "global_merchant_share_1d",
+        "previous_gain": 9485,
+        "previous_run": "xgboost__add__global_merchant_share_1d",
+        "candidate_sources": [
+          {
+            "source": "historical_neutral",
+            "original_feature": "global_merchant_share_1d"
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_merchant_1d",
+        "previous_gain": 9050,
+        "previous_run": "xgboost__add__peer__rel_merchant_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_merchant_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_category_7d",
+        "previous_gain": 9010,
+        "previous_run": "xgboost__add__peer__lcnt_category_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_category_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_merchant_7d",
+        "previous_gain": 6770,
+        "previous_run": "xgboost__add__peer__lcnt_merchant_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_merchant_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_job_7d",
+        "previous_gain": 1020,
+        "previous_run": "xgboost__add__peer__lcnt_job_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_job_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_job_1d",
+        "previous_gain": 825,
+        "previous_run": "xgboost__add__peer__rel_job_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_job_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__secs_same_cat",
+        "previous_gain": 815,
+        "previous_run": "xgboost__add__peer__secs_same_cat",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "secs_same_cat",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__secs_since_prev",
+        "previous_gain": 505,
+        "previous_run": "xgboost__add__peer__secs_since_prev",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "secs_since_prev",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__dow",
+        "previous_gain": 425,
+        "previous_run": "xgboost__add__peer__dow",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "dow",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "global_job_logcount_1d",
+        "previous_gain": 370,
+        "previous_run": "xgboost__add__global_job_logcount_1d",
+        "candidate_sources": [
+          {
+            "source": "historical_neutral",
+            "original_feature": "global_job_logcount_1d"
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_job_1d",
+        "previous_gain": 370,
+        "previous_run": "xgboost__add__peer__lcnt_job_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_job_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__sum_24h",
+        "previous_gain": 345,
+        "previous_run": "xgboost__add__peer__sum_24h",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "sum_24h",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_state_1d",
+        "previous_gain": 310,
+        "previous_run": "xgboost__add__peer__rel_state_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_state_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__amt_vs_cat_7d",
+        "previous_gain": 185,
+        "previous_run": "xgboost__add__peer__amt_vs_cat_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "amt_vs_cat_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__cnt_24h",
+        "previous_gain": 145,
+        "previous_run": "xgboost__add__peer__cnt_24h",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "cnt_24h",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__is_weekend",
+        "previous_gain": 120,
+        "previous_run": "xgboost__add__peer__is_weekend",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "is_weekend",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__mean_amt_prior",
+        "previous_gain": 100,
+        "previous_run": "xgboost__add__peer__mean_amt_prior",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "mean_amt_prior",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__rel_hour_7d",
+        "previous_gain": 80,
+        "previous_run": "xgboost__add__peer__rel_hour_7d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "rel_hour_7d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__lcnt_state_1d",
+        "previous_gain": 20,
+        "previous_run": "xgboost__add__peer__lcnt_state_1d",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "lcnt_state_1d",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      },
+      {
+        "feature": "peer__speed_kmh",
+        "previous_gain": 15,
+        "previous_run": "xgboost__add__peer__speed_kmh",
+        "candidate_sources": [
+          {
+            "source": "teammate_original",
+            "original_feature": "speed_kmh",
+            "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+          }
+        ]
+      }
+    ]
+  },
+  "candidate_audit": [
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "category_past_share",
+      "previous_gain": 6320,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "past_count",
+      "previous_gain": 3575,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_amt_z",
+      "previous_gain": -945,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "has_customer_history",
+      "previous_gain": -1255,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "hour",
+      "previous_gain": -1500,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "gap_seconds",
+      "previous_gain": -1645,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "new_merchant",
+      "previous_gain": -1845,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_nmerch_24h",
+      "previous_gain": -1900,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "hour_sin",
+      "previous_gain": -1955,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "category_mean_to_personal_mean",
+      "previous_gain": -1985,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "amount_to_shrunk_category_mean",
+      "previous_gain": -2045,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "hour_unusualness",
+      "previous_gain": -2075,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "mean_7d_to_past_mean",
+      "previous_gain": -2180,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "category_history_count",
+      "previous_gain": -2625,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "amount_excess_category",
+      "previous_gain": -2690,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "merchant_speed_kmh",
+      "previous_gain": -2750,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_std_prior",
+      "previous_gain": -2815,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "amount_to_mean_7d",
+      "previous_gain": -2890,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_max_prior",
+      "previous_gain": -3075,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "category_mean_to_recent_mean",
+      "previous_gain": -3420,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "supported_category_amount_deviation",
+      "previous_gain": -3755,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "global_category_logmean_7d",
+      "previous_gain": -3780,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_amt_rank",
+      "previous_gain": -3850,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_night_share",
+      "previous_gain": -3855,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "count_1h",
+      "previous_gain": -4110,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "distinct_merchants_1h",
+      "previous_gain": -4305,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "logamt_vs_global_category_7d",
+      "previous_gain": -4395,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "amount_excess_recent7d",
+      "previous_gain": -4640,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "count_24h",
+      "previous_gain": -5005,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "amount_to_past_mean",
+      "previous_gain": -5135,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "amt_over_personal_max",
+      "previous_gain": -5160,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "gap_recent_activity_scale",
+      "previous_gain": -5555,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "past_mean_amt",
+      "previous_gain": -5830,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "previous_merchant_km",
+      "previous_gain": -6445,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "home_merchant_km",
+      "previous_gain": -7370,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_sum_24h",
+      "previous_gain": -7470,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "hour_cos",
+      "previous_gain": -10600,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "amt",
+      "previous_gain": -14365,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "seconds_same_category",
+      "previous_gain": -33130,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "drop",
+      "feature": "personal_ncat_24h",
+      "previous_gain": -37350,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_merchant_1d",
+      "previous_gain": 6430,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_category_1d",
+      "previous_gain": 6015,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_merchant_7d",
+      "previous_gain": 5540,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_category_1d",
+      "previous_gain": 5505,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_merchant_1d",
+      "previous_gain": 5205,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_category_7d",
+      "previous_gain": 4410,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_merchant_7d",
+      "previous_gain": 3885,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "global_category_logcount_7d",
+      "previous_gain": 3660,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__new_category",
+      "previous_gain": 3580,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__amt_ratio_prior",
+      "previous_gain": 3065,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__amt_rank_card",
+      "previous_gain": 2905,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__secs_same_cat",
+      "previous_gain": 2870,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__card_max_prior",
+      "previous_gain": 2625,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__secs_since_prev",
+      "previous_gain": 2385,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__log_amt",
+      "previous_gain": 2250,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__speed_kmh",
+      "previous_gain": 2250,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__hour",
+      "previous_gain": 2230,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__sum_24h",
+      "previous_gain": 2215,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_category_7d",
+      "previous_gain": 2060,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__night_frac_prior",
+      "previous_gain": 1775,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__amt_vs_cat_7d",
+      "previous_gain": 1630,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__amt_z",
+      "previous_gain": 1470,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_job_7d",
+      "previous_gain": 1460,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_hour_1d",
+      "previous_gain": 1445,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__amt_ratio_7d",
+      "previous_gain": 1345,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__cat_lamt_7d",
+      "previous_gain": 1180,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__mean_amt_7d",
+      "previous_gain": 1080,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__is_weekend",
+      "previous_gain": 995,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__ncat_24h",
+      "previous_gain": 970,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__dist_home_merch",
+      "previous_gain": 950,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_state_7d",
+      "previous_gain": 905,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__cnt_24h",
+      "previous_gain": 785,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__amt_over_max",
+      "previous_gain": 735,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_hour_7d",
+      "previous_gain": 545,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__dist_prev_merch",
+      "previous_gain": 440,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_state_7d",
+      "previous_gain": 430,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__nmerch_24h",
+      "previous_gain": 260,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__dow",
+      "previous_gain": 130,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__mean_amt_prior",
+      "previous_gain": 25,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_job_1d",
+      "previous_gain": 10,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_hour_1d",
+      "previous_gain": -55,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__std_amt_prior",
+      "previous_gain": -65,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_state_1d",
+      "previous_gain": -230,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__cnt_1h",
+      "previous_gain": -290,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_state_1d",
+      "previous_gain": -390,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__rel_job_1d",
+      "previous_gain": -560,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_job_7d",
+      "previous_gain": -880,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__lcnt_hour_7d",
+      "previous_gain": -17460,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "catboost",
+      "kind": "add",
+      "feature": "peer__category",
+      "previous_gain": -80225,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "global_category_logmean_7d",
+      "previous_gain": 4485,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "past_count",
+      "previous_gain": 3165,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "merchant",
+      "previous_gain": 2725,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amount_to_past_mean",
+      "previous_gain": 990,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "weekday",
+      "previous_gain": 980,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amount_to_shrunk_category_mean",
+      "previous_gain": 690,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "category_mean_to_recent_mean",
+      "previous_gain": 615,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amount_excess_category",
+      "previous_gain": 490,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "hour_activity_acceleration",
+      "previous_gain": 460,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_amt_rank",
+      "previous_gain": 460,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "count_1h",
+      "previous_gain": 285,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "hour",
+      "previous_gain": 280,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "hour_cos",
+      "previous_gain": 90,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_nmerch_24h",
+      "previous_gain": 55,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_max_prior",
+      "previous_gain": 25,
+      "eligible": true,
+      "reason": "prior positive and currently present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "has_customer_history",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amount_excess_recent7d",
+      "previous_gain": -65,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "gap_recent_activity_scale",
+      "previous_gain": -115,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amt_over_personal_max",
+      "previous_gain": -145,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "hour_sin",
+      "previous_gain": -175,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "home_merchant_km",
+      "previous_gain": -210,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "previous_merchant_km",
+      "previous_gain": -245,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "gap_seconds",
+      "previous_gain": -325,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_amt_z",
+      "previous_gain": -340,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "category_past_share",
+      "previous_gain": -420,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "count_24h",
+      "previous_gain": -440,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_std_prior",
+      "previous_gain": -580,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "merchant_speed_kmh",
+      "previous_gain": -590,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "global_state_share_1d",
+      "previous_gain": -600,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amount_excess_personal",
+      "previous_gain": -775,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "mean_7d_to_past_mean",
+      "previous_gain": -920,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amount_to_mean_7d",
+      "previous_gain": -960,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "logamt_vs_global_category_7d",
+      "previous_gain": -1485,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "past_mean_amt",
+      "previous_gain": -1615,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_night_share",
+      "previous_gain": -2235,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "category_history_count",
+      "previous_gain": -2565,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_sum_24h",
+      "previous_gain": -5320,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "amt",
+      "previous_gain": -10630,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "personal_ncat_24h",
+      "previous_gain": -27145,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "drop",
+      "feature": "seconds_same_category",
+      "previous_gain": -28450,
+      "eligible": false,
+      "reason": "nonpositive or already removed"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_category_1d",
+      "previous_gain": 11010,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_category_7d",
+      "previous_gain": 10555,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_category_1d",
+      "previous_gain": 10040,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "global_merchant_share_7d",
+      "previous_gain": 9920,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_merchant_1d",
+      "previous_gain": 9795,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_merchant_7d",
+      "previous_gain": 9725,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "global_merchant_share_1d",
+      "previous_gain": 9485,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_merchant_1d",
+      "previous_gain": 9050,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_category_7d",
+      "previous_gain": 9010,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_merchant_7d",
+      "previous_gain": 6770,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_job_7d",
+      "previous_gain": 1020,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_job_1d",
+      "previous_gain": 825,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__secs_same_cat",
+      "previous_gain": 815,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__secs_since_prev",
+      "previous_gain": 505,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__dow",
+      "previous_gain": 425,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "global_job_logcount_1d",
+      "previous_gain": 370,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_job_1d",
+      "previous_gain": 370,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__sum_24h",
+      "previous_gain": 345,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_state_1d",
+      "previous_gain": 310,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__amt_vs_cat_7d",
+      "previous_gain": 185,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__cnt_24h",
+      "previous_gain": 145,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__is_weekend",
+      "previous_gain": 120,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__mean_amt_prior",
+      "previous_gain": 100,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_hour_7d",
+      "previous_gain": 80,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_state_1d",
+      "previous_gain": 20,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__speed_kmh",
+      "previous_gain": 15,
+      "eligible": true,
+      "reason": "prior positive and not current winner"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__amt_over_max",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__amt_ratio_7d",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__amt_ratio_prior",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__card_max_prior",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__cnt_1h",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__dist_home_merch",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__log_amt",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__mean_amt_7d",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__ncat_24h",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__new_category",
+      "previous_gain": 0,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__night_frac_prior",
+      "previous_gain": -5,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__std_amt_prior",
+      "previous_gain": -10,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__nmerch_24h",
+      "previous_gain": -70,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__hour",
+      "previous_gain": -110,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__amt_z",
+      "previous_gain": -125,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_state_7d",
+      "previous_gain": -240,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__amt_rank_card",
+      "previous_gain": -280,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "new_merchant",
+      "previous_gain": -400,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__dist_prev_merch",
+      "previous_gain": -460,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "global_state_share_7d",
+      "previous_gain": -505,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_state_7d",
+      "previous_gain": -595,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_job_7d",
+      "previous_gain": -815,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__rel_hour_1d",
+      "previous_gain": -2430,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "global_hour_share_1d",
+      "previous_gain": -2800,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_hour_1d",
+      "previous_gain": -3545,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "global_hour_logcount_1d",
+      "previous_gain": -4040,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__cat_lamt_7d",
+      "previous_gain": -4405,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "global_hour_logcount_7d",
+      "previous_gain": -8160,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__category",
+      "previous_gain": -8380,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    },
+    {
+      "family": "xgboost",
+      "kind": "add",
+      "feature": "peer__lcnt_hour_7d",
+      "previous_gain": -8725,
+      "eligible": false,
+      "reason": "nonpositive or already present"
+    }
+  ],
+  "primary": "Pooled actual six-block OOF official score. Frozen strict positive prior gain>0 determines eligibility, not current results.",
+  "phase1": "Current best40 each family; retest only still-present prior positive single-drop nonwinners. Select best actually tested one or current40; no merged deletions.",
+  "phase2": "Lock phase1 winner; independently add absent previous positive single-add nonwinners. No negative/zero candidates, cumulative additions, Cartesian pairs or new features.",
+  "near_zero": "No invented tolerance: positive means prior pooled integer score gain>0, even10/25points. All small effects shown; not statistical significance.",
+  "verification": "Only changed final winner per family receives one6fold high-config check against prior high-config current-best40 baseline;<=12extra fits.",
+  "no_test_or_kaggle_or_push": true,
+  "old_depth10_campaign_remains_paused": true,
+  "drop_fits": 90,
+  "planned_add_fits": 384
+}

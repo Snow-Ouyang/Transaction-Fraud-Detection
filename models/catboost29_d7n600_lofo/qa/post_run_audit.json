@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "fits_revalidated": 150,
+  "candidates_recomputed": 30,
+  "exactly_one_drop": true,
+  "all_thresholds_metrics_recomputed": true,
+  "native_params_ID_prob_schema_source_hashes_verified": true,
+  "no_new_training": true,
+  "no_official_test": true
+}

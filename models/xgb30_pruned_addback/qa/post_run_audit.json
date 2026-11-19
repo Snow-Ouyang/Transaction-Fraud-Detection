@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "new_fits_verified": 35,
+  "reused_baseline_fits": 5,
+  "all8_threshold_metric_sets_recomputed": true,
+  "seven_exact_old_pruned_candidates": true,
+  "fit_only_vocab_verified": true,
+  "native_ID_prob_schema_source_hashes_verified": true,
+  "no_union_or_adoption": true,
+  "no_training": true,
+  "no_test": true
+}

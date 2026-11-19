@@ -1,0 +1,14 @@
+{
+  "status": "covered by full30 independent LOFO;no separate training",
+  "source": "models/xgb30_context_full_lofo/results.json",
+  "removed": "merchant_speed_kmh",
+  "without_speed_score": 259825,
+  "with_speed_score": 260755,
+  "addback_gain": 930,
+  "period_addback_gains": [
+    660,
+    215,
+    55
+  ],
+  "all_passed": true
+}

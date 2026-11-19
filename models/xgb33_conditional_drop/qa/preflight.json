@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "fixed_removed": "personal_amt_rank",
+  "baseline_inputs": 33,
+  "baseline_score_exact": 255555,
+  "candidates": [
+    "peer__lcnt_category_7d",
+    "hour_cos",
+    "global_state_share_1d",
+    "personal_amt_z",
+    "personal_night_share",
+    "past_count"
+  ],
+  "candidate_inputs": 32,
+  "new_fits": 30,
+  "baseline_fits_reused": 5,
+  "fixed_parameters": true,
+  "prior_only_thresholds": true,
+  "common_future_IDs": true
+}

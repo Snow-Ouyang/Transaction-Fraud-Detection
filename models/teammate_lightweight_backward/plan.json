@@ -1,0 +1,100 @@
+{
+  "source_plan_sha256": "fb9eacbc5030312b21e9c222ad47f4d64dd2c6848a7b70d3ec0a1954e9b711ff",
+  "source_feature_manifest_sha256": "35d4230dae7c9484d62bd1f87f51527b6b4cef06f60c1b8c870564fcfe888399",
+  "features": [
+    "amt",
+    "log_amt",
+    "hour",
+    "dow",
+    "is_weekend",
+    "dist_home_merch",
+    "secs_since_prev",
+    "cnt_1h",
+    "cnt_24h",
+    "sum_24h",
+    "mean_amt_prior",
+    "amt_ratio_prior",
+    "dist_prev_merch",
+    "speed_kmh",
+    "new_merchant",
+    "new_category",
+    "category",
+    "rel_category_1d",
+    "lcnt_category_1d",
+    "rel_category_7d",
+    "lcnt_category_7d",
+    "rel_merchant_1d",
+    "lcnt_merchant_1d",
+    "rel_merchant_7d",
+    "lcnt_merchant_7d",
+    "rel_hour_1d",
+    "lcnt_hour_1d",
+    "rel_hour_7d",
+    "lcnt_hour_7d",
+    "rel_state_1d",
+    "lcnt_state_1d",
+    "rel_state_7d",
+    "lcnt_state_7d",
+    "rel_job_1d",
+    "lcnt_job_1d",
+    "rel_job_7d",
+    "lcnt_job_7d",
+    "card_max_prior",
+    "amt_over_max",
+    "nmerch_24h",
+    "ncat_24h",
+    "secs_same_cat",
+    "amt_rank_card",
+    "std_amt_prior",
+    "amt_z",
+    "night_frac_prior",
+    "mean_amt_7d",
+    "amt_ratio_7d",
+    "cat_lamt_7d",
+    "amt_vs_cat_7d"
+  ],
+  "model_common": {
+    "iterations": 800,
+    "learning_rate": 0.05,
+    "depth": 8,
+    "random_seed": 42,
+    "verbose": 0,
+    "thread_count": -1,
+    "allow_writing_files": false
+  },
+  "configs": [
+    {
+      "id": "baseline_d8_n800",
+      "depth": 8,
+      "iterations": 800
+    },
+    {
+      "id": "d7_n800",
+      "depth": 7,
+      "iterations": 800
+    },
+    {
+      "id": "d6_n800",
+      "depth": 6,
+      "iterations": 800
+    },
+    {
+      "id": "d6_n600",
+      "depth": 6,
+      "iterations": 600
+    },
+    {
+      "id": "d5_n600",
+      "depth": 5,
+      "iterations": 600
+    }
+  ],
+  "workers": 3,
+  "threads": 4,
+  "score_tolerance": 200,
+  "minimum_speedup_fraction": 0.15,
+  "selection": "Fastest median pure fit of 6 folds with score >= baseline-200 and median speedup >=15%; else retain baseline. Compare matched concurrency; user feedback can override before policy lock.",
+  "backward": "Each full round independently drop all remaining variables, highest gain; accept if gain>=-200 including equality, stop without deleting if best<-200. Per-step, not cumulative. Retain path maximum and final slim.",
+  "metric": "Original teammate six-block OOF and original best_threshold actual >=score; OOF reused for selection not independent holdout",
+  "no_test_or_submission": true
+}

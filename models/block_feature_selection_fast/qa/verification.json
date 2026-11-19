@@ -1,0 +1,19 @@
+{
+  "all_passed": true,
+  "drop": {
+    "all_passed": true,
+    "fits_checked": 480,
+    "rows_checked": 112239680,
+    "all_scores_recomputed": true,
+    "source_manifest_sha256": "04a1dbfbed1db133e067cb9e9aa60925f68c3f59a8b5b4490766a75406ac80f1"
+  },
+  "add": {
+    "all_passed": true,
+    "fits_checked": 630,
+    "rows_checked": 147314580,
+    "all_scores_recomputed": true,
+    "source_manifest_sha256": "04a1dbfbed1db133e067cb9e9aa60925f68c3f59a8b5b4490766a75406ac80f1"
+  },
+  "addition_lock_sha256": "d8e735df84cb3ab6a811e809a529ec2154b33b7e1e020c6748b1782ae9ee71be",
+  "no_test_access": true
+}

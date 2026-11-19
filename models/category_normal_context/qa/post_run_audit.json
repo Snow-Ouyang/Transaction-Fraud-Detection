@@ -1,0 +1,8 @@
+{
+  "all_passed": true,
+  "independent_encoding_rows": 46,
+  "independent_threshold_curves": 16,
+  "monthly_cost_decomposition": true,
+  "all15_native_and_probability_hashes": true,
+  "source_sha256": "23e5cdc8992b064f705a46e34eb38d7d9c8254b62231daa241a1ef14c51b1672"
+}

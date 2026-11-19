@@ -1,0 +1,15 @@
+{
+  "training_static_vs_card_risk_exact": true,
+  "old_test_risk_reproduced_exact": true,
+  "test_rows": 469843,
+  "test_rows_any_risk_feature_changed": 9180,
+  "test_rows_strength_changed": 9179,
+  "test_rows_age_changed": 476,
+  "test_changed_rows_in_ambiguous_card_groups": 8627,
+  "test_prior_flag_raw_card": 17098,
+  "test_prior_flag_static_key": 16646,
+  "prior_flag_added_by_static": 9,
+  "prior_flag_removed_by_static": 461,
+  "literal_reference_checks": 130,
+  "limitation": "Feature-construction audit only. No changed fraud predictions, model fits, thresholds or submissions; performance effect unknown. Existing static-key equivalence checked on all train rows."
+}

@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "new_fits": 150,
+  "baseline29_score": 258010,
+  "previous_d8n800_same29_score": 258130,
+  "positive_drops": 16,
+  "best_drop": "personal_std_prior",
+  "best_inputs": 28,
+  "best_score": 259480,
+  "gain": 1470,
+  "outer_gains": [
+    330,
+    975,
+    165
+  ],
+  "metadata_recovery_no_retraining": true,
+  "post_cleanup": {
+    "all_passed": true,
+    "removed_nonwinner_predictions": 140,
+    "removed_bytes": 308525018,
+    "kept_baseline_and_winner_predictions": 10,
+    "kept_hashes_verified": true,
+    "all150fits_QA_before_cleanup": true,
+    "original_manifest_unchanged": true,
+    "no_retraining": true
+  }
+}

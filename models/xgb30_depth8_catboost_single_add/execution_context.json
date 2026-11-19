@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "pipeline_session": 77133,
+  "automation_id": "xgboost-8",
+  "workers": 4,
+  "threads": 4,
+  "new_candidates": 39,
+  "new_fits": 195,
+  "prior_audited_candidates": 5,
+  "depth8_baseline": 260140,
+  "prior_cleaned_nonwinner_probabilities": true,
+  "post_training_pipeline": "independent audit then guarded cleanup and summary"
+}

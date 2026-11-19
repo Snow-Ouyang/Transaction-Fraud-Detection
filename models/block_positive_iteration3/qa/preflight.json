@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "blocks": 6,
+  "baseline_scores": {
+    "catboost": 483335,
+    "xgboost": 494070
+  },
+  "high_baseline_scores": {
+    "catboost": 481340,
+    "xgboost": 494070
+  },
+  "deletion_candidates": 2,
+  "catboost_additions": 29,
+  "xgboost_additions": 2,
+  "planned_core_fits": 198,
+  "reused_baseline_fits": 24,
+  "all_possible_prior_duplicate_sets_excluded": true,
+  "unchanged_models_and_source_hashes_verified": true
+}

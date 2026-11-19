@@ -40,3 +40,10 @@ report_zh.*
 *.key
 .DS_Store
 Thumbs.db
+
+# Local cleanup ledger and reproducible scratch outputs
+/cleanup_20261119/
+/.repro-*/
+*.npy
+*.npz
+*.parquet

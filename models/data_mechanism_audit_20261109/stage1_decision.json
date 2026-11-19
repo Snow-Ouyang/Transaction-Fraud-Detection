@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "next_stage_started": false,
+  "research_claim": "Data-support/phase mismatch and concrete risk identity inconsistency warrant revising evaluation priorities.",
+  "unknowns": [
+    "Exact data generation/label-sampling mechanism",
+    "Hidden labels and public-score error decomposition",
+    "Public impact of correcting risk identity",
+    "Best weighting/evaluation design"
+  ],
+  "public_champion_unchanged": 151190,
+  "no_new_model_or_submission": true
+}

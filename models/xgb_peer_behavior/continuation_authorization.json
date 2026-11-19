@@ -1,0 +1,9 @@
+{
+  "continue_until_local_convergence": true,
+  "source": "User:持续追踪进度，完成后进行持续迭代，直到模型分数无法提升",
+  "recorded_utc": "2026-10-26T00:32:19.758668+00:00",
+  "supersedes": "Original4hour soft dispatch cap only; preserve original frozen plan/source bytes",
+  "scope": "Current40 declared candidates, strict positive-only shrinking pools, no additional feature batches or HPO",
+  "recovery_entry": "models/xgb_peer_behavior/resume_until_convergence.py",
+  "launch_only_after": "Original controller confirmed complete with SOFT_TIME_BUDGET and no live lock; no duplicate active controller"
+}

@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "fits_checked": 60,
+  "prediction_rows_checked": 14029960,
+  "timing_fields_verified": 60,
+  "source_hashes_verified": true,
+  "floor_and_speed_eligibility_recomputed": true,
+  "no_test_access": true
+}

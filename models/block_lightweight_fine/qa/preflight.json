@@ -1,0 +1,16 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "new_configurations": 10,
+  "new_fits": 60,
+  "reused_baseline_fits": 12,
+  "score_floors": {
+    "catboost": 467730,
+    "xgboost": 477635
+  },
+  "baseline_mean_training_seconds": {
+    "catboost": 269.5444846499983,
+    "xgboost": 170.5619629833333
+  },
+  "checks": "Prior final QA/selected probability provenance; ordered40 features; unchanged source cache hashes; depth/tree-only changes; score/time selection rule frozen."
+}

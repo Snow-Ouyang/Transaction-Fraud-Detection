@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-10-23T18:16:28.994785+00:00",
+  "hashes": {
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\training_policy\\run_policy.py": "63e69c799cc02cc3277efdb02cbda4c65b807d74fd116a4636a35d0040e5d94a",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\training_policy\\protocol.json": "2f773e33f448e57e6374bcb1ce2bd0ec9790670bf2db0e832fedc8dbb8d7b865",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\context_retuning\\selected_models.json": "af425e897bcc299e3a41e302ccdcec0b5f51b1ec32dc28d2b67a88742a42395b",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\selected_feature_engineering\\feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\new_context\\new_features.pkl": "79692c7726b07e73d2691e64bc1b3a9ed5cddf4cc859a14eee2b451e86f3eaba",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\capacity_comparison\\model_io.py": "252d97e8539384e8151ab30dedc7a11944f2326a9349bb2fe5d11402525440d3",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\core_baseline\\run_core.py": "91f1bd43c2daf7fdd74828dbff8c5f859f1bcdda1a846aad4712947cd727e5a6",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\scripts\\predict_context40.py": "894b4f5d146e188d81ded70d5d868ee62dd845691bbfcad8c20b10b05b547eeb",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\fraudTest.csv": "ca9c0384dcc559c78210749345779dc744c9ab36e648feea660aef431a6a1cce",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\earlier_engineering_ablation\\runs\\catboost__single__amount_excess_personal\\result.json": "461a534bcb2d6320ac58ddbf80ebf5ae77b9c1a9f67a9197a2cba79be87c4a24",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\earlier_engineering_ablation\\runs\\catboost__single__amount_excess_personal\\D1_scores.npz": "d8d9d951739989dfeec10731419b78bb1e7d1e9c37e69f1b865fc2e21d92bd68",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\earlier_engineering_ablation\\runs\\catboost__single__amount_excess_personal\\D2_scores.npz": "dbd1422b73c74761dc6d33f7501dd301c6c2d9b949ab037ff7b8576ca0c39227",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\earlier_engineering_ablation\\runs\\catboost__single__amount_excess_personal\\D3_scores.npz": "da63543c05a3fe6ecc6ee58ee9e4f33a0812f8621b8ace570480a4f93d77bfd0",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\context_addback\\runs\\xgboost__single__global_state_share_1d\\result.json": "8761470a0211abd7901998dd98455405b96e467600190ee21b7734de06b26774",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\context_addback\\runs\\xgboost__single__global_state_share_1d\\D1_scores.npz": "614b60412f5a983307820335c3a0450e628d0ef9e765dab244162ad5c63883a1",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\context_addback\\runs\\xgboost__single__global_state_share_1d\\D2_scores.npz": "162de93d34c0351c58330ac0193ce6400e10eecf64aff69d991d88f3dce7a873",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\context_addback\\runs\\xgboost__single__global_state_share_1d\\D3_scores.npz": "ab7b14e181289fa4e7940b29e30cac14df54147fb254819720ef4123b0ebfde9"
+  }
+}

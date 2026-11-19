@@ -1,0 +1,10 @@
+{
+  "reason": "WinError5 creating raw CSV hardlinks; occurred before any fit.",
+  "adaptation": "Original code cells unchanged; after config cell1 override DATA_DIR and OUT_DIR only. No raw copy, model, feature, parameter, CV or threshold change.",
+  "original_manifest_preserved": true,
+  "new_fits_repeated": 0,
+  "hashes": {
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\teammate_comparison\\resume_comparison.py": "0227df6d2df95553d93b18129403fd824e006b5ce7babc0ffc34692f383a0706",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\teammate_comparison\\replay_paths.py": "02d49d064b7de7151a8d2dccb309b114f3c81dff710869bf1de3565f3e108dd9"
+  }
+}

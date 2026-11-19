@@ -1,0 +1,21 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "outer_block": 3,
+      "decision_flips": 0,
+      "max_abs_probability_change": 0.0
+    },
+    {
+      "outer_block": 4,
+      "decision_flips": 0,
+      "max_abs_probability_change": 0.0
+    },
+    {
+      "outer_block": 5,
+      "decision_flips": 0,
+      "max_abs_probability_change": 0.0
+    }
+  ],
+  "not_a_test_comparison": true
+}

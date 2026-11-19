@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "drop_fits": 90,
+  "add_fits": 384,
+  "confirmation_fits": 12,
+  "total_new_fits": 486,
+  "no_test_access": true,
+  "source_manifest_sha256": "2f0d783bec9886602c35343e9e200b3169dfd5009d3e5247a1b2b76d74b44768",
+  "timings_sha256": "0a2ea9820f7d95de896698e1131d9533da1ff5a52fa585300dcad8c7284fd4f2"
+}

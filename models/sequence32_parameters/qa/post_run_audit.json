@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "new_fit_audits": 30,
+  "fit_only_vocabularies": 60,
+  "metric_sets": 28,
+  "independent_cost_curves": 28,
+  "source_hashes": true,
+  "baseline_exact": true,
+  "winner": "lambda5",
+  "gain": 175,
+  "lock_released": true,
+  "source_sha256": "e5fa164d7e0a792c3b23f1c53d897ce0b7b33630123042635b82e526e24a2c72",
+  "report_sha256": "166601b803402a0330972c35b8801cb8e62085f00c3d12726b47f7a06497a927"
+}

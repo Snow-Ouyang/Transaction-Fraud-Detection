@@ -1,0 +1,19 @@
+{
+  "status": "complete; all QA passed",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/block_positive_iteration3/run_iteration.py",
+  "workers": 6,
+  "threads_per_fit": 4,
+  "planned_drop_fits": 12,
+  "planned_add_fits": 186,
+  "planned_core_fits": 198,
+  "conditional_confirmation_max_fits": 12,
+  "reused_baseline_fits": 24,
+  "progress": "models/block_positive_iteration3/progress.json",
+  "log": "models/block_positive_iteration3/execution.log",
+  "final_qa": "models/block_positive_iteration3/qa/completion.json",
+  "do_not_duplicate": true,
+  "no_kaggle_or_push": true,
+  "session_id": 40142,
+  "completed_utc": "2026-10-25T00:16:50.298373+00:00",
+  "total_new_fits": 204
+}

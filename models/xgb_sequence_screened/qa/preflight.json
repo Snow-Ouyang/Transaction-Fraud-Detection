@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "baseline_exact_score": 260195,
+  "initial_inputs": 35,
+  "public_score_user_reported": 150005,
+  "candidates": 16,
+  "first_round_fits": 80,
+  "baseline5_fits_reused": true,
+  "workers": 6,
+  "threads": 4,
+  "no_official_test": true
+}

@@ -1,0 +1,895 @@
+{
+  "declared": [
+    {
+      "name": "cy_person_day_7d_phase_mismatch",
+      "context": "person",
+      "period": "day",
+      "days": 7,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_day_7d_kernel_surprise",
+      "context": "person",
+      "period": "day",
+      "days": 7,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_day_7d_concentration",
+      "context": "person",
+      "period": "day",
+      "days": 7,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_day_30d_phase_mismatch",
+      "context": "person",
+      "period": "day",
+      "days": 30,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_day_30d_kernel_surprise",
+      "context": "person",
+      "period": "day",
+      "days": 30,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_day_30d_concentration",
+      "context": "person",
+      "period": "day",
+      "days": 30,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_day_center_shift",
+      "context": "person",
+      "period": "day",
+      "op": "center_shift"
+    },
+    {
+      "name": "cy_person_day_concentration_shift",
+      "context": "person",
+      "period": "day",
+      "op": "concentration_shift"
+    },
+    {
+      "name": "cy_person_week_7d_phase_mismatch",
+      "context": "person",
+      "period": "week",
+      "days": 7,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_week_7d_kernel_surprise",
+      "context": "person",
+      "period": "week",
+      "days": 7,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_week_7d_concentration",
+      "context": "person",
+      "period": "week",
+      "days": 7,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_week_30d_phase_mismatch",
+      "context": "person",
+      "period": "week",
+      "days": 30,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_week_30d_kernel_surprise",
+      "context": "person",
+      "period": "week",
+      "days": 30,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_week_30d_concentration",
+      "context": "person",
+      "period": "week",
+      "days": 30,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_week_center_shift",
+      "context": "person",
+      "period": "week",
+      "op": "center_shift"
+    },
+    {
+      "name": "cy_person_week_concentration_shift",
+      "context": "person",
+      "period": "week",
+      "op": "concentration_shift"
+    },
+    {
+      "name": "cy_person_category_day_7d_phase_mismatch",
+      "context": "person_category",
+      "period": "day",
+      "days": 7,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_category_day_7d_kernel_surprise",
+      "context": "person_category",
+      "period": "day",
+      "days": 7,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_category_day_7d_concentration",
+      "context": "person_category",
+      "period": "day",
+      "days": 7,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_category_day_30d_phase_mismatch",
+      "context": "person_category",
+      "period": "day",
+      "days": 30,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_category_day_30d_kernel_surprise",
+      "context": "person_category",
+      "period": "day",
+      "days": 30,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_category_day_30d_concentration",
+      "context": "person_category",
+      "period": "day",
+      "days": 30,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_category_day_center_shift",
+      "context": "person_category",
+      "period": "day",
+      "op": "center_shift"
+    },
+    {
+      "name": "cy_person_category_day_concentration_shift",
+      "context": "person_category",
+      "period": "day",
+      "op": "concentration_shift"
+    },
+    {
+      "name": "cy_person_category_week_7d_phase_mismatch",
+      "context": "person_category",
+      "period": "week",
+      "days": 7,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_category_week_7d_kernel_surprise",
+      "context": "person_category",
+      "period": "week",
+      "days": 7,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_category_week_7d_concentration",
+      "context": "person_category",
+      "period": "week",
+      "days": 7,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_category_week_30d_phase_mismatch",
+      "context": "person_category",
+      "period": "week",
+      "days": 30,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_category_week_30d_kernel_surprise",
+      "context": "person_category",
+      "period": "week",
+      "days": 30,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_category_week_30d_concentration",
+      "context": "person_category",
+      "period": "week",
+      "days": 30,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_category_week_center_shift",
+      "context": "person_category",
+      "period": "week",
+      "op": "center_shift"
+    },
+    {
+      "name": "cy_person_category_week_concentration_shift",
+      "context": "person_category",
+      "period": "week",
+      "op": "concentration_shift"
+    },
+    {
+      "name": "cy_person_merchant_day_7d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 7,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_merchant_day_7d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 7,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_merchant_day_7d_concentration",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 7,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_merchant_day_30d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 30,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_merchant_day_30d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 30,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_merchant_day_30d_concentration",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 30,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_merchant_day_center_shift",
+      "context": "person_merchant",
+      "period": "day",
+      "op": "center_shift"
+    },
+    {
+      "name": "cy_person_merchant_day_concentration_shift",
+      "context": "person_merchant",
+      "period": "day",
+      "op": "concentration_shift"
+    },
+    {
+      "name": "cy_person_merchant_week_7d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 7,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_merchant_week_7d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 7,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_merchant_week_7d_concentration",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 7,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_merchant_week_30d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 30,
+      "op": "phase_mismatch"
+    },
+    {
+      "name": "cy_person_merchant_week_30d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 30,
+      "op": "kernel_surprise"
+    },
+    {
+      "name": "cy_person_merchant_week_30d_concentration",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 30,
+      "op": "concentration"
+    },
+    {
+      "name": "cy_person_merchant_week_center_shift",
+      "context": "person_merchant",
+      "period": "week",
+      "op": "center_shift"
+    },
+    {
+      "name": "cy_person_merchant_week_concentration_shift",
+      "context": "person_merchant",
+      "period": "week",
+      "op": "concentration_shift"
+    }
+  ],
+  "retained": [
+    {
+      "name": "cy_person_day_7d_phase_mismatch",
+      "context": "person",
+      "period": "day",
+      "days": 7,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_7d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_day_7d_kernel_surprise",
+      "context": "person",
+      "period": "day",
+      "days": 7,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_7d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_day_7d_concentration",
+      "context": "person",
+      "period": "day",
+      "days": 7,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_7d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_day_30d_phase_mismatch",
+      "context": "person",
+      "period": "day",
+      "days": 30,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_30d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_day_30d_kernel_surprise",
+      "context": "person",
+      "period": "day",
+      "days": 30,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_30d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_day_30d_concentration",
+      "context": "person",
+      "period": "day",
+      "days": 30,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_30d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_day_center_shift",
+      "context": "person",
+      "period": "day",
+      "op": "center_shift",
+      "definition": "1-cos(angle between7d and30d first circular moments),undefined if either concentration<=1e-8.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_center_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_day_concentration_shift",
+      "context": "person",
+      "period": "day",
+      "op": "concentration_shift",
+      "definition": "7d first-moment concentration minus30d concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_day_concentration_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_day_7d_phase_mismatch",
+      "context": "person_category",
+      "period": "day",
+      "days": 7,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_7d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_day_7d_kernel_surprise",
+      "context": "person_category",
+      "period": "day",
+      "days": 7,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_7d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_day_7d_concentration",
+      "context": "person_category",
+      "period": "day",
+      "days": 7,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_7d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_day_30d_phase_mismatch",
+      "context": "person_category",
+      "period": "day",
+      "days": 30,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_30d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_category_day_30d_kernel_surprise",
+      "context": "person_category",
+      "period": "day",
+      "days": 30,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_30d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_category_day_30d_concentration",
+      "context": "person_category",
+      "period": "day",
+      "days": 30,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_30d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_category_day_center_shift",
+      "context": "person_category",
+      "period": "day",
+      "op": "center_shift",
+      "definition": "1-cos(angle between7d and30d first circular moments),undefined if either concentration<=1e-8.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_center_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_day_concentration_shift",
+      "context": "person_category",
+      "period": "day",
+      "op": "concentration_shift",
+      "definition": "7d first-moment concentration minus30d concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_day_concentration_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_day_7d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 7,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_7d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_day_7d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 7,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_7d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_day_7d_concentration",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 7,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_7d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_day_30d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 30,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_30d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_merchant_day_30d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 30,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_30d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_merchant_day_30d_concentration",
+      "context": "person_merchant",
+      "period": "day",
+      "days": 30,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_30d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_merchant_day_center_shift",
+      "context": "person_merchant",
+      "period": "day",
+      "op": "center_shift",
+      "definition": "1-cos(angle between7d and30d first circular moments),undefined if either concentration<=1e-8.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_center_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_day_concentration_shift",
+      "context": "person_merchant",
+      "period": "day",
+      "op": "concentration_shift",
+      "definition": "7d first-moment concentration minus30d concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_day_concentration_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_week_7d_phase_mismatch",
+      "context": "person",
+      "period": "week",
+      "days": 7,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_7d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_week_7d_kernel_surprise",
+      "context": "person",
+      "period": "week",
+      "days": 7,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_7d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_week_7d_concentration",
+      "context": "person",
+      "period": "week",
+      "days": 7,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_7d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_week_30d_phase_mismatch",
+      "context": "person",
+      "period": "week",
+      "days": 30,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_30d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_week_30d_kernel_surprise",
+      "context": "person",
+      "period": "week",
+      "days": 30,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_30d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_week_30d_concentration",
+      "context": "person",
+      "period": "week",
+      "days": 30,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_30d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_week_center_shift",
+      "context": "person",
+      "period": "week",
+      "op": "center_shift",
+      "definition": "1-cos(angle between7d and30d first circular moments),undefined if either concentration<=1e-8.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_center_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_week_concentration_shift",
+      "context": "person",
+      "period": "week",
+      "op": "concentration_shift",
+      "definition": "7d first-moment concentration minus30d concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_week_concentration_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_week_7d_phase_mismatch",
+      "context": "person_category",
+      "period": "week",
+      "days": 7,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_7d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_week_7d_kernel_surprise",
+      "context": "person_category",
+      "period": "week",
+      "days": 7,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_7d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_week_7d_concentration",
+      "context": "person_category",
+      "period": "week",
+      "days": 7,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_7d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_week_30d_phase_mismatch",
+      "context": "person_category",
+      "period": "week",
+      "days": 30,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_30d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_category_week_30d_kernel_surprise",
+      "context": "person_category",
+      "period": "week",
+      "days": 30,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_30d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_category_week_30d_concentration",
+      "context": "person_category",
+      "period": "week",
+      "days": 30,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_30d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_category_week_center_shift",
+      "context": "person_category",
+      "period": "week",
+      "op": "center_shift",
+      "definition": "1-cos(angle between7d and30d first circular moments),undefined if either concentration<=1e-8.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_center_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_category_week_concentration_shift",
+      "context": "person_category",
+      "period": "week",
+      "op": "concentration_shift",
+      "definition": "7d first-moment concentration minus30d concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_category_week_concentration_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_week_7d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 7,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_7d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_week_7d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 7,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_7d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_week_7d_concentration",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 7,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_7d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_week_30d_phase_mismatch",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 30,
+      "op": "phase_mismatch",
+      "definition": "R - current unit-phase dot past first circular moment;R is resultant concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_30d_phase_mismatch.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_merchant_week_30d_kernel_surprise",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 30,
+      "op": "kernel_surprise",
+      "definition": "-log((1.5+2*dot(first moment)+.5*dot(second moment))/4+.001);nonnegative squared-cosine mixture kernel.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_30d_kernel_surprise.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_merchant_week_30d_concentration",
+      "context": "person_merchant",
+      "period": "week",
+      "days": 30,
+      "op": "concentration",
+      "definition": "Norm of past first circular moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_30d_concentration.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "cy_person_merchant_week_center_shift",
+      "context": "person_merchant",
+      "period": "week",
+      "op": "center_shift",
+      "definition": "1-cos(angle between7d and30d first circular moments),undefined if either concentration<=1e-8.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_center_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    },
+    {
+      "name": "cy_person_merchant_week_concentration_shift",
+      "context": "person_merchant",
+      "period": "week",
+      "op": "concentration_shift",
+      "definition": "7d first-moment concentration minus30d concentration.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_cyclic_continuation\\batch1\\columns\\cy_person_merchant_week_concentration_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0009201736854559813
+    }
+  ],
+  "excluded": []
+}

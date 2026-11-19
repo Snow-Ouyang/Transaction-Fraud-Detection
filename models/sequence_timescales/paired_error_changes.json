@@ -1,0 +1,51 @@
+[
+  {
+    "name": "baseline",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 0,
+    "false_alarms_removed": 0,
+    "new_false_alarms": 0
+  },
+  {
+    "name": "short6h",
+    "fraud_recovered": 1,
+    "new_fraud_misses": 6,
+    "false_alarms_removed": 30,
+    "new_false_alarms": 54
+  },
+  {
+    "name": "long48h",
+    "fraud_recovered": 1,
+    "new_fraud_misses": 4,
+    "false_alarms_removed": 40,
+    "new_false_alarms": 40
+  },
+  {
+    "name": "last5",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 3,
+    "false_alarms_removed": 23,
+    "new_false_alarms": 16
+  },
+  {
+    "name": "decay6h",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 2,
+    "false_alarms_removed": 24,
+    "new_false_alarms": 31
+  },
+  {
+    "name": "span",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 1,
+    "false_alarms_removed": 19,
+    "new_false_alarms": 12
+  },
+  {
+    "name": "decay_span",
+    "fraud_recovered": 1,
+    "new_fraud_misses": 2,
+    "false_alarms_removed": 26,
+    "new_false_alarms": 34
+  }
+]

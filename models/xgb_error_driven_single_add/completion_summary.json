@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "candidates": 24,
+  "screened_out": 0,
+  "new_fits": 120,
+  "positive": 0,
+  "negative": 24,
+  "best": {
+    "rank": 1,
+    "feature": "ef_small30_24h_small_samecategory_share",
+    "score": 260580,
+    "gain": -175,
+    "Q4": -120,
+    "Q1": -25,
+    "Q2": -30,
+    "FP_delta": 35,
+    "FN_delta": 0
+  },
+  "retained_inputs": 30,
+  "retained_local_score": 260755,
+  "public_score_user_reported": 150945,
+  "session_exit_code": 0,
+  "lock_released": true,
+  "no_official_test": true
+}

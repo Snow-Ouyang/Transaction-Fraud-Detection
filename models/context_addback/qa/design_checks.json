@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "checks": [
+    "Absent-only neutral singles from both rounds",
+    "Exclude already-present and non-neutral fields",
+    "Joint branch construction and deduplication",
+    "No-eligible case schedules zero fits"
+  ],
+  "synthetic_only": true
+}

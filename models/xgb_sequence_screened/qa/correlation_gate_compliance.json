@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "all_trained_added_columns_in_passed_set": true,
+  "excluded_columns_never_trained": true,
+  "threshold": 0.95,
+  "screened_rows": 1402996
+}

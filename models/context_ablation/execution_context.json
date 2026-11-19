@@ -1,0 +1,12 @@
+{
+  "status": "complete; QA passed; findings generated",
+  "exec_session_id": 27280,
+  "functions_wait_cell_id": "374",
+  "command": "C:/ProgramData/anaconda3/python.exe models/context_ablation/run_ablation.py",
+  "followup_automation_id": "automation-2",
+  "check_interval_hours": 4,
+  "instruction": "Experiment complete; no further polling or training. Read FINDINGS.md and selected_models.json. Do not mechanically combine deletions. Kaggle upload only on explicit user request; no new submission generated.",
+  "completed_fits": 234,
+  "completed_configurations": 78,
+  "followup_automation_status": "deleted"
+}

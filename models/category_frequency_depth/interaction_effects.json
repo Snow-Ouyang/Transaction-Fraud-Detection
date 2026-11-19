@@ -1,0 +1,196 @@
+{
+  "unit": "score per10000",
+  "contrasts": [
+    {
+      "effect": "category_addition",
+      "condition": {
+        "depth": 8,
+        "frequency_enabled": false
+      },
+      "window_effects": [
+        -17875.69427267208,
+        -7388.712623786174,
+        -18853.273247080488
+      ],
+      "mean_effect": -14705.893381179581
+    },
+    {
+      "effect": "category_addition",
+      "condition": {
+        "depth": 8,
+        "frequency_enabled": true
+      },
+      "window_effects": [
+        -88.37219761192682,
+        -108.56327917187355,
+        41.79386538741073
+      ],
+      "mean_effect": -51.71387046546321
+    },
+    {
+      "effect": "frequency_addition",
+      "condition": {
+        "depth": 8,
+        "category_enabled": false
+      },
+      "window_effects": [
+        -56.89100762294538,
+        30.04518796269531,
+        19.988370402674718
+      ],
+      "mean_effect": -2.2858164191917845
+    },
+    {
+      "effect": "frequency_addition",
+      "condition": {
+        "depth": 8,
+        "category_enabled": true
+      },
+      "window_effects": [
+        17730.431067437206,
+        7310.194532576996,
+        18915.05548287057
+      ],
+      "mean_effect": 14651.893694294924
+    },
+    {
+      "effect": "category_x_frequency",
+      "condition": {
+        "depth": 8
+      },
+      "window_effects": [
+        17787.322075060154,
+        7280.149344614301,
+        18895.067112467896
+      ],
+      "mean_effect": 14654.179510714117
+    },
+    {
+      "effect": "category_addition",
+      "condition": {
+        "depth": 10,
+        "frequency_enabled": false
+      },
+      "window_effects": [
+        -29719.817409098065,
+        -7079.848091529661,
+        -10463.609051703252
+      ],
+      "mean_effect": -15754.424850776993
+    },
+    {
+      "effect": "category_addition",
+      "condition": {
+        "depth": 10,
+        "frequency_enabled": true
+      },
+      "window_effects": [
+        -41.82500955679052,
+        -104.55725411018193,
+        14.536996656491283
+      ],
+      "mean_effect": -43.94842233682706
+    },
+    {
+      "effect": "frequency_addition",
+      "condition": {
+        "depth": 10,
+        "category_enabled": false
+      },
+      "window_effects": [
+        -70.15808054687295,
+        -12.819280197417356,
+        -55.119445655861
+      ],
+      "mean_effect": -46.03226880005044
+    },
+    {
+      "effect": "frequency_addition",
+      "condition": {
+        "depth": 10,
+        "category_enabled": true
+      },
+      "window_effects": [
+        29607.8343189944,
+        6962.471557222062,
+        10423.026602703882
+      ],
+      "mean_effect": 15664.444159640114
+    },
+    {
+      "effect": "category_x_frequency",
+      "condition": {
+        "depth": 10
+      },
+      "window_effects": [
+        29677.992399541276,
+        6975.290837419479,
+        10478.146048359742
+      ],
+      "mean_effect": 15710.476428440166
+    },
+    {
+      "effect": "depth8_minus_depth10",
+      "condition": {
+        "category_enabled": false,
+        "frequency_enabled": false
+      },
+      "window_effects": [
+        -5.62164106946102,
+        -46.8704932218061,
+        -92.6733536851284
+      ],
+      "mean_effect": -48.388495992131844
+    },
+    {
+      "effect": "depth8_minus_depth10",
+      "condition": {
+        "category_enabled": false,
+        "frequency_enabled": true
+      },
+      "window_effects": [
+        7.645431854466551,
+        -4.006025061693435,
+        -17.565537626592686
+      ],
+      "mean_effect": -4.64204361127319
+    },
+    {
+      "effect": "depth8_minus_depth10",
+      "condition": {
+        "category_enabled": true,
+        "frequency_enabled": false
+      },
+      "window_effects": [
+        11838.501495356524,
+        -355.73502547831913,
+        -8482.337549062364
+      ],
+      "mean_effect": 1000.1429736052802
+    },
+    {
+      "effect": "depth8_minus_depth10",
+      "condition": {
+        "category_enabled": true,
+        "frequency_enabled": true
+      },
+      "window_effects": [
+        -38.90175620066975,
+        -8.012050123385052,
+        9.691331104326764
+      ],
+      "mean_effect": -12.407491739909347
+    },
+    {
+      "effect": "depth_x_category_x_frequency",
+      "condition": {},
+      "window_effects": [
+        -11890.670324481121,
+        304.85850719482187,
+        8416.921064108154
+      ],
+      "mean_effect": -1056.2969177260486
+    }
+  ],
+  "interpretation": "Paired contrasts within same development windows; descriptive, not independent significance."
+}

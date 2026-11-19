@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "fits_revalidated": 210,
+  "complete_rounds": 2,
+  "native_parameters_probability_schema_ID_hashes_verified": true,
+  "winning_thresholds_and_metrics_recomputed": true,
+  "positive_only_next_pools_exact": true,
+  "selected_matches_last_winner": true,
+  "no_remaining_positive_candidates": true,
+  "sources_and_feature_hashes_unchanged": true,
+  "pipeline_lock_released": true,
+  "no_training": true,
+  "no_official_test": true
+}

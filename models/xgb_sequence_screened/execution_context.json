@@ -1,0 +1,16 @@
+{
+  "status": "complete; final QA passed",
+  "feature_session": 56538,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb_sequence_screened/run_pipeline.py",
+  "workers": 6,
+  "threads": 4,
+  "do_not_duplicate": true,
+  "controller_session": 18290,
+  "phase": "complete; post-run and correlation-gate QA passed",
+  "automation_id": "automation-2",
+  "completed_utc": "2026-10-26T02:22:17.033298+00:00",
+  "stop_reason": "NO_REMAINING_POSITIVE_CANDIDATES",
+  "post_run_audit_passed": true,
+  "correlation_gate_compliance_passed": true,
+  "automation_deleted": true
+}

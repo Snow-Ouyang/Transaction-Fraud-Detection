@@ -1,0 +1,99 @@
+{
+  "all_passed": true,
+  "monthly_causal_references": [
+    {
+      "month": 0,
+      "reference_n": 0,
+      "target_n": 55813
+    },
+    {
+      "month": 1,
+      "reference_n": 55813,
+      "target_n": 50919
+    },
+    {
+      "month": 2,
+      "reference_n": 106732,
+      "target_n": 75574
+    },
+    {
+      "month": 3,
+      "reference_n": 182306,
+      "target_n": 71273
+    },
+    {
+      "month": 4,
+      "reference_n": 253579,
+      "target_n": 80867
+    },
+    {
+      "month": 5,
+      "reference_n": 334446,
+      "target_n": 90110
+    },
+    {
+      "month": 6,
+      "reference_n": 424556,
+      "target_n": 91332
+    },
+    {
+      "month": 7,
+      "reference_n": 515888,
+      "target_n": 96104
+    },
+    {
+      "month": 8,
+      "reference_n": 611992,
+      "target_n": 70999
+    },
+    {
+      "month": 9,
+      "reference_n": 682991,
+      "target_n": 74220
+    },
+    {
+      "month": 10,
+      "reference_n": 757211,
+      "target_n": 77365
+    },
+    {
+      "month": 11,
+      "reference_n": 834576,
+      "target_n": 144990
+    },
+    {
+      "month": 12,
+      "reference_n": 979566,
+      "target_n": 56989
+    },
+    {
+      "month": 13,
+      "reference_n": 1036555,
+      "target_n": 50480
+    },
+    {
+      "month": 14,
+      "reference_n": 1087035,
+      "target_n": 74332
+    },
+    {
+      "month": 15,
+      "reference_n": 1161367,
+      "target_n": 71303
+    },
+    {
+      "month": 16,
+      "reference_n": 1232670,
+      "target_n": 82548
+    },
+    {
+      "month": 17,
+      "reference_n": 1315218,
+      "target_n": 87778
+    }
+  ],
+  "target_labels_excluded_by_API": true,
+  "new_fits": 15,
+  "reused_fits": 5,
+  "prefix_and_score_time_separation": true
+}

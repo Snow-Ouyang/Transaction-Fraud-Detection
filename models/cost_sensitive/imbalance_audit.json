@@ -1,0 +1,28 @@
+{
+  "prior_catboost": {
+    "loss": "Logloss",
+    "class_weights": null,
+    "auto_class_weights": "None",
+    "effective_class_weights": [
+      1,
+      1
+    ]
+  },
+  "prior_xgboost": {
+    "objective": "binary:logistic",
+    "scale_pos_weight": 1,
+    "subsample": 1
+  },
+  "prior_fit_call": "model.fit(transform(fit,schema,family),fit.is_fraud); no sample_weight or class resampling",
+  "prior_score_alignment": "Score-based preceding calibration threshold and development model selection only; unweighted training.",
+  "new_catboost": {
+    "class_weights": [
+      1,
+      30
+    ]
+  },
+  "new_xgboost": {
+    "scale_pos_weight": 30
+  },
+  "distinction": "Cost ratio30 derives from score, not prevalence. No automatic balancing, SMOTE or inverse-frequency multiplication."
+}

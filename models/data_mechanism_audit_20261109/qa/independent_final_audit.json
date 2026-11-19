@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "no_fit_or_inference_calls_in_audit_sources": true,
+  "immutable_raw_sources_and_old_submissions": true,
+  "old_candidate_scores_exact": true,
+  "independent_threshold_curves": 16,
+  "pressure_group_partitions_exact": true,
+  "month_category_accounting_exact": true,
+  "original_and_static_train_risk_exact": true,
+  "original_test_risk_exact": true,
+  "static_history_literal_checks": 130,
+  "submission_ID_sets_and_Dummy_order_exact": true,
+  "source_sha256": "25c698742872ff501fd82a4fa4a2af7da5f87ca7a455181f96c7686350de4d82"
+}

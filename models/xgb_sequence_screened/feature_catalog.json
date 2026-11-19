@@ -1,0 +1,231 @@
+{
+  "declared": [
+    {
+      "name": "sq_category_js5_vs20",
+      "definition": "Jensen-Shannon distance in bits between last5 categories and preceding20 (disjoint), at least5 older rows.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_merchant_js5_vs20",
+      "definition": "Same distribution drift for merchants, last5 vs preceding20.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_category_switch_shift",
+      "definition": "Category switch fraction in last5 completed transitions minus preceding20, at least3 transitions in each.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_merchant_return_aba20",
+      "definition": "Fraction of last20 complete triples forming A-B-A with A!=B.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_amount_order_corr10",
+      "definition": "Pearson correlation of log1p(amount) with chronological position over last10 rows, at least3.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_amount_gap_corr20",
+      "definition": "Correlation of log1p(amount) with log1p(positive preceding-row gap) over last20 pairs, at least3 valid.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_amount_alternation20",
+      "definition": "Fraction of last20 valid adjacent nonzero amount-change pairs whose signs reverse.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_amount_lag_corr20",
+      "definition": "Correlation of log1p amounts and their one-row lag over last20 completed pairs, at least3 valid.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_gap_cv20",
+      "definition": "Population std/mean of last20 completed distinct-second positive gaps, at least3.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_gap_compression_corr10",
+      "definition": "Correlation of prior log gaps with chronological position over last10 completed distinct-second gaps, at least3.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_current_gap_rank20",
+      "definition": "Fraction of last20 completed distinct-second gaps strictly less than current gap, at least3.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_gap_median_shift",
+      "definition": "log1p(median last5 completed gaps) minus log1p(median preceding20 gaps), at least3 in each.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_amount_repeat_fraction20",
+      "definition": "1 - distinct integer-cent amounts/number of last20 rows, at least5.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_current_amount_seen20",
+      "definition": "Fraction of last20 earlier rows with same rounded integer-cent amount as current row, at least5.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_path_efficiency5",
+      "definition": "Straight-line distance between first/last of last5 locations divided by path length, min3 rows; stationary path=0.",
+      "family": "personal_sequence"
+    },
+    {
+      "name": "sq_nearest_prior10_logkm",
+      "definition": "log1p smallest haversine distance current location to last10 earlier merchant locations), at least3.",
+      "family": "personal_sequence"
+    }
+  ],
+  "retained": [
+    {
+      "name": "sq_category_js5_vs20",
+      "definition": "Jensen-Shannon distance in bits between last5 categories and preceding20 (disjoint), at least5 older rows.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_category_js5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007722759010004305
+    },
+    {
+      "name": "sq_merchant_js5_vs20",
+      "definition": "Same distribution drift for merchants, last5 vs preceding20.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_merchant_js5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007722759010004305
+    },
+    {
+      "name": "sq_category_switch_shift",
+      "definition": "Category switch fraction in last5 completed transitions minus preceding20, at least3 transitions in each.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_category_switch_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "sq_merchant_return_aba20",
+      "definition": "Fraction of last20 complete triples forming A-B-A with A!=B.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_merchant_return_aba20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sq_amount_order_corr10",
+      "definition": "Pearson correlation of log1p(amount) with chronological position over last10 rows, at least3.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_amount_order_corr10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sq_amount_gap_corr20",
+      "definition": "Correlation of log1p(amount) with log1p(positive preceding-row gap) over last20 pairs, at least3 valid.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_amount_gap_corr20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0031332947492366337
+    },
+    {
+      "name": "sq_amount_alternation20",
+      "definition": "Fraction of last20 valid adjacent nonzero amount-change pairs whose signs reverse.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_amount_alternation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.003916618436545792
+    },
+    {
+      "name": "sq_amount_lag_corr20",
+      "definition": "Correlation of log1p amounts and their one-row lag over last20 completed pairs, at least3 valid.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_amount_lag_corr20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0031332947492366337
+    },
+    {
+      "name": "sq_gap_cv20",
+      "definition": "Population std/mean of last20 completed distinct-second positive gaps, at least3.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_gap_cv20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0031332947492366337
+    },
+    {
+      "name": "sq_gap_compression_corr10",
+      "definition": "Correlation of prior log gaps with chronological position over last10 completed distinct-second gaps, at least3.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_gap_compression_corr10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0031332947492366337
+    },
+    {
+      "name": "sq_current_gap_rank20",
+      "definition": "Fraction of last20 completed distinct-second gaps strictly less than current gap, at least3.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_current_gap_rank20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0031332947492366337
+    },
+    {
+      "name": "sq_gap_median_shift",
+      "definition": "log1p(median last5 completed gaps) minus log1p(median preceding20 gaps), at least3 in each.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_gap_median_shift.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "sq_amount_repeat_fraction20",
+      "definition": "1 - distinct integer-cent amounts/number of last20 rows, at least5.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_amount_repeat_fraction20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.003916618436545792
+    },
+    {
+      "name": "sq_current_amount_seen20",
+      "definition": "Fraction of last20 earlier rows with same rounded integer-cent amount as current row, at least5.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_current_amount_seen20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.003916618436545792
+    },
+    {
+      "name": "sq_path_efficiency5",
+      "definition": "Straight-line distance between first/last of last5 locations divided by path length, min3 rows; stationary path=0.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_path_efficiency5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sq_nearest_prior10_logkm",
+      "definition": "log1p smallest haversine distance current location to last10 earlier merchant locations), at least3.",
+      "family": "personal_sequence",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_sequence_screened\\columns\\sq_nearest_prior10_logkm.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    }
+  ],
+  "excluded": []
+}

@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "rounds": 1,
+  "audited_fits": 15,
+  "accepted": [],
+  "stop_reason": "no_positive_gain",
+  "retrospective_grouping_only": true,
+  "no_test": true
+}

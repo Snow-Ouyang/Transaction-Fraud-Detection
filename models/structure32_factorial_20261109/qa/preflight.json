@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "new_fits": 30,
+  "drop_features": 5,
+  "baseline32": true,
+  "teacher_fixed": true,
+  "feature_sizes": {
+    "balance": 32,
+    "context_drop": 27,
+    "joint": 27
+  }
+}

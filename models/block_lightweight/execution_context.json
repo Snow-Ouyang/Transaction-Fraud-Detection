@@ -1,0 +1,27 @@
+{
+  "status": "complete; QA passed",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/block_lightweight/resume_directories.py",
+  "workers": 6,
+  "threads_per_fit": 4,
+  "new_fits": 48,
+  "reused_baseline_fits": 12,
+  "old_ablation": "paused by user;6completed folds retained; no auto resume",
+  "log": "models/block_lightweight/resume_execution.log",
+  "progress": "models/block_lightweight/progress.json",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "logical_cpus": 24,
+    "available_memory_at_launch_gb": 12.663656448
+  },
+  "no_kaggle_or_push": true,
+  "session_id": 42489,
+  "do_not_duplicate": true,
+  "completed_fits_at_recovery": 17,
+  "remaining_fits_at_recovery": 31,
+  "original_log_preserved": "models/block_lightweight/execution.log",
+  "no_duplicate_or_successful_fold_retraining": true,
+  "completed_utc": "2026-10-24T03:50:49.666683+00:00",
+  "completed_fits": 48
+}

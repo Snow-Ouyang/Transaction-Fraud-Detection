@@ -1,0 +1,119 @@
+{
+  "thresholds": {
+    "own30": {
+      "2": 0.00966167962178588,
+      "3": 0.020733166486024857,
+      "4": 0.020733166486024857,
+      "5": 0.020733166486024857
+    },
+    "own32": {
+      "2": 0.015460439957678318,
+      "3": 0.018142972141504288,
+      "4": 0.018142972141504288,
+      "5": 0.015460439957678318
+    },
+    "dual33": {
+      "2": 0.008768355939537287,
+      "3": 0.018828515894711018,
+      "4": 0.018828515894711018,
+      "5": 0.018828515894711018
+    },
+    "peer46_forward": {
+      "2": 0.018862778869496048,
+      "3": 0.03152458481719014,
+      "4": 0.03152458481719014,
+      "5": 0.03152458481719014
+    }
+  },
+  "sources": {
+    "own30": {
+      "1": {
+        "path": "models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix1",
+        "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59"
+      },
+      "2": {
+        "path": "models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix2",
+        "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08"
+      },
+      "3": {
+        "path": "models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix3",
+        "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831"
+      },
+      "4": {
+        "path": "models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix4",
+        "sha256": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab"
+      },
+      "5": {
+        "path": "models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix5",
+        "sha256": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5"
+      }
+    },
+    "own32": {
+      "1": {
+        "path": "models\\sequence32_parameters\\runs\\lambda5_1",
+        "sha256": "77acc741a5c1a33d0093271ebbc6b4f24f84e02b3aeef5a0add2a13025b1c5b6"
+      },
+      "2": {
+        "path": "models\\sequence32_parameters\\runs\\lambda5_2",
+        "sha256": "59749b5eefffeae1e8595ee4a5255eba0892a713c7f232f88345298dcb2d798e"
+      },
+      "3": {
+        "path": "models\\sequence32_parameters\\runs\\lambda5_3",
+        "sha256": "08bd246df53e89ce9494e48157aa10544485128c1f8c124aaa004a0cd11f845e"
+      },
+      "4": {
+        "path": "models\\sequence32_parameters\\runs\\lambda5_4",
+        "sha256": "a97e5dd066b4777ca9df786a13509d9c9ff511fed502cbb8d57346c5696c7a49"
+      },
+      "5": {
+        "path": "models\\sequence32_parameters\\runs\\lambda5_5",
+        "sha256": "7bfbdedf4035e219649fa01fc77f97b048dd4401583ebba518e2d9a78f2ad2df"
+      }
+    },
+    "dual33": {
+      "1": {
+        "path": "models\\autonomous_risk_campaign\\runs\\25b2a23657cf35b86212\\1",
+        "sha256": "8350f7b52d3be38b051792b3e60d9361dc6e1df62d4b875c9d4bb0530e71a24f"
+      },
+      "2": {
+        "path": "models\\autonomous_risk_campaign\\runs\\25b2a23657cf35b86212\\2",
+        "sha256": "1c5276a5f05d4a272b2568ec50f1ba30fbb57f14def5a74fcafdbbe939efb3cd"
+      },
+      "3": {
+        "path": "models\\autonomous_risk_campaign\\runs\\25b2a23657cf35b86212\\3",
+        "sha256": "ae0bba8582d4e31deb678306f5a907813c59f89c0e1ecd32bc28143be34a5836"
+      },
+      "4": {
+        "path": "models\\autonomous_risk_campaign\\runs\\25b2a23657cf35b86212\\4",
+        "sha256": "eb49a222c2dac67e3872bbe27ccc6461a885408c0cc05199b29aa018c33723da"
+      },
+      "5": {
+        "path": "models\\autonomous_risk_campaign\\runs\\25b2a23657cf35b86212\\5",
+        "sha256": "d9587ce188a50a3a2d6722e51075eb85e36bb702eb01eb6b3f496b8ea95c1e64"
+      }
+    },
+    "peer46_forward": {
+      "1": {
+        "path": "models\\model_complementarity\\runs\\prefix1",
+        "sha256": "b859e06373e1d75c3a9ac2a91f3fc8b95ce955c49424e952b595f017083509eb"
+      },
+      "2": {
+        "path": "models\\model_complementarity\\runs\\prefix2",
+        "sha256": "ee5ab1c4f2cf6cce414fbe25b88e06e01102c9587ff1624e720bc58e7364505c"
+      },
+      "3": {
+        "path": "models\\model_complementarity\\runs\\prefix3",
+        "sha256": "2b86c57e9a22880b32445e9d5a13118bfb60cca14b7f7870866e3de3e2146fbd"
+      },
+      "4": {
+        "path": "models\\model_complementarity\\runs\\prefix4",
+        "sha256": "bf656b7e019c9dd0da433c390cd35f446bc00b37780976043dba0745809b930e"
+      },
+      "5": {
+        "path": "models\\model_complementarity\\runs\\prefix5",
+        "sha256": "26c3c42cc816bebee93c0c14bc33dd0faf7e47cb38759557aa8f468d25f21879"
+      }
+    }
+  },
+  "limitation": "Folds2..5 have strictly earlier calibration; fold1(AprJun2024) is calibration-only and fold0 has no cached forward model. Monthly label-support groups are retrospective diagnostic strata, not deployable group labels."
+}

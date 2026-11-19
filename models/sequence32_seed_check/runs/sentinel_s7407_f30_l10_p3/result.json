@@ -1,0 +1,38 @@
+{
+  "job": {
+    "stage": "sentinel",
+    "seed": 7407,
+    "cell": "f30_l10",
+    "k": 3,
+    "sampling": 1.0,
+    "id": "sentinel_s7407_f30_l10_p3"
+  },
+  "fit_n": 682991,
+  "fit_seconds": 25.081580600000024,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 10,
+    "min_child_weight": 1,
+    "random_state": 7407
+  },
+  "score_sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+  "schema_sha256": "a9f064842d947703711202835f86cc1d47132e34c174056d45873954e324de8a",
+  "native_sha256": "d6afe47ec09dd8b9d68c252ba29bc89dacad4929f9e0d53c5b495700d3b95812"
+}

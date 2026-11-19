@@ -1,0 +1,9 @@
+{
+  "status": "paused_by_user",
+  "paused_utc": "2026-10-25T01:39:41.284619+00:00",
+  "completed_new_fits": 42,
+  "reason": "User explicitly interrupted all single-drop experiments; joint correlation/near-constant pruning replaces it.",
+  "controller_pid47900_verified_absent": true,
+  "no_orphan_workers_found": true,
+  "no_automatic_resume": true
+}

@@ -1,0 +1,487 @@
+{
+  "declared": [
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc6_category_past_share_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc6_category_past_share_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc6_category_past_share_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc6_category_past_share_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc6_personal_night_share_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc6_personal_night_share_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc6_personal_night_share_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc6_personal_night_share_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "peer__rel_category_1d"
+    }
+  ],
+  "retained": [
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_last5_category_diversity_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902487248716318
+    },
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_last5_category_diversity_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.38567822003769076
+    },
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_last5_category_diversity_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc6_nf_seq_last5_category_diversity_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_last5_category_diversity_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00914043945955655
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_last5_mean_regime_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902487248716318
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_last5_mean_regime_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.38567822003769076
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_last5_mean_regime_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc6_nf_last5_mean_regime_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_last5_mean_regime_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00914043945955655
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_previous_amount_z_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902487248716318
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_previous_amount_z_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.38567822003769076
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_previous_amount_z_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc6_nf_seq_previous_amount_z_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_nf_seq_previous_amount_z_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00914043945955655
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "amount_to_mean_7d",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_amount_to_mean_7d_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902487248716318
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "amount_to_mean_7d",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_amount_to_mean_7d_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.38568534764176093
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "amount_to_mean_7d",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_amount_to_mean_7d_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008449774625159301
+    },
+    {
+      "name": "bc6_amount_to_mean_7d_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "amount_to_mean_7d",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_amount_to_mean_7d_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.009157545709324902
+    },
+    {
+      "name": "bc6_category_past_share_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "category_past_share",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_category_past_share_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902487248716318
+    },
+    {
+      "name": "bc6_category_past_share_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "category_past_share",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_category_past_share_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.38567822003769076
+    },
+    {
+      "name": "bc6_category_past_share_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "category_past_share",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_category_past_share_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc6_category_past_share_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "category_past_share",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_category_past_share_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00914043945955655
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "merchant_speed_kmh",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_merchant_speed_kmh_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902487248716318
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "merchant_speed_kmh",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_merchant_speed_kmh_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.38567822003769076
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "merchant_speed_kmh",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_merchant_speed_kmh_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc6_merchant_speed_kmh_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "merchant_speed_kmh",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_merchant_speed_kmh_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00914043945955655
+    },
+    {
+      "name": "bc6_personal_night_share_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "personal_night_share",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_personal_night_share_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902487248716318
+    },
+    {
+      "name": "bc6_personal_night_share_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "personal_night_share",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_personal_night_share_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.38567822003769076
+    },
+    {
+      "name": "bc6_personal_night_share_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "personal_night_share",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_personal_night_share_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc6_personal_night_share_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "personal_night_share",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_personal_night_share_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00914043945955655
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_stress_share_1h",
+      "op": "stress_share_1h",
+      "signal": "peer__rel_category_1d",
+      "definition": "Strict prior1h fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_peer__rel_category_1d_stress_share_1h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9902287675802355
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_stress_share_1d",
+      "op": "stress_share_1d",
+      "signal": "peer__rel_category_1d",
+      "definition": "Strict prior1d fraction of finite historical z10 exceeding1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_peer__rel_category_1d_stress_share_1d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.3853688820210464
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_weighted_innovation20",
+      "op": "weighted_innovation20",
+      "signal": "peer__rel_category_1d",
+      "definition": "Prior20 z10 mean with linear recency weights (min5 finite).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_peer__rel_category_1d_weighted_innovation20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007722759010004305
+    },
+    {
+      "name": "bc6_peer__rel_category_1d_sign_reversal20",
+      "op": "sign_reversal20",
+      "signal": "peer__rel_category_1d",
+      "definition": "Prior20 adjacent finite historical z10 sign-reversal fraction (min5 pairs).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch6\\columns\\bc6_peer__rel_category_1d_sign_reversal20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    }
+  ],
+  "excluded": []
+}

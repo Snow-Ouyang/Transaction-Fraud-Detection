@@ -1,0 +1,13 @@
+{
+  "stage": "complete; final QA passed",
+  "batch": 1,
+  "round": 2,
+  "completed_fits": 210,
+  "current_inputs": 36,
+  "selected_additions": [
+    "pb_demographic_recent_cadence_scale_delta"
+  ],
+  "last_complete_score": 260395,
+  "updated_utc": "2026-10-26T00:56:32.558583+00:00",
+  "stop_reason": "NO_REMAINING_POSITIVE_CANDIDATES"
+}

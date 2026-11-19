@@ -1,0 +1,86 @@
+{
+  "catboost": {
+    "mean_training_seconds": 263.84652133331593,
+    "folds": [
+      {
+        "fold": 0,
+        "training_seconds": 270.7193416999653,
+        "started_utc": "2026-10-24T16:32:53.096742+00:00",
+        "ended_utc": "2026-10-24T16:37:25.377624+00:00"
+      },
+      {
+        "fold": 1,
+        "training_seconds": 264.58191129995976,
+        "started_utc": "2026-10-24T16:32:53.097079+00:00",
+        "ended_utc": "2026-10-24T16:37:19.602559+00:00"
+      },
+      {
+        "fold": 2,
+        "training_seconds": 249.54074299999047,
+        "started_utc": "2026-10-24T16:32:53.097336+00:00",
+        "ended_utc": "2026-10-24T16:37:04.618736+00:00"
+      },
+      {
+        "fold": 3,
+        "training_seconds": 258.95184370002244,
+        "started_utc": "2026-10-24T16:32:53.097655+00:00",
+        "ended_utc": "2026-10-24T16:37:14.072248+00:00"
+      },
+      {
+        "fold": 4,
+        "training_seconds": 273.09184020000976,
+        "started_utc": "2026-10-24T16:32:53.097554+00:00",
+        "ended_utc": "2026-10-24T16:37:27.728227+00:00"
+      },
+      {
+        "fold": 5,
+        "training_seconds": 266.193448099948,
+        "started_utc": "2026-10-24T16:32:53.097653+00:00",
+        "ended_utc": "2026-10-24T16:37:21.195728+00:00"
+      }
+    ],
+    "note": "Historical6fold4thread concurrent timing; not isolated hardware benchmark."
+  },
+  "xgboost": {
+    "mean_training_seconds": 132.46468116666074,
+    "folds": [
+      {
+        "fold": 0,
+        "training_seconds": 137.8674966999679,
+        "started_utc": "2026-10-25T00:14:24.913281+00:00",
+        "ended_utc": "2026-10-25T00:16:45.489212+00:00"
+      },
+      {
+        "fold": 1,
+        "training_seconds": 129.2626608000137,
+        "started_utc": "2026-10-25T00:14:24.913407+00:00",
+        "ended_utc": "2026-10-25T00:16:38.383270+00:00"
+      },
+      {
+        "fold": 2,
+        "training_seconds": 129.52901599998586,
+        "started_utc": "2026-10-25T00:14:24.913678+00:00",
+        "ended_utc": "2026-10-25T00:16:38.824804+00:00"
+      },
+      {
+        "fold": 3,
+        "training_seconds": 128.94863850000547,
+        "started_utc": "2026-10-25T00:14:24.913811+00:00",
+        "ended_utc": "2026-10-25T00:16:38.375359+00:00"
+      },
+      {
+        "fold": 4,
+        "training_seconds": 136.13162980001653,
+        "started_utc": "2026-10-25T00:14:24.914179+00:00",
+        "ended_utc": "2026-10-25T00:16:43.811887+00:00"
+      },
+      {
+        "fold": 5,
+        "training_seconds": 133.048645199975,
+        "started_utc": "2026-10-25T00:14:24.914461+00:00",
+        "ended_utc": "2026-10-25T00:16:41.399610+00:00"
+      }
+    ],
+    "note": "Historical6fold4thread concurrent timing; not isolated hardware benchmark."
+  }
+}

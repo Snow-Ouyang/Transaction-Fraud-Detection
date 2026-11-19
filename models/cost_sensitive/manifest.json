@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "models/cost_sensitive/run_cost.py": "15c963d9cc1204c02dc2c7df6fbee3026439ea7bf1e06074c423840658bccfb6",
+    "models/cost_sensitive/protocol.json": "d7cf8ebba1c8e933484a9a669234e040ef4134f79693f5a794e1ee53fefa8b4f",
+    "models/new_context/run.py": "b90bdfcbbab9d43637009dd0e501d1f7cfd1d67684463b49fb61dbf9ae126f5f",
+    "models/new_context/features.py": "ef3ec98575a99dbb4d7b8851ee241089691cdabd8e7c08ede21c6cd816ad475e",
+    "models/new_context/new_features.pkl": "79692c7726b07e73d2691e64bc1b3a9ed5cddf4cc859a14eee2b451e86f3eaba",
+    "models/new_context/selected_models.json": "3e4755dabb9c81c2264ab9798e2ac027085f263f961e6d9a6af9b64653654f58",
+    "models/new_context/results.json": "b1243847dcbf45864df905bab80049ec9970e8c670dd740942858eb1f5e0c2f7",
+    "models/new_context/qa/feature_checks.json": "484b9751b71e22e0f9a433f1814c849afe7ad6dd8ad4b51d267f2a622b0eaab6",
+    "models/selected_feature_engineering/feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "models/capacity_comparison/model_io.py": "252d97e8539384e8151ab30dedc7a11944f2326a9349bb2fe5d11402525440d3",
+    "models/core_baseline/run_core.py": "91f1bd43c2daf7fdd74828dbff8c5f859f1bcdda1a846aad4712947cd727e5a6",
+    "fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "models/new_context/runs/catboost__all_new_context/result.json": "1a02ba0ad49f1e1baf1007738b6bab115d89f40c5381083a2943f5981d589ea4",
+    "models/new_context/runs/xgboost__all_new_context/result.json": "df88862bbf0fc9b5dbdbdce3a470fa8785c66db6d4f9be580fe62db168cc2410"
+  }
+}

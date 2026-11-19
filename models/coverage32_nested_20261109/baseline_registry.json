@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "user_baseline": "own32_public151190",
+  "coverage_baseline_score": 506595,
+  "coverage_n": 1402996,
+  "old_forward_baseline_score": 261195,
+  "old_forward_n": 720005,
+  "architecture": "own30 teacher plus2 ownrisk stage2lambda5",
+  "next_candidate_fits_started": 0,
+  "production_adoption": false,
+  "no_official_test_or_submission": true
+}

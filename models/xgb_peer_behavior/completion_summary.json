@@ -1,0 +1,29 @@
+{
+  "all_passed": true,
+  "distinct_candidates": 40,
+  "conditional_comparisons": 42,
+  "new_fits": 210,
+  "complete_rounds": 2,
+  "initial_inputs": 35,
+  "final_inputs": 36,
+  "initial_local_score": 260195,
+  "final_local_score": 260395,
+  "gain": 200,
+  "outer_score_gains": [
+    110,
+    45,
+    45
+  ],
+  "accepted": [
+    "pb_demographic_recent_cadence_scale_delta"
+  ],
+  "TP_before": 5258,
+  "TP_after": 5258,
+  "FN_before": 11,
+  "FN_after": 11,
+  "FP_before": 321,
+  "FP_after": 281,
+  "public_champion_unchanged": 150005,
+  "new_public_score": null,
+  "not_same_as_previous_overnight36": true
+}

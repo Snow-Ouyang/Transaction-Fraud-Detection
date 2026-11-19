@@ -1,0 +1,2653 @@
+{
+  "criterion": "Standalone engineered feature has strictly positive pooled official gain in an audited completed XGB single-add round;maximum observed gain across archived rounds remains <200. Exactly200 is excluded. No drop-gain/group-gain/mixed mean-per10000 units.",
+  "historical_low_gain_features": [
+    {
+      "feature": "bc1_peer__rel_category_1d_z10",
+      "max_historical_gain": 35,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb29_behavior_campaign",
+          "result_file": "models\\xgb29_behavior_campaign\\rounds\\round000_results.json",
+          "result_sha256": "5e23b31c2ec19444558407d0c333fde12d141aa467cb63d3731339237a1fbeec",
+          "candidate_id": "r000_c024",
+          "gain": 35,
+          "score": 260420,
+          "source_round": 0,
+          "outer_gains": [
+            5,
+            60,
+            -30
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb29_behavior_campaign",
+          "result_file": "models\\xgb29_behavior_campaign\\rounds\\round000_results.json",
+          "result_sha256": "5e23b31c2ec19444558407d0c333fde12d141aa467cb63d3731339237a1fbeec",
+          "candidate_id": "r000_c024",
+          "gain": 35,
+          "score": 260420,
+          "source_round": 0,
+          "outer_gains": [
+            5,
+            60,
+            -30
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "bc1_peer__rel_category_1d_z10",
+        "op": "z10",
+        "signal": "peer__rel_category_1d"
+      },
+      "catalog": "models\\xgb29_behavior_campaign\\batch1\\feature_catalog.json",
+      "catalog_sha256": "3cc033e600a2a6e7c07461eeeb0b1824e68bc170d6e79cc3b8ca5cb43bf17881"
+    },
+    {
+      "feature": "bc2_personal_night_share_stress_current_x5",
+      "max_historical_gain": 140,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb29_behavior_campaign",
+          "result_file": "models\\xgb29_behavior_campaign\\rounds\\round001_results.json",
+          "result_sha256": "e23a8275aa9a4636ca4bea51f7d2fd466d2890062fdbd0cadc4402bc73f2a731",
+          "candidate_id": "r001_c020",
+          "gain": 140,
+          "score": 260525,
+          "source_round": 1,
+          "outer_gains": [
+            -20,
+            155,
+            5
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb29_behavior_campaign",
+          "result_file": "models\\xgb29_behavior_campaign\\rounds\\round001_results.json",
+          "result_sha256": "e23a8275aa9a4636ca4bea51f7d2fd466d2890062fdbd0cadc4402bc73f2a731",
+          "candidate_id": "r001_c020",
+          "gain": 140,
+          "score": 260525,
+          "source_round": 1,
+          "outer_gains": [
+            -20,
+            155,
+            5
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "bc2_personal_night_share_stress_current_x5",
+        "op": "stress_current_x5",
+        "signal": "personal_night_share"
+      },
+      "catalog": "models\\xgb29_behavior_campaign\\batch2\\feature_catalog.json",
+      "catalog_sha256": "71ee6aaf43497fff61d34558ce3692b5c694560a1378d2b11dcd7c70acf4e71d"
+    },
+    {
+      "feature": "n2_person_merchant_weekend_shrunk_z",
+      "max_historical_gain": 115,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round004_results.json",
+          "result_sha256": "b2597bd0d8573e73c1ecc0035c689fdf5c6ae9e30a4d25f75fe4f7ca1c361d7c",
+          "candidate_id": "r004_c009",
+          "gain": 115,
+          "score": 260310,
+          "source_round": 4,
+          "outer_gains": [
+            55,
+            30,
+            30
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round004_results.json",
+          "result_sha256": "b2597bd0d8573e73c1ecc0035c689fdf5c6ae9e30a4d25f75fe4f7ca1c361d7c",
+          "candidate_id": "r004_c009",
+          "gain": 115,
+          "score": 260310,
+          "source_round": 4,
+          "outer_gains": [
+            55,
+            30,
+            30
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "n2_person_merchant_weekend_shrunk_z",
+        "family": "conditional_new",
+        "keys": [
+          "customer_key",
+          "merchant",
+          "weekend"
+        ],
+        "metric": "shrunk_z"
+      },
+      "catalog": "models\\xgb_overnight_features\\batch2\\feature_catalog.json",
+      "catalog_sha256": "f4c473fa00f978f699e0c286c1eaf2bc177aabc16aeae36d18592766ac2a806a"
+    },
+    {
+      "feature": "n2_sequence_merchant_repeat_run",
+      "max_historical_gain": 5,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round004_results.json",
+          "result_sha256": "b2597bd0d8573e73c1ecc0035c689fdf5c6ae9e30a4d25f75fe4f7ca1c361d7c",
+          "candidate_id": "r004_c044",
+          "gain": 5,
+          "score": 260200,
+          "source_round": 4,
+          "outer_gains": [
+            0,
+            0,
+            5
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round004_results.json",
+          "result_sha256": "b2597bd0d8573e73c1ecc0035c689fdf5c6ae9e30a4d25f75fe4f7ca1c361d7c",
+          "candidate_id": "r004_c044",
+          "gain": 5,
+          "score": 260200,
+          "source_round": 4,
+          "outer_gains": [
+            0,
+            0,
+            5
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round005_results.json",
+          "result_sha256": "d5d4a94f5836b5cf40e00cbbd274938c139f72f36d1037d428f376889c077c5d",
+          "candidate_id": "r005_c000",
+          "gain": -15,
+          "score": 260295,
+          "source_round": 5,
+          "outer_gains": [
+            0,
+            0,
+            -15
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "n2_sequence_merchant_repeat_run",
+        "family": "transition",
+        "metric": "merchant_repeat_run"
+      },
+      "catalog": "models\\xgb_overnight_features\\batch2\\feature_catalog.json",
+      "catalog_sha256": "f4c473fa00f978f699e0c286c1eaf2bc177aabc16aeae36d18592766ac2a806a"
+    },
+    {
+      "feature": "nf_global_merchant_band_rate7_vs23",
+      "max_historical_gain": 160,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c098",
+          "gain": 160,
+          "score": 255785,
+          "source_round": 0,
+          "outer_gains": [
+            205,
+            110,
+            -155
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c098",
+          "gain": 160,
+          "score": 255785,
+          "source_round": 0,
+          "outer_gains": [
+            205,
+            110,
+            -155
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c039",
+          "gain": -150,
+          "score": 259105,
+          "source_round": 1,
+          "outer_gains": [
+            -145,
+            -70,
+            65
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_global_merchant_band_rate7_vs23",
+        "family": "global",
+        "context": "merchant_band",
+        "metric": "rate7_vs23",
+        "keys": [
+          "merchant",
+          "band"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last20_max_ratio",
+      "max_historical_gain": 65,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c114",
+          "gain": 65,
+          "score": 255690,
+          "source_round": 0,
+          "outer_gains": [
+            -100,
+            210,
+            -45
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c114",
+          "gain": 65,
+          "score": 255690,
+          "source_round": 0,
+          "outer_gains": [
+            -100,
+            210,
+            -45
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c045",
+          "gain": -135,
+          "score": 259120,
+          "source_round": 1,
+          "outer_gains": [
+            -150,
+            -70,
+            85
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last20_max_ratio",
+        "family": "last",
+        "k": 20,
+        "metric": "max_ratio"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last20_mean_logratio",
+      "max_historical_gain": 35,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c102",
+          "gain": 35,
+          "score": 255660,
+          "source_round": 0,
+          "outer_gains": [
+            -120,
+            235,
+            -80
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c102",
+          "gain": 35,
+          "score": 255660,
+          "source_round": 0,
+          "outer_gains": [
+            -120,
+            235,
+            -80
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c049",
+          "gain": -110,
+          "score": 259145,
+          "source_round": 1,
+          "outer_gains": [
+            -270,
+            85,
+            75
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last20_mean_logratio",
+        "family": "last",
+        "k": 20,
+        "metric": "mean_logratio"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_cat_band_logcount7",
+      "max_historical_gain": 60,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c032",
+          "gain": 60,
+          "score": 255685,
+          "source_round": 0,
+          "outer_gains": [
+            165,
+            165,
+            -270
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c032",
+          "gain": 60,
+          "score": 255685,
+          "source_round": 0,
+          "outer_gains": [
+            165,
+            165,
+            -270
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c046",
+          "gain": -455,
+          "score": 258800,
+          "source_round": 1,
+          "outer_gains": [
+            -205,
+            -455,
+            205
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_cat_band_logcount7",
+        "family": "context",
+        "context": "person_cat_band",
+        "metric": "logcount7",
+        "keys": [
+          "customer_key",
+          "category",
+          "band"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_cell_shrunk_z",
+      "max_historical_gain": 20,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c044",
+          "gain": 20,
+          "score": 255645,
+          "source_round": 0,
+          "outer_gains": [
+            -60,
+            240,
+            -160
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c044",
+          "gain": 20,
+          "score": 255645,
+          "source_round": 0,
+          "outer_gains": [
+            -60,
+            240,
+            -160
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c052",
+          "gain": -185,
+          "score": 259070,
+          "source_round": 1,
+          "outer_gains": [
+            -335,
+            -65,
+            215
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_cell_shrunk_z",
+        "family": "context",
+        "context": "person_cell",
+        "metric": "shrunk_z",
+        "keys": [
+          "customer_key",
+          "cell"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_merchant_logcount",
+      "max_historical_gain": 30,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c021",
+          "gain": 30,
+          "score": 255655,
+          "source_round": 0,
+          "outer_gains": [
+            50,
+            75,
+            -95
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c021",
+          "gain": 30,
+          "score": 255655,
+          "source_round": 0,
+          "outer_gains": [
+            50,
+            75,
+            -95
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c050",
+          "gain": -130,
+          "score": 259125,
+          "source_round": 1,
+          "outer_gains": [
+            -140,
+            -75,
+            85
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_merchant_logcount",
+        "family": "context",
+        "context": "person_merchant",
+        "metric": "logcount",
+        "keys": [
+          "customer_key",
+          "merchant"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_weekday_logcount7",
+      "max_historical_gain": 140,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c011",
+          "gain": 140,
+          "score": 255765,
+          "source_round": 0,
+          "outer_gains": [
+            -150,
+            505,
+            -215
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c011",
+          "gain": 140,
+          "score": 255765,
+          "source_round": 0,
+          "outer_gains": [
+            -150,
+            505,
+            -215
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c040",
+          "gain": -125,
+          "score": 259130,
+          "source_round": 1,
+          "outer_gains": [
+            -5,
+            -200,
+            80
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_weekday_logcount7",
+        "family": "context",
+        "context": "person_weekday",
+        "metric": "logcount7",
+        "keys": [
+          "customer_key",
+          "weekday"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_window_30d_sum_daily_relative",
+      "max_historical_gain": 30,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c081",
+          "gain": 5,
+          "score": 255630,
+          "source_round": 0,
+          "outer_gains": [
+            220,
+            20,
+            -235
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c053",
+          "gain": 30,
+          "score": 259285,
+          "source_round": 1,
+          "outer_gains": [
+            -55,
+            -10,
+            95
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c081",
+          "gain": 5,
+          "score": 255630,
+          "source_round": 0,
+          "outer_gains": [
+            220,
+            20,
+            -235
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c053",
+          "gain": 30,
+          "score": 259285,
+          "source_round": 1,
+          "outer_gains": [
+            -55,
+            -10,
+            95
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c025",
+          "gain": -530,
+          "score": 259230,
+          "source_round": 2,
+          "outer_gains": [
+            -495,
+            15,
+            -50
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_window_30d_sum_daily_relative",
+        "family": "window",
+        "seconds": 2592000,
+        "metric": "sum_daily_relative"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_window_3d_mean_logratio",
+      "max_historical_gain": 100,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c071",
+          "gain": 100,
+          "score": 255725,
+          "source_round": 0,
+          "outer_gains": [
+            -175,
+            420,
+            -145
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c071",
+          "gain": 100,
+          "score": 255725,
+          "source_round": 0,
+          "outer_gains": [
+            -175,
+            420,
+            -145
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c042",
+          "gain": -35,
+          "score": 259220,
+          "source_round": 1,
+          "outer_gains": [
+            -370,
+            250,
+            85
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_window_3d_mean_logratio",
+        "family": "window",
+        "seconds": 259200,
+        "metric": "mean_logratio"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_window_6h_mean_logratio",
+      "max_historical_gain": 55,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c064",
+          "gain": 55,
+          "score": 255680,
+          "source_round": 0,
+          "outer_gains": [
+            -105,
+            150,
+            10
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c064",
+          "gain": 55,
+          "score": 255680,
+          "source_round": 0,
+          "outer_gains": [
+            -105,
+            150,
+            10
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c047",
+          "gain": -410,
+          "score": 258845,
+          "source_round": 1,
+          "outer_gains": [
+            -460,
+            20,
+            30
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_window_6h_mean_logratio",
+        "family": "window",
+        "seconds": 21600,
+        "metric": "mean_logratio"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "pb_demographic_category_diversity5_z",
+      "max_historical_gain": 185,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_peer_behavior",
+          "result_file": "models\\xgb_peer_behavior\\rounds\\round000_results.json",
+          "result_sha256": "cf9a8c359d069ad39b2528f6e319c75b4235a5d3990c896a0ed035e58cf9c786",
+          "candidate_id": "r000_c017",
+          "gain": 185,
+          "score": 260380,
+          "source_round": 0,
+          "outer_gains": [
+            275,
+            -105,
+            15
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_peer_behavior",
+          "result_file": "models\\xgb_peer_behavior\\rounds\\round000_results.json",
+          "result_sha256": "cf9a8c359d069ad39b2528f6e319c75b4235a5d3990c896a0ed035e58cf9c786",
+          "candidate_id": "r000_c017",
+          "gain": 185,
+          "score": 260380,
+          "source_round": 0,
+          "outer_gains": [
+            275,
+            -105,
+            15
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_peer_behavior",
+          "result_file": "models\\xgb_peer_behavior\\rounds\\round001_results.json",
+          "result_sha256": "07429d13b4bfa613eedef24d881ca62f5dfeaf52a97fb30fb38b5bd4099e7dcc",
+          "candidate_id": "r001_c000",
+          "gain": -545,
+          "score": 259850,
+          "source_round": 1,
+          "outer_gains": [
+            -135,
+            -310,
+            -100
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "pb_demographic_category_diversity5_z",
+        "peer": "demographic",
+        "target": "category_diversity5",
+        "metric": "z",
+        "window_seconds": 604800,
+        "prior_strength": 20.0,
+        "group_keys": [
+          "demographic",
+          "band"
+        ]
+      },
+      "catalog": "models\\xgb_peer_behavior\\feature_catalog.json",
+      "catalog_sha256": "0913fdd975c36a007256aefc7a06d2857738745e185f3e7c764c724801d002a3"
+    },
+    {
+      "feature": "pb_occupation_short_amount_regime_delta",
+      "max_historical_gain": 65,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_peer_behavior",
+          "result_file": "models\\xgb_peer_behavior\\rounds\\round000_results.json",
+          "result_sha256": "cf9a8c359d069ad39b2528f6e319c75b4235a5d3990c896a0ed035e58cf9c786",
+          "candidate_id": "r000_c010",
+          "gain": 65,
+          "score": 260260,
+          "source_round": 0,
+          "outer_gains": [
+            35,
+            5,
+            25
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_peer_behavior",
+          "result_file": "models\\xgb_peer_behavior\\rounds\\round000_results.json",
+          "result_sha256": "cf9a8c359d069ad39b2528f6e319c75b4235a5d3990c896a0ed035e58cf9c786",
+          "candidate_id": "r000_c010",
+          "gain": 65,
+          "score": 260260,
+          "source_round": 0,
+          "outer_gains": [
+            35,
+            5,
+            25
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_peer_behavior",
+          "result_file": "models\\xgb_peer_behavior\\rounds\\round001_results.json",
+          "result_sha256": "07429d13b4bfa613eedef24d881ca62f5dfeaf52a97fb30fb38b5bd4099e7dcc",
+          "candidate_id": "r001_c001",
+          "gain": -505,
+          "score": 259890,
+          "source_round": 1,
+          "outer_gains": [
+            -400,
+            -55,
+            -50
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "pb_occupation_short_amount_regime_delta",
+        "peer": "occupation",
+        "target": "short_amount_regime",
+        "metric": "delta",
+        "window_seconds": 604800,
+        "prior_strength": 20.0,
+        "group_keys": [
+          "occupation",
+          "band"
+        ]
+      },
+      "catalog": "models\\xgb_peer_behavior\\feature_catalog.json",
+      "catalog_sha256": "0913fdd975c36a007256aefc7a06d2857738745e185f3e7c764c724801d002a3"
+    },
+    {
+      "feature": "sq_category_js5_vs20",
+      "max_historical_gain": 50,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_sequence_screened",
+          "result_file": "models\\xgb_sequence_screened\\rounds\\round000_results.json",
+          "result_sha256": "5d498c819e0de00b99684946381d186c0878db17ce24c64737051b1dbd59ddfe",
+          "candidate_id": "r000_c000",
+          "gain": 50,
+          "score": 260245,
+          "source_round": 0,
+          "outer_gains": [
+            -160,
+            155,
+            55
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_sequence_screened",
+          "result_file": "models\\xgb_sequence_screened\\rounds\\round000_results.json",
+          "result_sha256": "5d498c819e0de00b99684946381d186c0878db17ce24c64737051b1dbd59ddfe",
+          "candidate_id": "r000_c000",
+          "gain": 50,
+          "score": 260245,
+          "source_round": 0,
+          "outer_gains": [
+            -160,
+            155,
+            55
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_sequence_screened",
+          "result_file": "models\\xgb_sequence_screened\\rounds\\round001_results.json",
+          "result_sha256": "596fc09ecdc2905ef3fb3f9781d878c20b1db61a362e7dfd703b0a017b645d6a",
+          "candidate_id": "r001_c000",
+          "gain": -480,
+          "score": 259940,
+          "source_round": 1,
+          "outer_gains": [
+            -265,
+            -160,
+            -55
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "sq_category_js5_vs20",
+        "definition": "Jensen-Shannon distance in bits between last5 categories and preceding20 (disjoint), at least5 older rows.",
+        "family": "personal_sequence"
+      },
+      "catalog": "models\\xgb_sequence_screened\\feature_catalog.json",
+      "catalog_sha256": "937e2cbf6988c31cd7fb6dbcb991928f4b745bcedb9f8a384d108e6c40cd484d"
+    }
+  ],
+  "excluded_ever_reached200": [
+    {
+      "feature": "nf_geo_centroid_distance",
+      "max_historical_gain": 275,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c143",
+          "gain": 185,
+          "score": 255810,
+          "source_round": 0,
+          "outer_gains": [
+            15,
+            255,
+            -85
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c143",
+          "gain": 185,
+          "score": 255810,
+          "source_round": 0,
+          "outer_gains": [
+            15,
+            255,
+            -85
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c038",
+          "gain": 275,
+          "score": 259530,
+          "source_round": 1,
+          "outer_gains": [
+            270,
+            -150,
+            155
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c011",
+          "gain": -450,
+          "score": 259310,
+          "source_round": 2,
+          "outer_gains": [
+            -405,
+            -30,
+            -15
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_geo_centroid_distance",
+        "family": "geo",
+        "metric": "centroid_distance"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last10_cv",
+      "max_historical_gain": 230,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c109",
+          "gain": 95,
+          "score": 255720,
+          "source_round": 0,
+          "outer_gains": [
+            90,
+            195,
+            -190
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c109",
+          "gain": 95,
+          "score": 255720,
+          "source_round": 0,
+          "outer_gains": [
+            90,
+            195,
+            -190
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c043",
+          "gain": 230,
+          "score": 259485,
+          "source_round": 1,
+          "outer_gains": [
+            280,
+            -160,
+            110
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c014",
+          "gain": -410,
+          "score": 259350,
+          "source_round": 2,
+          "outer_gains": [
+            -400,
+            70,
+            -80
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last10_cv",
+        "family": "last",
+        "k": 10,
+        "metric": "cv"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last10_gap_relative",
+      "max_historical_gain": 220,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c125",
+          "gain": 135,
+          "score": 255760,
+          "source_round": 0,
+          "outer_gains": [
+            110,
+            155,
+            -130
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c125",
+          "gain": 135,
+          "score": 255760,
+          "source_round": 0,
+          "outer_gains": [
+            110,
+            155,
+            -130
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c041",
+          "gain": 220,
+          "score": 259475,
+          "source_round": 1,
+          "outer_gains": [
+            80,
+            0,
+            140
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c016",
+          "gain": -640,
+          "score": 259120,
+          "source_round": 2,
+          "outer_gains": [
+            -380,
+            -170,
+            -90
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last10_gap_relative",
+        "family": "last",
+        "k": 10,
+        "metric": "gap_relative"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last10_range_relative",
+      "max_historical_gain": 280,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c029",
+          "gain": 190,
+          "score": 259445,
+          "source_round": 1,
+          "outer_gains": [
+            280,
+            -245,
+            155
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c117",
+          "gain": 280,
+          "score": 255905,
+          "source_round": 0,
+          "outer_gains": [
+            40,
+            390,
+            -150
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c029",
+          "gain": 190,
+          "score": 259445,
+          "source_round": 1,
+          "outer_gains": [
+            280,
+            -245,
+            155
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c018",
+          "gain": -280,
+          "score": 259480,
+          "source_round": 2,
+          "outer_gains": [
+            -250,
+            -85,
+            55
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last10_range_relative",
+        "family": "last",
+        "k": 10,
+        "metric": "range_relative"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last20_mean_regime",
+      "max_historical_gain": 450,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c122",
+          "gain": 75,
+          "score": 255700,
+          "source_round": 0,
+          "outer_gains": [
+            -60,
+            370,
+            -235
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c000",
+          "gain": 95,
+          "score": 259855,
+          "source_round": 2,
+          "outer_gains": [
+            -155,
+            120,
+            130
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c122",
+          "gain": 75,
+          "score": 255700,
+          "source_round": 0,
+          "outer_gains": [
+            -60,
+            370,
+            -235
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c044",
+          "gain": 450,
+          "score": 259705,
+          "source_round": 1,
+          "outer_gains": [
+            115,
+            80,
+            255
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c000",
+          "gain": 95,
+          "score": 259855,
+          "source_round": 2,
+          "outer_gains": [
+            -155,
+            120,
+            130
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round003_results.json",
+          "result_sha256": "666a3e726e004f92000937638f759a0a66582b13638046e6af1c961b9f99fab7",
+          "candidate_id": "r003_c002",
+          "gain": 0,
+          "score": 260195,
+          "source_round": 3,
+          "outer_gains": [
+            180,
+            -240,
+            60
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last20_mean_regime",
+        "family": "last",
+        "k": 20,
+        "metric": "mean_regime"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last3_cv",
+      "max_historical_gain": 415,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c005",
+          "gain": 20,
+          "score": 259780,
+          "source_round": 2,
+          "outer_gains": [
+            -215,
+            220,
+            15
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c107",
+          "gain": 415,
+          "score": 256040,
+          "source_round": 0,
+          "outer_gains": [
+            260,
+            315,
+            -160
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c019",
+          "gain": 410,
+          "score": 259665,
+          "source_round": 1,
+          "outer_gains": [
+            160,
+            20,
+            230
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c005",
+          "gain": 20,
+          "score": 259780,
+          "source_round": 2,
+          "outer_gains": [
+            -215,
+            220,
+            15
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round003_results.json",
+          "result_sha256": "666a3e726e004f92000937638f759a0a66582b13638046e6af1c961b9f99fab7",
+          "candidate_id": "r003_c003",
+          "gain": -450,
+          "score": 259745,
+          "source_round": 3,
+          "outer_gains": [
+            -255,
+            -200,
+            5
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last3_cv",
+        "family": "last",
+        "k": 3,
+        "metric": "cv"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last3_z",
+      "max_historical_gain": 390,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c020",
+          "gain": 85,
+          "score": 259340,
+          "source_round": 1,
+          "outer_gains": [
+            -100,
+            -5,
+            190
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c103",
+          "gain": 390,
+          "score": 256015,
+          "source_round": 0,
+          "outer_gains": [
+            40,
+            350,
+            0
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c020",
+          "gain": 85,
+          "score": 259340,
+          "source_round": 1,
+          "outer_gains": [
+            -100,
+            -5,
+            190
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c021",
+          "gain": -365,
+          "score": 259395,
+          "source_round": 2,
+          "outer_gains": [
+            -300,
+            -130,
+            65
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last3_z",
+        "family": "last",
+        "k": 3,
+        "metric": "z"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last5_max_ratio",
+      "max_historical_gain": 310,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c028",
+          "gain": 60,
+          "score": 259315,
+          "source_round": 1,
+          "outer_gains": [
+            -130,
+            5,
+            185
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c023",
+          "gain": 10,
+          "score": 259770,
+          "source_round": 2,
+          "outer_gains": [
+            -200,
+            105,
+            105
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c112",
+          "gain": 310,
+          "score": 255935,
+          "source_round": 0,
+          "outer_gains": [
+            -100,
+            445,
+            -35
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c028",
+          "gain": 60,
+          "score": 259315,
+          "source_round": 1,
+          "outer_gains": [
+            -130,
+            5,
+            185
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c023",
+          "gain": 10,
+          "score": 259770,
+          "source_round": 2,
+          "outer_gains": [
+            -200,
+            105,
+            105
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round003_results.json",
+          "result_sha256": "666a3e726e004f92000937638f759a0a66582b13638046e6af1c961b9f99fab7",
+          "candidate_id": "r003_c005",
+          "gain": -470,
+          "score": 259725,
+          "source_round": 3,
+          "outer_gains": [
+            -165,
+            -240,
+            -65
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last5_max_ratio",
+        "family": "last",
+        "k": 5,
+        "metric": "max_ratio"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_last5_z",
+      "max_historical_gain": 545,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c015",
+          "gain": 90,
+          "score": 259345,
+          "source_round": 1,
+          "outer_gains": [
+            145,
+            -180,
+            125
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c104",
+          "gain": 545,
+          "score": 256170,
+          "source_round": 0,
+          "outer_gains": [
+            -15,
+            560,
+            0
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c015",
+          "gain": 90,
+          "score": 259345,
+          "source_round": 1,
+          "outer_gains": [
+            145,
+            -180,
+            125
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c020",
+          "gain": -135,
+          "score": 259625,
+          "source_round": 2,
+          "outer_gains": [
+            -100,
+            75,
+            -110
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_last5_z",
+        "family": "last",
+        "k": 5,
+        "metric": "z"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_band_share7",
+      "max_historical_gain": 960,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c004",
+          "gain": 195,
+          "score": 259450,
+          "source_round": 1,
+          "outer_gains": [
+            325,
+            -155,
+            25
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c005",
+          "gain": 960,
+          "score": 256585,
+          "source_round": 0,
+          "outer_gains": [
+            485,
+            700,
+            -225
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c004",
+          "gain": 195,
+          "score": 259450,
+          "source_round": 1,
+          "outer_gains": [
+            325,
+            -155,
+            25
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c017",
+          "gain": -375,
+          "score": 259385,
+          "source_round": 2,
+          "outer_gains": [
+            -265,
+            75,
+            -185
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_band_share7",
+        "family": "context",
+        "context": "person_band",
+        "metric": "share7",
+        "keys": [
+          "customer_key",
+          "band"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_cat_band_log_recency",
+      "max_historical_gain": 390,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c021",
+          "gain": 40,
+          "score": 259295,
+          "source_round": 1,
+          "outer_gains": [
+            -10,
+            -150,
+            200
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c031",
+          "gain": 390,
+          "score": 256015,
+          "source_round": 0,
+          "outer_gains": [
+            50,
+            460,
+            -120
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c021",
+          "gain": 40,
+          "score": 259295,
+          "source_round": 1,
+          "outer_gains": [
+            -10,
+            -150,
+            200
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c024",
+          "gain": -375,
+          "score": 259385,
+          "source_round": 2,
+          "outer_gains": [
+            -375,
+            -105,
+            105
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_cat_band_log_recency",
+        "family": "context",
+        "context": "person_cat_band",
+        "metric": "log_recency",
+        "keys": [
+          "customer_key",
+          "category",
+          "band"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_cat_weekend_log_recency",
+      "max_historical_gain": 900,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c015",
+          "gain": 20,
+          "score": 259780,
+          "source_round": 2,
+          "outer_gains": [
+            -380,
+            200,
+            200
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c038",
+          "gain": 900,
+          "score": 256525,
+          "source_round": 0,
+          "outer_gains": [
+            305,
+            765,
+            -170
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c005",
+          "gain": 225,
+          "score": 259480,
+          "source_round": 1,
+          "outer_gains": [
+            -215,
+            65,
+            375
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c015",
+          "gain": 20,
+          "score": 259780,
+          "source_round": 2,
+          "outer_gains": [
+            -380,
+            200,
+            200
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round003_results.json",
+          "result_sha256": "666a3e726e004f92000937638f759a0a66582b13638046e6af1c961b9f99fab7",
+          "candidate_id": "r003_c004",
+          "gain": 0,
+          "score": 260195,
+          "source_round": 3,
+          "outer_gains": [
+            -225,
+            110,
+            115
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_cat_weekend_log_recency",
+        "family": "context",
+        "context": "person_cat_weekend",
+        "metric": "log_recency",
+        "keys": [
+          "customer_key",
+          "category",
+          "weekend"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_person_cat_weekend_shrunk_logratio7",
+      "max_historical_gain": 380,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c022",
+          "gain": 145,
+          "score": 259400,
+          "source_round": 1,
+          "outer_gains": [
+            185,
+            -100,
+            60
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c041",
+          "gain": 380,
+          "score": 256005,
+          "source_round": 0,
+          "outer_gains": [
+            280,
+            125,
+            -25
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c022",
+          "gain": 145,
+          "score": 259400,
+          "source_round": 1,
+          "outer_gains": [
+            185,
+            -100,
+            60
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c019",
+          "gain": -750,
+          "score": 259010,
+          "source_round": 2,
+          "outer_gains": [
+            -685,
+            -35,
+            -30
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_person_cat_weekend_shrunk_logratio7",
+        "family": "context",
+        "context": "person_cat_weekend",
+        "metric": "shrunk_logratio7",
+        "keys": [
+          "customer_key",
+          "category",
+          "weekend"
+        ]
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_seq_last20_category_diversity",
+      "max_historical_gain": 3225,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c007",
+          "gain": 145,
+          "score": 259905,
+          "source_round": 2,
+          "outer_gains": [
+            -240,
+            300,
+            85
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c139",
+          "gain": 3225,
+          "score": 258850,
+          "source_round": 0,
+          "outer_gains": [
+            1630,
+            1735,
+            -140
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c000",
+          "gain": 365,
+          "score": 259620,
+          "source_round": 1,
+          "outer_gains": [
+            115,
+            20,
+            230
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c007",
+          "gain": 145,
+          "score": 259905,
+          "source_round": 2,
+          "outer_gains": [
+            -240,
+            300,
+            85
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round003_results.json",
+          "result_sha256": "666a3e726e004f92000937638f759a0a66582b13638046e6af1c961b9f99fab7",
+          "candidate_id": "r003_c001",
+          "gain": -115,
+          "score": 260080,
+          "source_round": 3,
+          "outer_gains": [
+            -65,
+            -80,
+            30
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_seq_last20_category_diversity",
+        "family": "sequence",
+        "metric": "last20_category_diversity"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_seq_previous_amount_logratio",
+      "max_historical_gain": 330,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c127",
+          "gain": 25,
+          "score": 255650,
+          "source_round": 0,
+          "outer_gains": [
+            -35,
+            385,
+            -325
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c127",
+          "gain": 25,
+          "score": 255650,
+          "source_round": 0,
+          "outer_gains": [
+            -35,
+            385,
+            -325
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c051",
+          "gain": 330,
+          "score": 259585,
+          "source_round": 1,
+          "outer_gains": [
+            -100,
+            215,
+            215
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c009",
+          "gain": -190,
+          "score": 259570,
+          "source_round": 2,
+          "outer_gains": [
+            -445,
+            105,
+            150
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_seq_previous_amount_logratio",
+        "family": "sequence",
+        "metric": "previous_amount_logratio"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_seq_previous_amount_z",
+      "max_historical_gain": 435,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c128",
+          "gain": 50,
+          "score": 255675,
+          "source_round": 0,
+          "outer_gains": [
+            -155,
+            410,
+            -205
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c128",
+          "gain": 50,
+          "score": 255675,
+          "source_round": 0,
+          "outer_gains": [
+            -155,
+            410,
+            -205
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c048",
+          "gain": 435,
+          "score": 259690,
+          "source_round": 1,
+          "outer_gains": [
+            35,
+            135,
+            265
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c002",
+          "gain": 435,
+          "score": 260195,
+          "source_round": 2,
+          "outer_gains": [
+            145,
+            215,
+            75
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_seq_previous_amount_z",
+        "family": "sequence",
+        "metric": "previous_amount_z"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_window_30d_mean_regime",
+      "max_historical_gain": 440,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c018",
+          "gain": 70,
+          "score": 259325,
+          "source_round": 1,
+          "outer_gains": [
+            -15,
+            -25,
+            110
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c083",
+          "gain": 440,
+          "score": 256065,
+          "source_round": 0,
+          "outer_gains": [
+            60,
+            510,
+            -130
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c018",
+          "gain": 70,
+          "score": 259325,
+          "source_round": 1,
+          "outer_gains": [
+            -15,
+            -25,
+            110
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c022",
+          "gain": -25,
+          "score": 259735,
+          "source_round": 2,
+          "outer_gains": [
+            30,
+            -35,
+            -20
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_window_30d_mean_regime",
+        "family": "window",
+        "seconds": 2592000,
+        "metric": "mean_regime"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    },
+    {
+      "feature": "nf_window_3d_mean_regime",
+      "max_historical_gain": 465,
+      "positive_below200_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c016",
+          "gain": 30,
+          "score": 259285,
+          "source_round": 1,
+          "outer_gains": [
+            -55,
+            -45,
+            130
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "all_evidence": [
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round000_results.json",
+          "result_sha256": "08556fd01a3f68a1987322c57f5793f787338ea9bc86d8a3e106339214dfee32",
+          "candidate_id": "r000_c076",
+          "gain": 465,
+          "score": 256090,
+          "source_round": 0,
+          "outer_gains": [
+            -95,
+            840,
+            -280
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round001_results.json",
+          "result_sha256": "ec46d5336e6c9060398de77b54e4c7fd17f03430340a98c0e7d3629d43bf0f0d",
+          "candidate_id": "r001_c016",
+          "gain": 30,
+          "score": 259285,
+          "source_round": 1,
+          "outer_gains": [
+            -55,
+            -45,
+            130
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        },
+        {
+          "source": "xgb_overnight_features",
+          "result_file": "models\\xgb_overnight_features\\rounds\\round002_results.json",
+          "result_sha256": "e28c200269ab31ba4f569febec1abd8f58357516d8f7c01a6a95ca63d66514f4",
+          "candidate_id": "r002_c026",
+          "gain": -95,
+          "score": 259665,
+          "source_round": 2,
+          "outer_gains": [
+            -145,
+            100,
+            -50
+          ],
+          "baseline_note": "Gain conditional on that historical round input set;not additive or independent validation"
+        }
+      ],
+      "spec": {
+        "name": "nf_window_3d_mean_regime",
+        "family": "window",
+        "seconds": 259200,
+        "metric": "mean_regime"
+      },
+      "catalog": "models\\xgb_overnight_features\\feature_catalog.json",
+      "catalog_sha256": "500c5fb5b386d02a9b4abc50c26680cbf769899c16372c0192253b92702cc1d5"
+    }
+  ],
+  "xgb_current30_features": [
+    "amt",
+    "hour",
+    "past_count",
+    "gap_seconds",
+    "count_24h",
+    "merchant",
+    "amount_to_mean_7d",
+    "mean_7d_to_past_mean",
+    "category_past_share",
+    "amount_excess_recent7d",
+    "hour_activity_acceleration",
+    "gap_recent_activity_scale",
+    "category_history_count",
+    "hour_sin",
+    "hour_cos",
+    "logamt_vs_global_category_7d",
+    "personal_sum_24h",
+    "amt_over_personal_max",
+    "personal_std_prior",
+    "personal_ncat_24h",
+    "personal_night_share",
+    "home_merchant_km",
+    "previous_merchant_km",
+    "merchant_speed_kmh",
+    "global_state_share_1d",
+    "peer__rel_category_1d",
+    "nf_seq_last5_category_diversity",
+    "nf_last5_mean_regime",
+    "nf_seq_previous_amount_z",
+    "bc3_category_past_share_transition_context_z"
+  ],
+  "initial_CB40_missing_xgb_features": [
+    "past_count",
+    "merchant",
+    "category_past_share",
+    "hour_activity_acceleration",
+    "global_state_share_1d",
+    "peer__rel_category_1d",
+    "nf_seq_last5_category_diversity",
+    "nf_last5_mean_regime",
+    "nf_seq_previous_amount_z",
+    "bc3_category_past_share_transition_context_z"
+  ],
+  "initial_union_count": 27,
+  "final_pool": "After backward full path audit,use final_slim model;union missing currentXGB30 with17weak historical features,dedupe identical formula,exclude already inCB. Freeze final list and baseline before independent adds.",
+  "source_hashes": {
+    "models\\xgb_overnight_features\\qa\\post_run_audit.json": "40e96cf6d335c030ae3c10a1b4b2a9b30b58660b0d7f1d010f4f00ba26f6ffca",
+    "models\\xgb_overnight_features\\audit_completion.py": "18723323f69a0db13bc8e573e9fe37abcd95e4616dd7ed2b33270d4cde9c76c5",
+    "models\\xgb_overnight_features\\features.py": "b73e01edc9d682c4886d4d1b549f3f50e021353710b7b4f3f89314729e40cf09",
+    "models\\xgb_overnight_features\\prepare_features.py": "26f39eeb5f97b2c0a1eb85a424247582dd0839334ffc9a82658a0b919b6e0cc0",
+    "models\\xgb_overnight_features\\run_campaign.py": "dd14dfd3507588b18f160f16e95dea3fd147d4b49dfb7b24f50307fcf5e53e4c",
+    "models\\xgb_overnight_features\\batch2\\features.py": "3cf2c7260ca3390b310a2f32faa867c6295f2f3b711cd3d100c3617de6a777f2",
+    "models\\xgb_overnight_features\\batch2\\prepare_batch2.py": "c22f3e373c6ed0839b757e2aef57d6ce14a7e0b93fcc2992399140cd60226634",
+    "models\\xgb_peer_behavior\\qa\\post_run_audit.json": "ff472f38987608541baf688edc4b03016663a1ae1512bb1f0a30f83ee3206ee8",
+    "models\\xgb_peer_behavior\\audit_completion.py": "ca455a64548fe141bc82f40e3c6d691a04634d99d5b07e263b34ac4740422f98",
+    "models\\xgb_peer_behavior\\features.py": "51af77414963059b7d4b1e0f2062ec6312cec41c35ae7bf20e61571955ccc562",
+    "models\\xgb_peer_behavior\\prepare_features.py": "00f6a4dced5e8e93c0fc80efc3e12ae13756f1d1e6d5d18da343117fe8b8c4e4",
+    "models\\xgb_peer_behavior\\resume_until_convergence.py": "6070482f1701b3377644c1b91e2ff5954fb3d1d88edbe7f81c1408ef03424020",
+    "models\\xgb_peer_behavior\\run_iteration.py": "14e7b754d59e1b61f524afcfc958a55f21b6b3bfedaac23983c6ebc0b1a8bef3",
+    "models\\xgb_sequence_screened\\qa\\post_run_audit.json": "dc80c5f3fdd27a88c4335623aa259af70077d7102600b26f48f60298cd7d1829",
+    "models\\xgb_sequence_screened\\audit_completion.py": "6d581b4ff93ef7684e5a2375265f65321f7e0419d9837198595ac5a27d71c303",
+    "models\\xgb_sequence_screened\\features.py": "f8b70c2096da9006e30c250882fcf9026d877120ba6999f34122b926f586c24d",
+    "models\\xgb_sequence_screened\\prepare_features.py": "d636e998b6e624fce54c29ab05bf5c37b66025c13748afb23c8cee089d3b63f5",
+    "models\\xgb_sequence_screened\\run_iteration.py": "5fe180813ad5a72a1e5428eed24da631512fe95ea1aed27dbe2debd8808cc0df",
+    "models\\xgb_sequence_screened\\run_pipeline.py": "b09d2567880b4955d8256f81c63c7fd27a12175ec035daf970f9cb359a02d4c2",
+    "models\\xgb29_behavior_campaign\\qa\\post_run_audit.json": "a1acf4d4e929bd8f9883596ad95bf5ece0d24977f9d342e7055df835285f6908",
+    "models\\xgb29_behavior_campaign\\audit_completion.py": "715e3bf363f5a985b2c12e65138738fdaba5337b0a6f770fa15a1cc6c78cc570",
+    "models\\xgb29_behavior_campaign\\features.py": "604c4876688e1c0ab7af6e4d01039102400ad768e8a737c6d2583c54b0e3974a",
+    "models\\xgb29_behavior_campaign\\prepare_batch.py": "b1306f2abdf4f45ff571fd4579fa9b97231753ca9fb5a8baa054aa858734ec5d",
+    "models\\xgb29_behavior_campaign\\run_campaign.py": "0268de7595a50f2c402511b6da8b260352e19fd7b8854cbca0e293cd1ba56218",
+    "models\\xgb29_behavior_campaign\\run_pipeline.py": "eea777205af4e84aee64947210abe497134edbcbdb1f6bd52d1fcc608d95625e",
+    "models\\xgb_transition_continuation\\qa\\post_run_audit.json": "ebc130ff7aab2fe87b28c86e2d34d211c726410e67bdeaffb87d99652a707f4e",
+    "models\\xgb_transition_continuation\\audit_completion.py": "25b0dc8f38a4c7ea687f2bb413c3cfbde23b3bf94126bcebf531c8d736350cd7",
+    "models\\xgb_transition_continuation\\features.py": "41a2fc4f5d9290f8b44d1db5c59ca19ec7a6214f2e2213fd8a4d16c41c26d03b",
+    "models\\xgb_transition_continuation\\prepare_batch.py": "d4bed39d3f9155a05d17d75f674d5202c4d1948649e2d56cf6210e3935c43bef",
+    "models\\xgb_transition_continuation\\run_campaign.py": "7f57eaeb906d73483ea4c4d659c051733af04fc6fbf090188c9510688d9a1715",
+    "models\\xgb_transition_continuation\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_cyclic_continuation\\qa\\post_run_audit.json": "fc23506bd9c00f8a0f4663c90c103ffc295cc63adea9b33c84f1bafb05e5f267",
+    "models\\xgb_cyclic_continuation\\audit_completion.py": "59206fa026e4f2117d24ea910b156777c42f7e290e0efd5587b36611b4834f21",
+    "models\\xgb_cyclic_continuation\\features.py": "f87890f3f2c5d585560a1dbb48ac5745437b807857fd17347c0fd47fce0f4b49",
+    "models\\xgb_cyclic_continuation\\prepare_batch.py": "d4bed39d3f9155a05d17d75f674d5202c4d1948649e2d56cf6210e3935c43bef",
+    "models\\xgb_cyclic_continuation\\run_campaign.py": "6bd1d7322716bb5d5646b976a1c585cc9326ed5027c8b05938a12670aaa1659f",
+    "models\\xgb_cyclic_continuation\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_spatial_continuation\\qa\\post_run_audit.json": "e3c7c181c6738d674879080393aeb14127037ae251731ce205ecdbf0fe487834",
+    "models\\xgb_spatial_continuation\\audit_completion.py": "fbff2f346561c9872d48a86cf27a9064a2d38328b408094695c5d8d1cbac1ae8",
+    "models\\xgb_spatial_continuation\\features.py": "849a4cdd9bf501492b187c0ff50a9a095b8f80b21f2e09d1ad3b266906b0c1b9",
+    "models\\xgb_spatial_continuation\\prepare_batch.py": "80e5a725a6b801bbb3d541088248145ea92a14c84c46203867a55a467f0b3bfb",
+    "models\\xgb_spatial_continuation\\run_campaign.py": "e8857987cb570e5877856f27bf7e3df2fc67913f38ad787c005847fd013246ec",
+    "models\\xgb_spatial_continuation\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_population_network\\qa\\post_run_audit.json": "dccba36847e7100efe88ef70aebe162727fb96bfbea83c79f350e1aedf2b3444",
+    "models\\xgb_population_network\\audit_completion.py": "16302c9cf5419eb7579f41498718776b86087fe1d037a5aee840ecb3d7df89fe",
+    "models\\xgb_population_network\\features.py": "a5c69b192090202a1a5d29b609edb95a0d79e0fbc3edca664943e9c92f93f271",
+    "models\\xgb_population_network\\prepare_batch.py": "da2cada4e91aa7d99e1dd8295085a54b6538b14b2620df9de676b24635bf285a",
+    "models\\xgb_population_network\\run_campaign.py": "bd9ba8b29636d0e3b7626af79ee87f9b2a7df4d6f18586d3fe011d025b45dcf9",
+    "models\\xgb_population_network\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_error_driven_single_add\\qa\\post_run_audit.json": "82b805605229b5511f2b0abdea7b34989d23e109991d94d97f1a6c8113d6e8a2",
+    "models\\xgb_error_driven_single_add\\audit_completion.py": "b3e2e1913988729d3d63e0fbc819ecd96e5310a33054234c3706dbf918b7cad9",
+    "models\\xgb_error_driven_single_add\\features.py": "b8a4e8f2f9f9b18e16612edeb93e1f3a2e9d660aa3d2cf251eb386f5ff712bfd",
+    "models\\xgb_error_driven_single_add\\prepare_batch.py": "7b3706d0fd36da76737dccfef9b94d6d642a96ecbdfbbeb54c5486fc149ebf71",
+    "models\\xgb_error_driven_single_add\\run_campaign.py": "e3af55722934352468f88d40bed9935b54740fc96aa10636520ee1699b09404d",
+    "models\\xgb_error_driven_single_add\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "scope": "forward",
+    "k": 1,
+    "expert_rows": 129489,
+    "fallback_rows": 112761
+  },
+  {
+    "scope": "forward",
+    "k": 2,
+    "expert_rows": 43655,
+    "fallback_rows": 214780
+  },
+  {
+    "scope": "forward",
+    "k": 3,
+    "expert_rows": 127464,
+    "fallback_rows": 169111
+  },
+  {
+    "scope": "forward",
+    "k": 4,
+    "expert_rows": 149833,
+    "fallback_rows": 31968
+  },
+  {
+    "scope": "forward",
+    "k": 5,
+    "expert_rows": 97789,
+    "fallback_rows": 143840
+  },
+  {
+    "scope": "coverage",
+    "k": 0,
+    "expert_rows": 546949,
+    "fallback_rows": 0
+  },
+  {
+    "scope": "coverage",
+    "k": 1,
+    "expert_rows": 550717,
+    "fallback_rows": 0
+  },
+  {
+    "scope": "coverage",
+    "k": 2,
+    "expert_rows": 557262,
+    "fallback_rows": 0
+  },
+  {
+    "scope": "coverage",
+    "k": 3,
+    "expert_rows": 561316,
+    "fallback_rows": 0
+  },
+  {
+    "scope": "coverage",
+    "k": 4,
+    "expert_rows": 556848,
+    "fallback_rows": 0
+  }
+]

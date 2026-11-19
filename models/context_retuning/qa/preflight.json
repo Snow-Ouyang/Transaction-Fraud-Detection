@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "configurations": 40,
+  "fits": 120,
+  "workers": 6,
+  "checks": "Exact unique grid points excluding two reused centers, fixed ordered40 inputs, unchanged non-grid parameters and learning rates, unweighted losses, baseline June compact probabilities, frozen source hashes. No model fits."
+}

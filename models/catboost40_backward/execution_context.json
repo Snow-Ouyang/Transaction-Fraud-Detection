@@ -1,0 +1,13 @@
+{
+  "status": "complete; independent full-path audit passed",
+  "do_not_duplicate": true,
+  "controller_session_id": 8751,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/catboost40_backward/run_pipeline.py",
+  "source_successful_fits_reused": 14,
+  "historical_prefix5_reused": 1,
+  "addition_stage_cancelled": true,
+  "followup_automation_id": "catboost40-200",
+  "followup_interval_minutes": 40,
+  "postprune_greedy_minimum_gain": 200,
+  "post_run_audit_passed": true
+}

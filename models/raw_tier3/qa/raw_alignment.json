@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "ID": true,
+    "unix_time": true,
+    "is_fraud": true,
+    "all_existing_columns_exact": true,
+    "no_missing_new_values": true,
+    "all_raw_values_exact": true
+  },
+  "rows": 1402996,
+  "raw_fields": [
+    "gender",
+    "state",
+    "city_pop",
+    "lat",
+    "long",
+    "merch_lat",
+    "merch_long"
+  ],
+  "no_new_engineered_columns": true
+}

@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "candidates": 35,
+  "new_fits": 165,
+  "reused_candidate_fits": 10,
+  "all175_candidate_fits_verified": true,
+  "ascending_score_loss_verified": true,
+  "unchanged_native_parameters": true,
+  "prior_only_thresholds": true,
+  "common_outer_IDs": true,
+  "no_official_test": true
+}

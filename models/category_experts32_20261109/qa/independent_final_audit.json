@@ -1,0 +1,16 @@
+{
+  "all_passed": true,
+  "new_fits": 109,
+  "fit_only_vocabularies": 218,
+  "independent_cost_curves": 27,
+  "fit_only_expert_support_and_alpha": true,
+  "role_and_time_exclusions": true,
+  "all32_inputs_kept": true,
+  "teacher_risks_unchanged": true,
+  "hard_route_exact": true,
+  "independent_logit_shrink_formula": true,
+  "unsupported_fallback_exact": true,
+  "native_schema_ID_source_hashes": true,
+  "lock_released": true,
+  "audit_source_sha256": "ee2638ffa8059886d97ab558d15e9bde58ff15f5afda8dcf8b2dd0967d851d15"
+}

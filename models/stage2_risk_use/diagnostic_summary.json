@@ -1,0 +1,19 @@
+{
+  "baseline_misses": 10,
+  "prior_flag_misses": 6,
+  "prior_flag_misses_with_positive_risk_SHAP": 6,
+  "prior_flag_misses_with_lower_score_when_risk_missing": 6,
+  "all_misses_positive_risk_SHAP": 7,
+  "all_misses_score_falls_when_risk_missing": 8,
+  "all_misses_recovered_when_risk_missing": 0,
+  "missing_risk_score": 259305,
+  "missing_risk_gain": -1890,
+  "hypothetical_flag_all_prior_flag": {
+    "recovered": 6,
+    "extra_FP": 1894,
+    "gain": -8570
+  },
+  "local_perfect_score": 263450,
+  "baseline_gap_to_local_perfect": 2255,
+  "interpretation": "Historical risks are used in fitted predictions; diagnostics do not establish causal correctness or transfer. The hypothetical OR rule is descriptive only, never adopted or calibrated on target labels."
+}

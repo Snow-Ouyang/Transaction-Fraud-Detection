@@ -1,0 +1,1127 @@
+{
+  "declared": [
+    {
+      "name": "pb_demographic_personal_amount_logratio_delta",
+      "peer": "demographic",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_personal_amount_logratio_z",
+      "peer": "demographic",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_short_amount_regime_delta",
+      "peer": "demographic",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_short_amount_regime_z",
+      "peer": "demographic",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_category_diversity5_delta",
+      "peer": "demographic",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_category_diversity5_z",
+      "peer": "demographic",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_recent_cadence_scale_delta",
+      "peer": "demographic",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_recent_cadence_scale_z",
+      "peer": "demographic",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_home_logdistance_delta",
+      "peer": "demographic",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_demographic_home_logdistance_z",
+      "peer": "demographic",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_personal_amount_logratio_delta",
+      "peer": "occupation",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_personal_amount_logratio_z",
+      "peer": "occupation",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_short_amount_regime_delta",
+      "peer": "occupation",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_short_amount_regime_z",
+      "peer": "occupation",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_category_diversity5_delta",
+      "peer": "occupation",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_category_diversity5_z",
+      "peer": "occupation",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_recent_cadence_scale_delta",
+      "peer": "occupation",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_recent_cadence_scale_z",
+      "peer": "occupation",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_home_logdistance_delta",
+      "peer": "occupation",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_occupation_home_logdistance_z",
+      "peer": "occupation",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_personal_amount_logratio_delta",
+      "peer": "region",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_personal_amount_logratio_z",
+      "peer": "region",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_short_amount_regime_delta",
+      "peer": "region",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_short_amount_regime_z",
+      "peer": "region",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_category_diversity5_delta",
+      "peer": "region",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_category_diversity5_z",
+      "peer": "region",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_recent_cadence_scale_delta",
+      "peer": "region",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_recent_cadence_scale_z",
+      "peer": "region",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_home_logdistance_delta",
+      "peer": "region",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_region_home_logdistance_z",
+      "peer": "region",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_personal_amount_logratio_delta",
+      "peer": "population",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_personal_amount_logratio_z",
+      "peer": "population",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_short_amount_regime_delta",
+      "peer": "population",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_short_amount_regime_z",
+      "peer": "population",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_category_diversity5_delta",
+      "peer": "population",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_category_diversity5_z",
+      "peer": "population",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_recent_cadence_scale_delta",
+      "peer": "population",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_recent_cadence_scale_z",
+      "peer": "population",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_home_logdistance_delta",
+      "peer": "population",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    },
+    {
+      "name": "pb_population_home_logdistance_z",
+      "peer": "population",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "name": "pb_demographic_personal_amount_logratio_delta",
+      "peer": "demographic",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_personal_amount_logratio_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_personal_amount_logratio_z",
+      "peer": "demographic",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_personal_amount_logratio_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_personal_amount_logratio_delta",
+      "peer": "occupation",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_personal_amount_logratio_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_personal_amount_logratio_z",
+      "peer": "occupation",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_personal_amount_logratio_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_personal_amount_logratio_delta",
+      "peer": "region",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_personal_amount_logratio_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_personal_amount_logratio_z",
+      "peer": "region",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_personal_amount_logratio_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_personal_amount_logratio_delta",
+      "peer": "population",
+      "target": "personal_amount_logratio",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_personal_amount_logratio_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_personal_amount_logratio_z",
+      "peer": "population",
+      "target": "personal_amount_logratio",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_personal_amount_logratio_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_short_amount_regime_delta",
+      "peer": "demographic",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_short_amount_regime_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_short_amount_regime_z",
+      "peer": "demographic",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_short_amount_regime_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_short_amount_regime_delta",
+      "peer": "occupation",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_short_amount_regime_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_short_amount_regime_z",
+      "peer": "occupation",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_short_amount_regime_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_short_amount_regime_delta",
+      "peer": "region",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_short_amount_regime_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_short_amount_regime_z",
+      "peer": "region",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_short_amount_regime_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_short_amount_regime_delta",
+      "peer": "population",
+      "target": "short_amount_regime",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_short_amount_regime_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_short_amount_regime_z",
+      "peer": "population",
+      "target": "short_amount_regime",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_short_amount_regime_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_category_diversity5_delta",
+      "peer": "demographic",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_category_diversity5_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_category_diversity5_z",
+      "peer": "demographic",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_category_diversity5_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_category_diversity5_delta",
+      "peer": "occupation",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_category_diversity5_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_category_diversity5_z",
+      "peer": "occupation",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_category_diversity5_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_category_diversity5_delta",
+      "peer": "region",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_category_diversity5_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_category_diversity5_z",
+      "peer": "region",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_category_diversity5_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_category_diversity5_delta",
+      "peer": "population",
+      "target": "category_diversity5",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_category_diversity5_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_category_diversity5_z",
+      "peer": "population",
+      "target": "category_diversity5",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_category_diversity5_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_recent_cadence_scale_delta",
+      "peer": "demographic",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_recent_cadence_scale_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_recent_cadence_scale_z",
+      "peer": "demographic",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_recent_cadence_scale_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_recent_cadence_scale_delta",
+      "peer": "occupation",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_recent_cadence_scale_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_occupation_recent_cadence_scale_z",
+      "peer": "occupation",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_recent_cadence_scale_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_recent_cadence_scale_delta",
+      "peer": "region",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_recent_cadence_scale_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_region_recent_cadence_scale_z",
+      "peer": "region",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_recent_cadence_scale_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_recent_cadence_scale_delta",
+      "peer": "population",
+      "target": "recent_cadence_scale",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_recent_cadence_scale_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_population_recent_cadence_scale_z",
+      "peer": "population",
+      "target": "recent_cadence_scale",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_recent_cadence_scale_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007861747289372172
+    },
+    {
+      "name": "pb_demographic_home_logdistance_delta",
+      "peer": "demographic",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_home_logdistance_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    },
+    {
+      "name": "pb_demographic_home_logdistance_z",
+      "peer": "demographic",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "demographic",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_demographic_home_logdistance_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    },
+    {
+      "name": "pb_occupation_home_logdistance_delta",
+      "peer": "occupation",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_home_logdistance_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    },
+    {
+      "name": "pb_occupation_home_logdistance_z",
+      "peer": "occupation",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "occupation",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_occupation_home_logdistance_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    },
+    {
+      "name": "pb_region_home_logdistance_delta",
+      "peer": "region",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_home_logdistance_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    },
+    {
+      "name": "pb_region_home_logdistance_z",
+      "peer": "region",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "region",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_region_home_logdistance_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    },
+    {
+      "name": "pb_population_home_logdistance_delta",
+      "peer": "population",
+      "target": "home_logdistance",
+      "metric": "delta",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_home_logdistance_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    },
+    {
+      "name": "pb_population_home_logdistance_z",
+      "peer": "population",
+      "target": "home_logdistance",
+      "metric": "z",
+      "window_seconds": 604800,
+      "prior_strength": 20.0,
+      "group_keys": [
+        "population",
+        "band"
+      ],
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_peer_behavior\\columns\\pb_population_home_logdistance_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 2.8510416280588113e-06
+    }
+  ],
+  "excluded": []
+}

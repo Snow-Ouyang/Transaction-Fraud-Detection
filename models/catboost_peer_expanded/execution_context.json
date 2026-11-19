@@ -1,0 +1,18 @@
+{
+  "status": "resumed namespaced round1",
+  "preparation_session": 36904,
+  "session_id": 44340,
+  "old_controller_stopped": true,
+  "baseline_inputs": 34,
+  "baseline_score": 259565,
+  "candidates": 71,
+  "reused_candidates": 29,
+  "reused_fits": 145,
+  "new_fits_first_round": 210,
+  "followup_interval_minutes": 40,
+  "feature_preparation_passed": true,
+  "preparation_exit_code": 0,
+  "reused_source_fits": 150,
+  "recovery_entry": "resume_namespaced.py",
+  "round0_complete": true
+}

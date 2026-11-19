@@ -1,0 +1,110 @@
+[
+  {
+    "month": "2024-01",
+    "all_normal": 55242,
+    "normal_in_six_categories": 55242,
+    "fraud_in_six_categories": 421
+  },
+  {
+    "month": "2024-02",
+    "all_normal": 50390,
+    "normal_in_six_categories": 50390,
+    "fraud_in_six_categories": 372
+  },
+  {
+    "month": "2024-03",
+    "all_normal": 75035,
+    "normal_in_six_categories": 75035,
+    "fraud_in_six_categories": 384
+  },
+  {
+    "month": "2024-04",
+    "all_normal": 70571,
+    "normal_in_six_categories": 70571,
+    "fraud_in_six_categories": 497
+  },
+  {
+    "month": "2024-05",
+    "all_normal": 80411,
+    "normal_in_six_categories": 80411,
+    "fraud_in_six_categories": 336
+  },
+  {
+    "month": "2024-06",
+    "all_normal": 89462,
+    "normal_in_six_categories": 89462,
+    "fraud_in_six_categories": 454
+  },
+  {
+    "month": "2024-07",
+    "all_normal": 90726,
+    "normal_in_six_categories": 90726,
+    "fraud_in_six_categories": 457
+  },
+  {
+    "month": "2024-08",
+    "all_normal": 95492,
+    "normal_in_six_categories": 49544,
+    "fraud_in_six_categories": 460
+  },
+  {
+    "month": "2024-09",
+    "all_normal": 70338,
+    "normal_in_six_categories": 2727,
+    "fraud_in_six_categories": 492
+  },
+  {
+    "month": "2024-10",
+    "all_normal": 73544,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 509
+  },
+  {
+    "month": "2024-11",
+    "all_normal": 76719,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 459
+  },
+  {
+    "month": "2024-12",
+    "all_normal": 144415,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 435
+  },
+  {
+    "month": "2025-01",
+    "all_normal": 56287,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 513
+  },
+  {
+    "month": "2025-02",
+    "all_normal": 49980,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 370
+  },
+  {
+    "month": "2025-03",
+    "all_normal": 73722,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 445
+  },
+  {
+    "month": "2025-04",
+    "all_normal": 70844,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 325
+  },
+  {
+    "month": "2025-05",
+    "all_normal": 81921,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 447
+  },
+  {
+    "month": "2025-06",
+    "all_normal": 87304,
+    "normal_in_six_categories": 0,
+    "fraud_in_six_categories": 300
+  }
+]

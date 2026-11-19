@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "initial_inputs": 40,
+  "reused_successful_newfits": 14,
+  "reused_historical_prefix5": 1,
+  "step_loss_limit": 200,
+  "full_remaining_pool_every_round": true,
+  "no_addition_stage": true,
+  "no_test": true
+}

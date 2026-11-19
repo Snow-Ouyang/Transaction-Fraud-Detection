@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "blocks": 6,
+  "original_feature_counts": {
+    "catboost": 40,
+    "xgboost": 40
+  },
+  "configurations": 8,
+  "new_fits": 48,
+  "original_baseline_fits_reused": 12,
+  "original_campaign_paused": true,
+  "checks": "Source cache hashes and baseline feature lists; exact depth/tree-only changes; original6blocks, fixed seeds,4threads,unweighted objective preserved."
+}

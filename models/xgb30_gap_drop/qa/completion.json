@@ -1,0 +1,16 @@
+{
+  "all_passed": true,
+  "candidates": 1,
+  "new_fits": 5,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h",
+    "category_mean_to_recent_mean",
+    "past_mean_amt"
+  ],
+  "all_native_parameters_ID_probability_schema_hashes_verified": true,
+  "ranking_loss_and_cost_verified": true,
+  "no_other_candidates": true,
+  "no_official_test": true
+}

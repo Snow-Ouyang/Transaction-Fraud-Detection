@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "new_fits": 195,
+  "historical_audited_candidates": 5,
+  "historical_cleaned_nonwinner_probabilities_not_recomputed": true,
+  "retained_depth8_baseline_fits": 5,
+  "threshold_metric_sets_recomputed": 40,
+  "coverage_44": true,
+  "fit_only_vocab": true,
+  "native_parameters_ID_probability_hashes": true,
+  "source_hashes": true,
+  "no_test": true
+}

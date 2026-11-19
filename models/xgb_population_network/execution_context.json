@@ -1,0 +1,19 @@
+{
+  "status": "complete;330 fits and independent final audit passed;baseline retained",
+  "do_not_duplicate": true,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb_population_network/run_pipeline.py",
+  "controller_session": 6665,
+  "automation_id": "automation-2",
+  "last_complete_round": 1,
+  "current_inputs": 30,
+  "last_complete_score": 260755,
+  "stop_reason": "ALL_DECLARED_BATCHES_EXHAUSTED",
+  "completed_utc": "2026-10-26T17:15:04.903632+00:00",
+  "post_run_audit_passed": true,
+  "final_inputs": 30,
+  "local_score": 260755,
+  "controller_exit_code": 0,
+  "no_active_training": true,
+  "automation_deleted": true,
+  "do_not_restart": true
+}

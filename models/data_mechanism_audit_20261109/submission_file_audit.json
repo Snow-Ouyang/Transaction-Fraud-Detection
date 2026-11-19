@@ -1,0 +1,29 @@
+[
+  {
+    "file": "outputs\\submission_xgb30_context_forward_20261026\\xgboost\\submission_xgboost30_context_forward_ready.csv",
+    "rows": 469843,
+    "sha256": "a1b561e11cdcf0567e7b5699c9b4c154fd6ebb722b7a24de4f4c52f4ff359858",
+    "binary": true,
+    "Dummy_ID_order_exact": true,
+    "raw_test_ID_set_exact": true,
+    "raw_test_order_same": false
+  },
+  {
+    "file": "outputs\\submission_sequence32_lambda5_20261107\\submission_xgboost32_sequence_lambda5_ready.csv",
+    "rows": 469843,
+    "sha256": "ec193282d751c6ec3be9f45f8d7d69fd1c60c8607f7d1a1116ea7fefb0349bf5",
+    "binary": true,
+    "Dummy_ID_order_exact": true,
+    "raw_test_ID_set_exact": true,
+    "raw_test_order_same": false
+  },
+  {
+    "file": "outputs\\submission_risk33_20261107\\submission_xgboost33_dual_risk_ready.csv",
+    "rows": 469843,
+    "sha256": "90e4f4c58fee26b725d9ca5457460ba6136bc34cd61ce555a3e81bcc36d8ecca",
+    "binary": true,
+    "Dummy_ID_order_exact": true,
+    "raw_test_ID_set_exact": true,
+    "raw_test_order_same": false
+  }
+]

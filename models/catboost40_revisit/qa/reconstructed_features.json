@@ -1,0 +1,32 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "rebuilt_columns": 14,
+  "historical_byte_hashes_exact": true,
+  "independent_real_points": [
+    0,
+    1,
+    11458,
+    11459,
+    16456,
+    16457,
+    205965,
+    237064,
+    443553,
+    583208,
+    632155,
+    675977,
+    730617,
+    794600,
+    1119806,
+    1386094,
+    1402995
+  ],
+  "same_second_points": 4,
+  "prefix_rows": 5000,
+  "label_rejection": true,
+  "own_strict_second": true,
+  "peer_original_row_order": true,
+  "no_test": true,
+  "existing_duplicate_columns_avoided": 6
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "complete; independent audit passed; campaign closed",
+  "batch": 1,
+  "round": 1,
+  "completed_fits": 180,
+  "current_inputs": 30,
+  "selected_additions": [],
+  "last_complete_score": 260755,
+  "updated_utc": "2026-10-26T13:29:58.410398+00:00",
+  "stop_reason": "ALL_DECLARED_BATCHES_EXHAUSTED"
+}

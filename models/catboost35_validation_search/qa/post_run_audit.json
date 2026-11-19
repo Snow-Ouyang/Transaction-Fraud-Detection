@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "source_manifest_unchanged": true,
+  "policy_count": 5,
+  "parameter_count": 6,
+  "unique_job_count": 65,
+  "new_fits": 59,
+  "reused_fits": 6,
+  "all_score_threshold_fold_recomputed": 11,
+  "all_jobs_split_ID_probability_schema_native_parameters_verified": true,
+  "no_new_training": true,
+  "no_official_test": true,
+  "limitations": "Local adaptive development, not independent holdout; inner blocked/random can use later inner history but all precede outer block."
+}

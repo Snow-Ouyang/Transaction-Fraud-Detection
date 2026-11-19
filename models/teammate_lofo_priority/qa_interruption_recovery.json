@@ -1,0 +1,12 @@
+{
+  "reason": "Controller PID and all children absent; no traceback, underlying cause not established.",
+  "saved_lock": "models\\teammate_lofo_priority\\pipeline.lock.stale_20412",
+  "successful_fits": 3,
+  "successful_files": [
+    "models\\teammate_lofo_priority\\runs\\candidate30_fold0\\result.json",
+    "models\\teammate_lofo_priority\\runs\\candidate30_fold1\\result.json",
+    "models\\teammate_lofo_priority\\runs\\candidate30_fold2\\result.json"
+  ],
+  "original_source_sha256": "a21cdd45ac130374a10c08af999e2149c7d93b85d9280f2c1f99838d8efd07b9",
+  "resumption": "same frozen entry skips and validates successful folds; no retraining of successes"
+}

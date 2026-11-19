@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "coverage",
+    "k": 4,
+    "category": "misc_pos",
+    "category_index": 9,
+    "n0": 52962,
+    "n1": 163,
+    "target_n": 35714,
+    "expert": true,
+    "alpha": 0.6197718631178707,
+    "run_id": "coverage_4_cat09"
+  },
+  "fit_n": 53125,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 2.8063172999973176,
+  "fit_ID_sha256": "3385d381f944f6edeedeae2c733513a8c902dc4c182fab15eacae9f45bcd9870",
+  "score_sha256": "a06c7ff909e1bfeabc7faf4a60b3907c706ea9644f9cedc58a06baf8d8908f8f",
+  "schema_sha256": "5f3e3774f501e98c8e1439f2dce5d602941f137bc03c4c2131f91329d2c86a6d",
+  "native_sha256": "3d578e32ea52bf0e8c508f99137db11e7fb08652e1b3094eaee5e68ab145b9dd"
+}

@@ -1,0 +1,4 @@
+{
+  "reason": "Independent threshold scan chose lowest included probability instead of frozen midpoint in the optimum interval. Calibration flags and benchmark scores unchanged; normalized history requires exact midpoint.",
+  "action": "Preserved initial source/log/manifest/thresholds; implement exact historical midpoint and rerun read-only audit; no model fit or source data changes."
+}

@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "first_stage_frozen": true,
+  "sentinel_fits": 2,
+  "main_fits_maximum": 40,
+  "features_shared_no_cache_copy": true
+}

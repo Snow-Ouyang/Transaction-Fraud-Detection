@@ -1,0 +1,1864 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "city",
+    "weekday",
+    "merchant",
+    "job",
+    "peer__category",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "columns": {
+    "hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_029.npy",
+      "categorical": true,
+      "dtype": "<U2",
+      "source_path": "columns/feature_029.npy"
+    },
+    "amount_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_004.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_004.npy"
+    },
+    "has_customer_history": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\has_customer_history.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_027.npy"
+    },
+    "past_mean_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_040.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_040.npy"
+    },
+    "gap_seconds": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_016.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_016.npy"
+    },
+    "count_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_013.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_013.npy"
+    },
+    "new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\new_merchant.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_038.npy"
+    },
+    "mean_7d_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_035.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_035.npy"
+    },
+    "amount_to_shrunk_category_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_005.npy"
+    },
+    "amount_excess_recent7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_002.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_002.npy"
+    },
+    "amount_excess_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_excess_category.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_000.npy"
+    },
+    "gap_recent_activity_scale": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_015.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_015.npy"
+    },
+    "category_mean_to_personal_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\category_mean_to_personal_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_009.npy"
+    },
+    "category_mean_to_recent_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_010.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_010.npy"
+    },
+    "category_history_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_008.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_008.npy"
+    },
+    "supported_category_amount_deviation": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\supported_category_amount_deviation.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_101.npy"
+    },
+    "hour_cos": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_031.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_031.npy"
+    },
+    "global_category_logmean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\global_category_logmean_7d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_018.npy"
+    },
+    "logamt_vs_global_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_034.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_034.npy"
+    },
+    "personal_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_max_prior.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_093.npy"
+    },
+    "amt_over_personal_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_007.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_007.npy"
+    },
+    "personal_std_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_097.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_097.npy"
+    },
+    "personal_amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_092.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_092.npy"
+    },
+    "personal_nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_096.npy"
+    },
+    "personal_ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_094.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_094.npy"
+    },
+    "seconds_same_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\seconds_same_category.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_100.npy"
+    },
+    "personal_amt_rank": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_091.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_091.npy"
+    },
+    "personal_night_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_095.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_095.npy"
+    },
+    "home_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_028.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_028.npy"
+    },
+    "previous_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_099.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_099.npy"
+    },
+    "merchant_speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_037.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_037.npy"
+    },
+    "peer__lcnt_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\peer__lcnt_merchant_1d.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_064.npy"
+    },
+    "amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_006.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_006.npy"
+    },
+    "past_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_039.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_039.npy"
+    },
+    "merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_036.npy",
+      "categorical": true,
+      "dtype": "<U43",
+      "source_path": "columns/feature_036.npy"
+    },
+    "amount_to_mean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_003.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_003.npy"
+    },
+    "category_past_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_011.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_011.npy"
+    },
+    "hour_activity_acceleration": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_030.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_030.npy"
+    },
+    "hour_sin": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_032.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_032.npy"
+    },
+    "personal_sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_098.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_098.npy"
+    },
+    "global_state_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_025.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_025.npy"
+    },
+    "peer__rel_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_076.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_076.npy"
+    },
+    "nf_seq_last5_category_diversity": {
+      "name": "nf_seq_last5_category_diversity",
+      "family": "sequence",
+      "metric": "last5_category_diversity",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_last5_category_diversity.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_last5_mean_regime": {
+      "name": "nf_last5_mean_regime",
+      "family": "last",
+      "k": 5,
+      "metric": "mean_regime",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_last5_mean_regime.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_seq_previous_amount_z": {
+      "name": "nf_seq_previous_amount_z",
+      "family": "sequence",
+      "metric": "previous_amount_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_previous_amount_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "bc3_category_past_share_transition_context_z": {
+      "name": "bc3_category_past_share_transition_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "transition",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32"
+    },
+    "bc1_peer__rel_category_1d_z10": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc1_peer__rel_category_1d_z10.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "bc2_personal_night_share_stress_current_x5": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc2_personal_night_share_stress_current_x5.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_person_merchant_weekend_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_person_merchant_weekend_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_sequence_merchant_repeat_run": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_sequence_merchant_repeat_run.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_global_merchant_band_rate7_vs23": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_global_merchant_band_rate7_vs23.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_max_ratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_max_ratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cat_band_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cat_band_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cell_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cell_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_merchant_logcount": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_merchant_logcount.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_weekday_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_weekday_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_30d_sum_daily_relative": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_30d_sum_daily_relative.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_3d_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_3d_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_6h_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_6h_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_demographic_category_diversity5_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_demographic_category_diversity5_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_occupation_short_amount_regime_delta": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_occupation_short_amount_regime_delta.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "sq_category_js5_vs20": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\sq_category_js5_vs20.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "peer__log_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__log_amt.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__hour.npy",
+      "categorical": false,
+      "dtype": "int32"
+    },
+    "peer__dow": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__dow.npy",
+      "categorical": false,
+      "dtype": "int32"
+    },
+    "peer__is_weekend": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__is_weekend.npy",
+      "categorical": false,
+      "dtype": "int64"
+    },
+    "peer__dist_home_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__dist_home_merch.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__secs_since_prev": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__secs_since_prev.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__cnt_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__cnt_24h.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__mean_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__mean_amt_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_ratio_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_ratio_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__dist_prev_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__dist_prev_merch.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__speed_kmh.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__new_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__new_category.npy",
+      "categorical": false,
+      "dtype": "int64"
+    },
+    "peer__category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__category.npy",
+      "categorical": true,
+      "dtype": "<U14"
+    },
+    "peer__lcnt_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_category_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_category_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_category_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_merchant_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_merchant_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_hour_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_hour_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_hour_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_hour_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_state_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_state_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_state_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_state_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_job_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_job_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_job_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_job_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__card_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__card_max_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_over_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_over_max.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__nmerch_24h.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__ncat_24h.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__secs_same_cat": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__secs_same_cat.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_rank_card": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_rank_card.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__std_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__std_amt_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_z.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__night_frac_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__night_frac_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__mean_amt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__mean_amt_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__cat_lamt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__cat_lamt_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_vs_cat_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_vs_cat_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    }
+  },
+  "features": [
+    "hour",
+    "amount_to_past_mean",
+    "has_customer_history",
+    "past_mean_amt",
+    "gap_seconds",
+    "count_24h",
+    "new_merchant",
+    "mean_7d_to_past_mean",
+    "amount_to_shrunk_category_mean",
+    "amount_excess_recent7d",
+    "amount_excess_category",
+    "gap_recent_activity_scale",
+    "category_mean_to_personal_mean",
+    "category_mean_to_recent_mean",
+    "category_history_count",
+    "supported_category_amount_deviation",
+    "hour_cos",
+    "global_category_logmean_7d",
+    "logamt_vs_global_category_7d",
+    "personal_max_prior",
+    "amt_over_personal_max",
+    "personal_std_prior",
+    "personal_amt_z",
+    "personal_nmerch_24h",
+    "personal_ncat_24h",
+    "seconds_same_category",
+    "personal_amt_rank",
+    "personal_night_share",
+    "home_merchant_km",
+    "previous_merchant_km",
+    "merchant_speed_kmh",
+    "peer__lcnt_merchant_1d",
+    "pb_demographic_category_diversity5_z",
+    "nf_seq_last5_category_diversity",
+    "nf_person_cell_shrunk_z"
+  ],
+  "base_config": {
+    "id": "BASE",
+    "depth": 7,
+    "iterations": 600,
+    "l2_leaf_reg": 30,
+    "learning_rate": 0.05
+  },
+  "workers": 6,
+  "threads_per_fit": 4,
+  "candidates": [
+    {
+      "config": {
+        "id": "depth8_800",
+        "depth": 8,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "changed": {
+        "depth": 8,
+        "iterations": 800
+      }
+    },
+    {
+      "config": {
+        "id": "depth7_800",
+        "depth": 7,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "changed": {
+        "depth": 7,
+        "iterations": 800
+      }
+    },
+    {
+      "config": {
+        "id": "depth8_600",
+        "depth": 8,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "changed": {
+        "depth": 8,
+        "iterations": 600
+      }
+    },
+    {
+      "config": {
+        "id": "depth6_600",
+        "depth": 6,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "changed": {
+        "depth": 6,
+        "iterations": 600
+      }
+    },
+    {
+      "config": {
+        "id": "l2_10",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 10,
+        "learning_rate": 0.05
+      },
+      "changed": {
+        "l2_leaf_reg": 10
+      }
+    },
+    {
+      "config": {
+        "id": "l2_60",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 60,
+        "learning_rate": 0.05
+      },
+      "changed": {
+        "l2_leaf_reg": 60
+      }
+    }
+  ],
+  "selection": "highest pooled chronological score; no hidden veto; local development only",
+  "baseline": {
+    "config": {
+      "id": "FINE_D7_N600",
+      "depth": 7,
+      "iterations": 600,
+      "l2_leaf_reg": 30,
+      "learning_rate": 0.05
+    },
+    "policy": "forward_oof",
+    "folds": [
+      {
+        "outer_block": 3,
+        "threshold_choice": {
+          "threshold": 0.0638444930994628,
+          "threshold_window_utility": 155025,
+          "flags": 5190,
+          "delta_vs_always_normal": 523525,
+          "candidate_groups": 500682
+        },
+        "calibration_n": 500685,
+        "development_n": 296575,
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.0638444930994628,
+          "TP": 1892,
+          "FP": 180,
+          "FN": 5,
+          "TN": 294498,
+          "flags": 2072,
+          "utility": 93200,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 282900,
+          "utility_per_10000": 3142.5440445081344,
+          "delta_per_10000": 9538.902469864284,
+          "precision": 0.9131274131274131,
+          "recall": 0.9973642593568793,
+          "false_positive_rate": 0.0006108362348054486,
+          "false_positives_per_10000_normal": 6.108362348054486,
+          "accuracy": 0.9993762117508219,
+          "f1": 0.9533887629125725,
+          "average_precision": 0.9985728825937006,
+          "roc_auc": 0.9999132349936726,
+          "logloss": 0.0006355197446341295,
+          "brier_score": 0.00013180857036683262,
+          "true_positive_gain": 94600,
+          "false_negative_cost": -500,
+          "false_positive_cost": -900
+        },
+        "calibration_ID_sha256": "b3ce7150dd430d55dd38de7cd10e8a058bba1e9f64f6c3501a74865e96ae21f0",
+        "development_ID_sha256": "1b5484e042975cb556d5053db55761283ae21b39a5baf738e24f012101cec4f5"
+      },
+      {
+        "outer_block": 4,
+        "threshold_choice": {
+          "threshold": 0.0638444930994628,
+          "threshold_window_utility": 248225,
+          "flags": 7262,
+          "delta_vs_always_normal": 806425,
+          "candidate_groups": 797257
+        },
+        "calibration_n": 797260,
+        "development_n": 181801,
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.0638444930994628,
+          "TP": 1805,
+          "FP": 67,
+          "FN": 7,
+          "TN": 179922,
+          "flags": 1872,
+          "utility": 89215,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 270415,
+          "utility_per_10000": 4907.288738785815,
+          "delta_per_10000": 14874.230614793098,
+          "precision": 0.9642094017094017,
+          "recall": 0.9961368653421634,
+          "false_positive_rate": 0.00037224497052597657,
+          "false_positives_per_10000_normal": 3.722449705259766,
+          "accuracy": 0.9995929615348651,
+          "f1": 0.9799131378935939,
+          "average_precision": 0.9987339168439109,
+          "roc_auc": 0.9997244588788152,
+          "logloss": 0.0007469603758581447,
+          "brier_score": 0.00018455564327566693,
+          "true_positive_gain": 90250,
+          "false_negative_cost": -700,
+          "false_positive_cost": -335
+        },
+        "calibration_ID_sha256": "6d368f019b414b6dfbd3dbc5ed64a990424d2e93702d2906f335da7eebf846c1",
+        "development_ID_sha256": "f7cde042fd5fce6adaa385d5ed1e98b95b6c28074e00fc175f815e54462cb34a"
+      },
+      {
+        "outer_block": 5,
+        "threshold_choice": {
+          "threshold": 0.0638444930994628,
+          "threshold_window_utility": 337440,
+          "flags": 9134,
+          "delta_vs_always_normal": 1076840,
+          "candidate_groups": 979057
+        },
+        "calibration_n": 979061,
+        "development_n": 241629,
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.0638444930994628,
+          "TP": 1558,
+          "FP": 53,
+          "FN": 2,
+          "TN": 240016,
+          "flags": 1611,
+          "utility": 77435,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 233435,
+          "utility_per_10000": 3204.706388719897,
+          "delta_per_10000": 9660.885075880793,
+          "precision": 0.9671011793916822,
+          "recall": 0.9987179487179487,
+          "false_positive_rate": 0.00022076986199800891,
+          "false_positives_per_10000_normal": 2.207698619980089,
+          "accuracy": 0.9997723783155168,
+          "f1": 0.9826553137811416,
+          "average_precision": 0.9995895882664134,
+          "roc_auc": 0.9999964273091999,
+          "logloss": 0.000308231248467334,
+          "brier_score": 7.181686543068269e-05,
+          "true_positive_gain": 77900,
+          "false_negative_cost": -200,
+          "false_positive_cost": -265
+        },
+        "calibration_ID_sha256": "80496a22337872687e96934fb719ba9dbbc7c73b655bed161bae17094732bc4c",
+        "development_ID_sha256": "d69d93eb3a487439952aaeec811560f6287d394dd7d98a3a163e6d85f5fdb262"
+      }
+    ],
+    "pooled": {
+      "n": 720005,
+      "fraud": 5269,
+      "normal": 714736,
+      "threshold": null,
+      "TP": 5255,
+      "FP": 300,
+      "FN": 14,
+      "TN": 714436,
+      "flags": 5555,
+      "utility": 259850,
+      "always_normal_utility": -526900,
+      "delta_vs_always_normal": 786750,
+      "utility_per_10000": 3609.0027152589214,
+      "delta_per_10000": 10927.007451337144,
+      "precision": 0.945994599459946,
+      "recall": 0.9973429493262479,
+      "false_positive_rate": 0.0004197353988045936,
+      "false_positives_per_10000_normal": 4.197353988045936,
+      "accuracy": 0.9995638919174172,
+      "f1": 0.970990391722099,
+      "average_precision": 0.9988635634374917,
+      "roc_auc": 0.9998704601018834,
+      "logloss": 0.0005538225705268255,
+      "brier_score": 0.00012499436064590292,
+      "true_positive_gain": 262750,
+      "false_negative_cost": -1400,
+      "false_positive_cost": -1500
+    },
+    "equal_outer_mean_per10000": 3751.513057337949,
+    "removed": null,
+    "added": "nf_person_cell_shrunk_z",
+    "features": [
+      "hour",
+      "amount_to_past_mean",
+      "has_customer_history",
+      "past_mean_amt",
+      "gap_seconds",
+      "count_24h",
+      "new_merchant",
+      "mean_7d_to_past_mean",
+      "amount_to_shrunk_category_mean",
+      "amount_excess_recent7d",
+      "amount_excess_category",
+      "gap_recent_activity_scale",
+      "category_mean_to_personal_mean",
+      "category_mean_to_recent_mean",
+      "category_history_count",
+      "supported_category_amount_deviation",
+      "hour_cos",
+      "global_category_logmean_7d",
+      "logamt_vs_global_category_7d",
+      "personal_max_prior",
+      "amt_over_personal_max",
+      "personal_std_prior",
+      "personal_amt_z",
+      "personal_nmerch_24h",
+      "personal_ncat_24h",
+      "seconds_same_category",
+      "personal_amt_rank",
+      "personal_night_share",
+      "home_merchant_km",
+      "previous_merchant_km",
+      "merchant_speed_kmh",
+      "peer__lcnt_merchant_1d",
+      "pb_demographic_category_diversity5_z",
+      "nf_seq_last5_category_diversity",
+      "nf_person_cell_shrunk_z"
+    ],
+    "candidate_id": "r002_add21",
+    "jobs": [
+      {
+        "run_id": "r002_add21__prefix1",
+        "candidate_id": "r002_add21",
+        "removed": null,
+        "added": "nf_person_cell_shrunk_z",
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d",
+          "pb_demographic_category_diversity5_z",
+          "nf_seq_last5_category_diversity",
+          "nf_person_cell_shrunk_z"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 1
+        },
+        "split_sha256": "ea5e30890780e4b484dbf805118ea231a51b4dfbb22ae24e61a2b069c8eb7ccb"
+      },
+      {
+        "run_id": "r002_add21__prefix2",
+        "candidate_id": "r002_add21",
+        "removed": null,
+        "added": "nf_person_cell_shrunk_z",
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d",
+          "pb_demographic_category_diversity5_z",
+          "nf_seq_last5_category_diversity",
+          "nf_person_cell_shrunk_z"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 2
+        },
+        "split_sha256": "f880be0e58f1b8e1796cd18522eaf9e8c80e55217b57d1304ee73cb30fc07031"
+      },
+      {
+        "run_id": "r002_add21__prefix3",
+        "candidate_id": "r002_add21",
+        "removed": null,
+        "added": "nf_person_cell_shrunk_z",
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d",
+          "pb_demographic_category_diversity5_z",
+          "nf_seq_last5_category_diversity",
+          "nf_person_cell_shrunk_z"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 3
+        },
+        "split_sha256": "9c6b05aee7ce2b8d995e8176a74d918c76f5a629d1160735d11274904d2ed19d"
+      },
+      {
+        "run_id": "r002_add21__prefix4",
+        "candidate_id": "r002_add21",
+        "removed": null,
+        "added": "nf_person_cell_shrunk_z",
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d",
+          "pb_demographic_category_diversity5_z",
+          "nf_seq_last5_category_diversity",
+          "nf_person_cell_shrunk_z"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 4
+        },
+        "split_sha256": "e4c7672ceb2693f827dff7e19719bd1bdac10fbd87e628a303da7ac74a61338d"
+      },
+      {
+        "run_id": "r002_add21__prefix5",
+        "candidate_id": "r002_add21",
+        "removed": null,
+        "added": "nf_person_cell_shrunk_z",
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d",
+          "pb_demographic_category_diversity5_z",
+          "nf_seq_last5_category_diversity",
+          "nf_person_cell_shrunk_z"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 5
+        },
+        "split_sha256": "77c3740609e23bff9aaa984de877b4bb1de2e09d1a59d4c0d17ae0b2bd02de78"
+      }
+    ],
+    "aliases": {
+      "{\"k\": 1, \"kind\": \"prefix\"}": "r002_add21__prefix1",
+      "{\"k\": 2, \"kind\": \"prefix\"}": "r002_add21__prefix2",
+      "{\"k\": 3, \"kind\": \"prefix\"}": "r002_add21__prefix3",
+      "{\"k\": 4, \"kind\": \"prefix\"}": "r002_add21__prefix4",
+      "{\"k\": 5, \"kind\": \"prefix\"}": "r002_add21__prefix5"
+    },
+    "gain": 285,
+    "outer_score_gains": [
+      205,
+      -30,
+      110
+    ]
+  },
+  "reused": {
+    "BASE__9c6b05aee7ce2b8d": "models/catboost_postprune_additions/runs/r002_add21__prefix3",
+    "BASE__e4c7672ceb2693f8": "models/catboost_postprune_additions/runs/r002_add21__prefix4",
+    "BASE__77c3740609e23bff": "models/catboost_postprune_additions/runs/r002_add21__prefix5",
+    "BASE__ea5e30890780e4b4": "models/catboost_postprune_additions/runs/r002_add21__prefix1"
+  },
+  "policy_jobs": [
+    {
+      "run_id": "BASE__a99f9eeba3c13172",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "precal",
+        "k": 3
+      },
+      "split_sha256": "a99f9eeba3c13172b9655d4dda990ed1b88747a94b8ab4c4a390df7c48ede82f"
+    },
+    {
+      "run_id": "BASE__357bbd18f1961bca",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "precal",
+        "k": 4
+      },
+      "split_sha256": "357bbd18f1961bcaa07c6584937928f33dddd5e2fc8fad9e2db9e55e3552369a"
+    },
+    {
+      "run_id": "BASE__9de0e5b9e03c2f88",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "precal",
+        "k": 5
+      },
+      "split_sha256": "9de0e5b9e03c2f88f1877a195e9866cda8c10a82952fb3f7d8fb5913a4ad2217"
+    },
+    {
+      "run_id": "BASE__9c6b05aee7ce2b8d",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 3
+      },
+      "split_sha256": "9c6b05aee7ce2b8d995e8176a74d918c76f5a629d1160735d11274904d2ed19d"
+    },
+    {
+      "run_id": "BASE__e4c7672ceb2693f8",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 4
+      },
+      "split_sha256": "e4c7672ceb2693f827dff7e19719bd1bdac10fbd87e628a303da7ac74a61338d"
+    },
+    {
+      "run_id": "BASE__77c3740609e23bff",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 5
+      },
+      "split_sha256": "77c3740609e23bff9aaa984de877b4bb1de2e09d1a59d4c0d17ae0b2bd02de78"
+    },
+    {
+      "run_id": "BASE__d47c46efd7fb67be",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 3,
+        "j": 0
+      },
+      "split_sha256": "d47c46efd7fb67be769125ce47d4d95b166da2c63c0941531c8a256581e55e1b"
+    },
+    {
+      "run_id": "BASE__44bd9225d46581d0",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 3,
+        "j": 1
+      },
+      "split_sha256": "44bd9225d46581d0e4953c794d99af989932b200c8677f01909235ecf85a650d"
+    },
+    {
+      "run_id": "BASE__f880be0e58f1b8e1",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 3,
+        "j": 2
+      },
+      "split_sha256": "f880be0e58f1b8e1796cd18522eaf9e8c80e55217b57d1304ee73cb30fc07031"
+    },
+    {
+      "run_id": "BASE__4c7a96c609216b55",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 4,
+        "j": 0
+      },
+      "split_sha256": "4c7a96c609216b5597bce9c0954073a4d09e66172aa20c24517dd6d7d0870547"
+    },
+    {
+      "run_id": "BASE__a0426c7da335c6dd",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 4,
+        "j": 1
+      },
+      "split_sha256": "a0426c7da335c6ddbf2ea28959957066e7991467acbd4783cfd06b9807904c82"
+    },
+    {
+      "run_id": "BASE__e6552d544a0741f4",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 4,
+        "j": 2
+      },
+      "split_sha256": "e6552d544a0741f4c9e3714f582d3f90cec67b380cffaf970f0a17ba0e53a3bf"
+    },
+    {
+      "run_id": "BASE__1a1f1b9acb2c39ea",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 0
+      },
+      "split_sha256": "1a1f1b9acb2c39ea0c1e917f994bf9b76bce5f826bde6a7c49353450ddcd0cf6"
+    },
+    {
+      "run_id": "BASE__093050da26c3f692",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 1
+      },
+      "split_sha256": "093050da26c3f6921a5c333cb298cb1744caf8ba4e7ff19e10c92e836d808c59"
+    },
+    {
+      "run_id": "BASE__8e949c1e876b12f3",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 2
+      },
+      "split_sha256": "8e949c1e876b12f3c40cea68e4fc534b2a002321e68efb054ab00966be71b97b"
+    },
+    {
+      "run_id": "BASE__6108e15660f211a2",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 3
+      },
+      "split_sha256": "6108e15660f211a2e00b0c78f1bcbb6e9d93f9945f314d008d5c0539c0ed2f41"
+    },
+    {
+      "run_id": "BASE__ea5e30890780e4b4",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 1
+      },
+      "split_sha256": "ea5e30890780e4b484dbf805118ea231a51b4dfbb22ae24e61a2b069c8eb7ccb"
+    },
+    {
+      "run_id": "BASE__96953b6457d04187",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 0
+      },
+      "split_sha256": "96953b6457d0418770c17669499ccf141a095e938ff70eda458d0df50d966326"
+    },
+    {
+      "run_id": "BASE__9fa628c60112c4db",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 1
+      },
+      "split_sha256": "9fa628c60112c4dbaff4d5f7f465983adf530ddfc5fcd88c1c1d2ba0d3acf655"
+    },
+    {
+      "run_id": "BASE__45eaa6ad8cb5836f",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 2
+      },
+      "split_sha256": "45eaa6ad8cb5836f02ae762c8a2389fbcb8c03c6089b61c958ff351794984d56"
+    },
+    {
+      "run_id": "BASE__d5a605ae7672dc7b",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 3
+      },
+      "split_sha256": "d5a605ae7672dc7be1f6b7716cf0f0233ab94db2b26e40b7db84991da6ce0e6e"
+    },
+    {
+      "run_id": "BASE__470e8df6c2c4f214",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 4
+      },
+      "split_sha256": "470e8df6c2c4f214cd66dcd377dc1032d128251e5e69ce8cc09fa17486091110"
+    },
+    {
+      "run_id": "BASE__488ed59376659a4e",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 5
+      },
+      "split_sha256": "488ed59376659a4e8a373857cebe39badfbe1f379efec6bd6aee40a85c4e4658"
+    },
+    {
+      "run_id": "BASE__10704242fb40fb17",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 0
+      },
+      "split_sha256": "10704242fb40fb1781ef6f46e4b617d35dc79dcce8eedb9331e55b2ad054b59b"
+    },
+    {
+      "run_id": "BASE__340422adc716a7fd",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 1
+      },
+      "split_sha256": "340422adc716a7fd602c3ab6de521d797feadfeea85625035e674084d3349327"
+    },
+    {
+      "run_id": "BASE__b4b8d8730f9cbe65",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 2
+      },
+      "split_sha256": "b4b8d8730f9cbe65ea7cda38bb5494fa2ba4d3a3e496e25da352fe790aa49916"
+    },
+    {
+      "run_id": "BASE__01bb128d21f968de",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 3
+      },
+      "split_sha256": "01bb128d21f968de286cbe4a3a9704ebe0161d158ff99f50262695cc56cb6a3a"
+    },
+    {
+      "run_id": "BASE__e5dd163c969a7abf",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 4
+      },
+      "split_sha256": "e5dd163c969a7abf0b0c30a63debf9188bbf22cbecfad716325b7d9c6aadca14"
+    },
+    {
+      "run_id": "BASE__21d03654cff34e18",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 5
+      },
+      "split_sha256": "21d03654cff34e183094ac7ecbae5c4ceddff71a956b075e822db2db02e5f277"
+    },
+    {
+      "run_id": "BASE__4c8c08bfc7c4cea3",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 0
+      },
+      "split_sha256": "4c8c08bfc7c4cea350460948b9bbcb3c84bdbd98a993c93e4e087a14408016f1"
+    },
+    {
+      "run_id": "BASE__969d63d0b633f1cf",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 1
+      },
+      "split_sha256": "969d63d0b633f1cf293025aab091dee80deeb5b630084bd5d124107db0107a83"
+    },
+    {
+      "run_id": "BASE__c8849ecfb0fe5b88",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 2
+      },
+      "split_sha256": "c8849ecfb0fe5b880bd79657107cacf2715078b323ed88686e510fbe0459706e"
+    },
+    {
+      "run_id": "BASE__80e537ea9b9c64ad",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 3
+      },
+      "split_sha256": "80e537ea9b9c64add239d81547716220756a84de60b022a5ced03b5d27e53d2c"
+    },
+    {
+      "run_id": "BASE__89491badc268b24f",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 4
+      },
+      "split_sha256": "89491badc268b24fa947518afd75081569462c37e6131f28927fdbdcf5227a68"
+    },
+    {
+      "run_id": "BASE__4f078a9586cc213b",
+      "config": {
+        "id": "BASE",
+        "depth": 7,
+        "iterations": 600,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 5
+      },
+      "split_sha256": "4f078a9586cc213b8823c184ca5bd63b0f2e477b1d442c03c7c0728592cdd6d9"
+    }
+  ],
+  "policy_aliases": {
+    "{\"k\": 3, \"kind\": \"precal\"}": "BASE__a99f9eeba3c13172",
+    "{\"k\": 4, \"kind\": \"precal\"}": "BASE__357bbd18f1961bca",
+    "{\"k\": 5, \"kind\": \"precal\"}": "BASE__9de0e5b9e03c2f88",
+    "{\"k\": 3, \"kind\": \"prefix\"}": "BASE__9c6b05aee7ce2b8d",
+    "{\"k\": 4, \"kind\": \"prefix\"}": "BASE__e4c7672ceb2693f8",
+    "{\"k\": 5, \"kind\": \"prefix\"}": "BASE__77c3740609e23bff",
+    "{\"j\": 0, \"k\": 3, \"kind\": \"leave_block\"}": "BASE__d47c46efd7fb67be",
+    "{\"j\": 1, \"k\": 3, \"kind\": \"leave_block\"}": "BASE__44bd9225d46581d0",
+    "{\"j\": 2, \"k\": 3, \"kind\": \"leave_block\"}": "BASE__f880be0e58f1b8e1",
+    "{\"j\": 0, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__4c7a96c609216b55",
+    "{\"j\": 1, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__a0426c7da335c6dd",
+    "{\"j\": 2, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__e6552d544a0741f4",
+    "{\"j\": 3, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__9c6b05aee7ce2b8d",
+    "{\"j\": 0, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__1a1f1b9acb2c39ea",
+    "{\"j\": 1, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__093050da26c3f692",
+    "{\"j\": 2, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__8e949c1e876b12f3",
+    "{\"j\": 3, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__6108e15660f211a2",
+    "{\"j\": 4, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__e4c7672ceb2693f8",
+    "{\"k\": 1, \"kind\": \"prefix\"}": "BASE__ea5e30890780e4b4",
+    "{\"k\": 2, \"kind\": \"prefix\"}": "BASE__f880be0e58f1b8e1",
+    "{\"j\": 0, \"k\": 3, \"kind\": \"random\"}": "BASE__96953b6457d04187",
+    "{\"j\": 1, \"k\": 3, \"kind\": \"random\"}": "BASE__9fa628c60112c4db",
+    "{\"j\": 2, \"k\": 3, \"kind\": \"random\"}": "BASE__45eaa6ad8cb5836f",
+    "{\"j\": 3, \"k\": 3, \"kind\": \"random\"}": "BASE__d5a605ae7672dc7b",
+    "{\"j\": 4, \"k\": 3, \"kind\": \"random\"}": "BASE__470e8df6c2c4f214",
+    "{\"j\": 5, \"k\": 3, \"kind\": \"random\"}": "BASE__488ed59376659a4e",
+    "{\"j\": 0, \"k\": 4, \"kind\": \"random\"}": "BASE__10704242fb40fb17",
+    "{\"j\": 1, \"k\": 4, \"kind\": \"random\"}": "BASE__340422adc716a7fd",
+    "{\"j\": 2, \"k\": 4, \"kind\": \"random\"}": "BASE__b4b8d8730f9cbe65",
+    "{\"j\": 3, \"k\": 4, \"kind\": \"random\"}": "BASE__01bb128d21f968de",
+    "{\"j\": 4, \"k\": 4, \"kind\": \"random\"}": "BASE__e5dd163c969a7abf",
+    "{\"j\": 5, \"k\": 4, \"kind\": \"random\"}": "BASE__21d03654cff34e18",
+    "{\"j\": 0, \"k\": 5, \"kind\": \"random\"}": "BASE__4c8c08bfc7c4cea3",
+    "{\"j\": 1, \"k\": 5, \"kind\": \"random\"}": "BASE__969d63d0b633f1cf",
+    "{\"j\": 2, \"k\": 5, \"kind\": \"random\"}": "BASE__c8849ecfb0fe5b88",
+    "{\"j\": 3, \"k\": 5, \"kind\": \"random\"}": "BASE__80e537ea9b9c64ad",
+    "{\"j\": 4, \"k\": 5, \"kind\": \"random\"}": "BASE__89491badc268b24f",
+    "{\"j\": 5, \"k\": 5, \"kind\": \"random\"}": "BASE__4f078a9586cc213b"
+  },
+  "prior_parameter_fits": {
+    "depth7_800_1": "models\\catboost35_training_search\\runs\\depth7_800_1",
+    "depth8_800_1": "models\\catboost35_training_search\\runs\\depth8_800_1"
+  }
+}

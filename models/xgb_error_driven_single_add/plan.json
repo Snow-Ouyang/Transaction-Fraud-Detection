@@ -1,0 +1,20 @@
+{
+  "authorization": "User requests one batch based on diagnosed variable/error distributions,independent single-add tests. No automatic joint or follow-up iteration.",
+  "initial_features": 30,
+  "initial_local_score": 260755,
+  "minimum_recommended_gain": 200,
+  "correlation_threshold": 0.95,
+  "workers": 6,
+  "threads": 4,
+  "budget_start_utc": "2026-10-26T19:38:51.729880+00:00",
+  "dispatch_deadline_utc": "2026-10-26T22:38:51.729880+00:00",
+  "hard_training_deadline_utc": "2026-10-26T23:18:51.729880+00:00",
+  "batches": 1,
+  "candidate_counts": [
+    24
+  ],
+  "max_new_fits_before_screen": 120,
+  "no_official_test": true,
+  "no_hyperparameters": true,
+  "no_prediction": true
+}

@@ -1,0 +1,16 @@
+{
+  "stage": "complete; final QA passed",
+  "batch": 2,
+  "round": 6,
+  "completed_fits": 1410,
+  "current_inputs": 36,
+  "selected_additions": [
+    "nf_seq_last5_category_diversity",
+    "nf_last5_mean_regime",
+    "nf_seq_previous_amount_z",
+    "n2_person_merchant_weekend_shrunk_z"
+  ],
+  "last_complete_score": 260310,
+  "updated_utc": "2026-10-25T10:47:03.520361+00:00",
+  "stop_reason": "BATCHES_EXHAUSTED"
+}

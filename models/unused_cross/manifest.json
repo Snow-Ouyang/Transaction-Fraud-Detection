@@ -1,0 +1,22 @@
+{
+  "hashes": {
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\unused_cross\\run_cross.py": "ce0f6faae322ca3632368bf917e274aafdc2581a32924367405bd1c17df927d8",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\unused_cross\\protocol.json": "f0363f0ab1a75cf2d1d2b1b62eec04aceec43b73a17034b830b51a29c84bdbea",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\unused_cross\\feature_builder.py": "2565d0590d1224d27cca3b312ab5af969c67eac7fb09373377b6e456b2c9f9e8",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\unused_cross\\features.pkl": "ac3a8e6864a67fa35b1f7af34b1a23c6a5fcd55306da9abf124fd563e11cab0e",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\unused_cross\\qa\\features.json": "8b808d2486d3c6fc5821f98ed541e8ed9656ef81801baddcbc2b9cb86959b8f7",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\category_frequency_depth\\selected_models.json": "108b39d030fa2c93f18916fd877e12c4dabb041addc65c3c6c712e056c05243f",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\category_frequency_depth\\qa\\verification.json": "43243978eb05af8e39998b05ae1f64b266748ba2713f3a7984e4e3950e8c6330",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\context_retuning\\selected_models.json": "af425e897bcc299e3a41e302ccdcec0b5f51b1ec32dc28d2b67a88742a42395b",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\new_context\\run.py": "b90bdfcbbab9d43637009dd0e501d1f7cfd1d67684463b49fb61dbf9ae126f5f",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\new_context\\features.py": "ef3ec98575a99dbb4d7b8851ee241089691cdabd8e7c08ede21c6cd816ad475e",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\new_context\\new_features.pkl": "79692c7726b07e73d2691e64bc1b3a9ed5cddf4cc859a14eee2b451e86f3eaba",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\selected_feature_engineering\\feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\capacity_comparison\\model_io.py": "252d97e8539384e8151ab30dedc7a11944f2326a9349bb2fe5d11402525440d3",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\core_baseline\\run_core.py": "91f1bd43c2daf7fdd74828dbff8c5f859f1bcdda1a846aad4712947cd727e5a6",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\earlier_engineering_ablation\\runs\\catboost__single__amount_excess_personal\\result.json": "461a534bcb2d6320ac58ddbf80ebf5ae77b9c1a9f67a9197a2cba79be87c4a24",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\context_addback\\runs\\xgboost__single__global_state_share_1d\\result.json": "8761470a0211abd7901998dd98455405b96e467600190ee21b7734de06b26774"
+  },
+  "started_utc": "2026-10-23T19:50:25.307782+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "train_customers": 1099,
+  "test_customers": 1097,
+  "test_known_customer_rows": 469292,
+  "test_new_customer_rows": 551,
+  "train_card_unique": 1099,
+  "test_card_unique": 1071,
+  "test_raw_card_matches_training_rows": 2962,
+  "test_scientific_card_rows": 466881,
+  "test_card_groups_with_multiple_static_customers": 22,
+  "test_rows_in_mixed_customer_card_groups": 18922,
+  "test_unseen_merchant_rows": 0,
+  "test_merchant_unique": 693,
+  "train_text_time_second_mismatch": 0,
+  "train_text_time_minute_mismatch": 0,
+  "train_raw_order_time_reversals": 159,
+  "test_text_time_second_mismatch": 461957,
+  "test_text_time_minute_mismatch": 0,
+  "test_raw_order_time_reversals": 0
+}

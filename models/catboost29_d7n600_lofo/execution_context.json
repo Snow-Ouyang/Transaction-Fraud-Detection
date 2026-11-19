@@ -1,0 +1,28 @@
+{
+  "status": "complete; recovered metadata audit and cleanup passed",
+  "do_not_duplicate": true,
+  "session_id": 26110,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/catboost29_d7n600_lofo/run_pipeline.py",
+  "followup_automation_id": "catboost29",
+  "last_health_check": {
+    "utc": "2026-10-26T23:05Z",
+    "controller_pid": 55260,
+    "workers": 6,
+    "workers_running": true,
+    "worker_cpu_seconds_range": [
+      2382,
+      2511
+    ],
+    "note": "Completed count5 unchanged since baseline;verified outside isolation all six workers active CPU,not assumed dead from isolated NoSuchProcess. No restart or parameter change."
+  },
+  "completed_utc": "2026-10-26T23:38:06.024986+00:00",
+  "post_run_audit_passed": true,
+  "no_successful_fit_retrained": true,
+  "original_session_exit_code": 1,
+  "recovery_session_id": 29400,
+  "recovery_exit_code": 0,
+  "all150_result_hashes_unchanged": true,
+  "lock_released": true,
+  "post_cleanup_passed": true,
+  "followup_deleted": true
+}

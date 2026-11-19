@@ -1,0 +1,4 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb30_small_retune\\run_search.py\", line 99, in main\n    finish()\n    ~~~~~~^^\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb30_small_retune\\run_search.py\", line 78, in finish\n    pd.DataFrame([dict(rank=i+1,id=r['candidate_id'],score=r['pooled']['utility'],gain=r['gain'],period_gains=r['outer_score_gains'],mean_fit_seconds=r['mean_training_seconds'],**r['config']) for i,r in enumerate(rows)]).to_csv(HERE/'ranking.csv',index=False)\n                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: dict() got multiple values for keyword argument 'id'\n",
+  "successful_fits_preserved": true
+}

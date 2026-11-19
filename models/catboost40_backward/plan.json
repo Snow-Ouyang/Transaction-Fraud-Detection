@@ -1,0 +1,21 @@
+{
+  "authorization": "Latest user replaces prior two-stage protocol;iterate all remaining single drops,choose highest gain or lowest loss,continue if step loss<=200,stop if>200;no additions yet",
+  "initial_inputs": 40,
+  "parameters": {
+    "depth": 7,
+    "iterations": 600,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 30,
+    "random_seed": 7406
+  },
+  "step_loss_limit": 200,
+  "criterion": "gain >= -200 including equality;relative previous baseline,not cumulative",
+  "tie_break": "current baseline input order",
+  "all_remaining_retested_each_round": true,
+  "no_addition_stage": true,
+  "source": "models/catboost40_revisit",
+  "workers": 6,
+  "threads": 4,
+  "finite_terminal": "best loss>200 or one input remains",
+  "keep_both_final_slim_and_best_score_path": true
+}

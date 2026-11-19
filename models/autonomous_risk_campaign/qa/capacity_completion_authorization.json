@@ -1,0 +1,10 @@
+{
+  "reason": "Complete remaining candidates of the already declared20config pool within user-authorized90–120minutes; no new candidate definitions",
+  "initial_dispatch_deadline": "2026-11-07T18:30:32Z",
+  "completion_dispatch_deadline": "2026-11-07T18:48:32Z",
+  "user_latest_end": "2026-11-07T19:00:32Z",
+  "source_plan_sha256": "214967549837fe042810522e2a9f64b2c28065dbb27090f5051cc3f91d593aa0",
+  "entry_sha256": "8eec83670773e57796b0c70a28490e954761233fdce48ca69cd12b1b9be018e9",
+  "already_complete_candidates": 13,
+  "planned_candidates": 20
+}

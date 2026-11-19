@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "native_schema_probability_audits": 20,
+  "fit_only_vocabularies": 40,
+  "literal_causal_feature_replays": 60,
+  "paired_cost_audits": 4,
+  "independent_threshold_curves": 20,
+  "source_hashes": true,
+  "source_baseline32_exact": true,
+  "winner": "baseline32",
+  "gain": 0,
+  "source_sha256": "a4fafc4843db36f0c2e18c659b3975d6a53525c899bb217df199cdae22d3c4b8",
+  "report_sha256": "cc9653d72ed019603e29807de27f20587a19a8c6ecb3aa2704e0d7418c2e2e0e"
+}

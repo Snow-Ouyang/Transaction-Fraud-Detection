@@ -1,0 +1,16 @@
+{
+  "all_passed": true,
+  "new_fits": 18,
+  "fit_only_vocabularies": 36,
+  "independent_threshold_curves": 16,
+  "source_chronology": true,
+  "current_score_exact": true,
+  "diagnostic_replays_exact": 3,
+  "native_monotone_and_behavior_checks": true,
+  "diagnostic_hashes": {
+    "runs\\diagnostic_3\\diagnostic.json": "74a1569697a5cd4d57f2a7698c61973355e1cd6bbb726082597400e7e5709d6f",
+    "runs\\diagnostic_4\\diagnostic.json": "ec7aa26a25f8c3d82f68ec02fff0296e023e6bca94667bd3129c8c753d245b50",
+    "runs\\diagnostic_5\\diagnostic.json": "7ccbf757ca5f1ed5adf84dde9a028b3c8c841cde901b3766e4b6ff9b3bd20267"
+  },
+  "lock_released": true
+}

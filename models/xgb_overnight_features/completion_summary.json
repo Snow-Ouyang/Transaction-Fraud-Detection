@@ -1,0 +1,32 @@
+{
+  "all_passed": true,
+  "distinct_candidates": 194,
+  "completed_rounds": 6,
+  "new_fits": 1410,
+  "inputs_before": 32,
+  "inputs_after": 36,
+  "score_before": 255625,
+  "score_after": 260310,
+  "gain": 4685,
+  "relative_gain": 0.01832762836185819,
+  "outer_score_gains": [
+    1685,
+    2780,
+    220
+  ],
+  "accepted": [
+    "nf_seq_last5_category_diversity",
+    "nf_last5_mean_regime",
+    "nf_seq_previous_amount_z",
+    "n2_person_merchant_weekend_shrunk_z"
+  ],
+  "TP_before": 5233,
+  "TP_after": 5258,
+  "FP_before": 485,
+  "FP_after": 298,
+  "FN_before": 36,
+  "FN_after": 11,
+  "new_public_score": null,
+  "no_prediction_or_submission": true,
+  "post_run_audit": "qa/post_run_audit.json"
+}

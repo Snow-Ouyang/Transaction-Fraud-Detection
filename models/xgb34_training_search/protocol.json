@@ -1,0 +1,1483 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "city",
+    "hour",
+    "job",
+    "merchant",
+    "peer__category",
+    "weekday",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "columns": {
+    "amount_excess_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_000.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_000.npy"
+    },
+    "amount_excess_personal": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_001.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_001.npy"
+    },
+    "amount_excess_recent7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_002.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_002.npy"
+    },
+    "amount_to_mean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_003.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_003.npy"
+    },
+    "amount_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_004.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_004.npy"
+    },
+    "amount_to_shrunk_category_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_005.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_005.npy"
+    },
+    "amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_006.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_006.npy"
+    },
+    "amt_over_personal_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_007.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_007.npy"
+    },
+    "category_history_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_008.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_008.npy"
+    },
+    "category_mean_to_personal_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_009.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_009.npy"
+    },
+    "category_mean_to_recent_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_010.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_010.npy"
+    },
+    "category_past_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_011.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_011.npy"
+    },
+    "count_1h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_012.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_012.npy"
+    },
+    "count_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_013.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_013.npy"
+    },
+    "distinct_merchants_1h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_014.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_014.npy"
+    },
+    "gap_recent_activity_scale": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_015.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_015.npy"
+    },
+    "gap_seconds": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_016.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_016.npy"
+    },
+    "global_category_logcount_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_017.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_017.npy"
+    },
+    "global_category_logmean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_018.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_018.npy"
+    },
+    "global_hour_logcount_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_019.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_019.npy"
+    },
+    "global_hour_logcount_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_020.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_020.npy"
+    },
+    "global_hour_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_021.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_021.npy"
+    },
+    "global_job_logcount_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_022.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_022.npy"
+    },
+    "global_merchant_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_023.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_023.npy"
+    },
+    "global_merchant_share_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_024.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_024.npy"
+    },
+    "global_state_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_025.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_025.npy"
+    },
+    "global_state_share_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_026.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_026.npy"
+    },
+    "has_customer_history": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_027.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_027.npy"
+    },
+    "home_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_028.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_028.npy"
+    },
+    "hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_029.npy",
+      "categorical": true,
+      "dtype": "<U2",
+      "source_path": "columns/feature_029.npy"
+    },
+    "hour_activity_acceleration": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_030.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_030.npy"
+    },
+    "hour_cos": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_031.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_031.npy"
+    },
+    "hour_sin": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_032.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_032.npy"
+    },
+    "hour_unusualness": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_033.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_033.npy"
+    },
+    "logamt_vs_global_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_034.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_034.npy"
+    },
+    "mean_7d_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_035.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_035.npy"
+    },
+    "merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_036.npy",
+      "categorical": true,
+      "dtype": "<U43",
+      "source_path": "columns/feature_036.npy"
+    },
+    "merchant_speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_037.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_037.npy"
+    },
+    "new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_038.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_038.npy"
+    },
+    "past_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_039.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_039.npy"
+    },
+    "past_mean_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_040.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_040.npy"
+    },
+    "peer__amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_041.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_041.npy"
+    },
+    "peer__amt_over_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_042.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_042.npy"
+    },
+    "peer__amt_rank_card": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_043.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_043.npy"
+    },
+    "peer__amt_ratio_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_044.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_044.npy"
+    },
+    "peer__amt_ratio_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_045.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_045.npy"
+    },
+    "peer__amt_vs_cat_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_046.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_046.npy"
+    },
+    "peer__amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_047.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_047.npy"
+    },
+    "peer__card_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_048.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_048.npy"
+    },
+    "peer__cat_lamt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_049.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_049.npy"
+    },
+    "peer__category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_050.npy",
+      "categorical": true,
+      "dtype": "<U14",
+      "source_path": "columns/feature_050.npy"
+    },
+    "peer__cnt_1h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_051.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_051.npy"
+    },
+    "peer__cnt_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_052.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_052.npy"
+    },
+    "peer__dist_home_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_053.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_053.npy"
+    },
+    "peer__dist_prev_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_054.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_054.npy"
+    },
+    "peer__dow": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_055.npy",
+      "categorical": false,
+      "dtype": "int32",
+      "source_path": "columns/feature_055.npy"
+    },
+    "peer__hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_056.npy",
+      "categorical": false,
+      "dtype": "int32",
+      "source_path": "columns/feature_056.npy"
+    },
+    "peer__is_weekend": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_057.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_057.npy"
+    },
+    "peer__lcnt_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_058.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_058.npy"
+    },
+    "peer__lcnt_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_059.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_059.npy"
+    },
+    "peer__lcnt_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_060.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_060.npy"
+    },
+    "peer__lcnt_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_061.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_061.npy"
+    },
+    "peer__lcnt_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_062.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_062.npy"
+    },
+    "peer__lcnt_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_063.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_063.npy"
+    },
+    "peer__lcnt_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_064.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_064.npy"
+    },
+    "peer__lcnt_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_065.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_065.npy"
+    },
+    "peer__lcnt_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_066.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_066.npy"
+    },
+    "peer__lcnt_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_067.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_067.npy"
+    },
+    "peer__log_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_068.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_068.npy"
+    },
+    "peer__mean_amt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_069.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_069.npy"
+    },
+    "peer__mean_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_070.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_070.npy"
+    },
+    "peer__ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_071.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_071.npy"
+    },
+    "peer__new_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_072.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_072.npy"
+    },
+    "peer__new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_073.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_073.npy"
+    },
+    "peer__night_frac_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_074.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_074.npy"
+    },
+    "peer__nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_075.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_075.npy"
+    },
+    "peer__rel_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_076.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_076.npy"
+    },
+    "peer__rel_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_077.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_077.npy"
+    },
+    "peer__rel_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_078.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_078.npy"
+    },
+    "peer__rel_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_079.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_079.npy"
+    },
+    "peer__rel_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_080.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_080.npy"
+    },
+    "peer__rel_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_081.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_081.npy"
+    },
+    "peer__rel_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_082.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_082.npy"
+    },
+    "peer__rel_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_083.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_083.npy"
+    },
+    "peer__rel_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_084.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_084.npy"
+    },
+    "peer__rel_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_085.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_085.npy"
+    },
+    "peer__secs_same_cat": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_086.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_086.npy"
+    },
+    "peer__secs_since_prev": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_087.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_087.npy"
+    },
+    "peer__speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_088.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_088.npy"
+    },
+    "peer__std_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_089.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_089.npy"
+    },
+    "peer__sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_090.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_090.npy"
+    },
+    "personal_amt_rank": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_091.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_091.npy"
+    },
+    "personal_amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_092.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_092.npy"
+    },
+    "personal_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_093.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_093.npy"
+    },
+    "personal_ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_094.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_094.npy"
+    },
+    "personal_night_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_095.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_095.npy"
+    },
+    "personal_nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_096.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_096.npy"
+    },
+    "personal_std_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_097.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_097.npy"
+    },
+    "personal_sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_098.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_098.npy"
+    },
+    "previous_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_099.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_099.npy"
+    },
+    "seconds_same_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_100.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_100.npy"
+    },
+    "supported_category_amount_deviation": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_101.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_101.npy"
+    },
+    "weekday": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_102.npy",
+      "categorical": true,
+      "dtype": "<U1",
+      "source_path": "columns/feature_102.npy"
+    }
+  },
+  "features": [
+    "amt",
+    "hour",
+    "amount_to_past_mean",
+    "past_count",
+    "past_mean_amt",
+    "gap_seconds",
+    "count_24h",
+    "weekday",
+    "merchant",
+    "count_1h",
+    "amount_to_mean_7d",
+    "mean_7d_to_past_mean",
+    "category_past_share",
+    "amount_excess_recent7d",
+    "hour_activity_acceleration",
+    "gap_recent_activity_scale",
+    "category_mean_to_recent_mean",
+    "category_history_count",
+    "hour_sin",
+    "hour_cos",
+    "logamt_vs_global_category_7d",
+    "personal_sum_24h",
+    "amt_over_personal_max",
+    "personal_std_prior",
+    "personal_amt_z",
+    "personal_ncat_24h",
+    "personal_amt_rank",
+    "personal_night_share",
+    "home_merchant_km",
+    "previous_merchant_km",
+    "merchant_speed_kmh",
+    "global_state_share_1d",
+    "peer__rel_category_1d",
+    "peer__lcnt_category_7d"
+  ],
+  "base_config": {
+    "id": "BASE",
+    "max_depth": 5,
+    "n_estimators": 1200,
+    "reg_lambda": 10,
+    "min_child_weight": 1,
+    "learning_rate": 0.03
+  },
+  "baseline_full6block_oof_score": 485910,
+  "public_baseline": 145080,
+  "outer_blocks": [
+    3,
+    4,
+    5
+  ],
+  "policies": [
+    "last_month_leave_out",
+    "last_month_refit",
+    "blocked_oof",
+    "forward_oof",
+    "stratified_oof"
+  ],
+  "workers": 6,
+  "threads_per_fit": 4,
+  "candidates": [
+    {
+      "config": {
+        "id": "depth4",
+        "max_depth": 4,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "changed": {
+        "max_depth": 4
+      }
+    },
+    {
+      "config": {
+        "id": "depth6",
+        "max_depth": 6,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "changed": {
+        "max_depth": 6
+      }
+    },
+    {
+      "config": {
+        "id": "lambda30",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "changed": {
+        "reg_lambda": 30
+      }
+    },
+    {
+      "config": {
+        "id": "child5",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "changed": {
+        "min_child_weight": 5
+      }
+    },
+    {
+      "config": {
+        "id": "sample80",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "changed": {
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      }
+    },
+    {
+      "config": {
+        "id": "lr05_n800",
+        "max_depth": 5,
+        "n_estimators": 800,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.05
+      },
+      "changed": {
+        "learning_rate": 0.05,
+        "n_estimators": 800
+      }
+    },
+    {
+      "config": {
+        "id": "weight3",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03,
+        "scale_pos_weight": 3
+      },
+      "changed": {
+        "scale_pos_weight": 3
+      }
+    },
+    {
+      "config": {
+        "id": "weight10",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03,
+        "scale_pos_weight": 10
+      },
+      "changed": {
+        "scale_pos_weight": 10
+      }
+    }
+  ],
+  "primary": "Actual pooled official score on exactly the same three later chronological blocks (2024Q4,2025Q1,2025Q2). Thresholds never use that outer block labels.",
+  "policy_meaning": "OOF methods estimate thresholds, then share the all-observed-prefix final model. last_month_leave_out actually withholds calibration month from fit; last_month_refit adds it after freezing threshold.",
+  "blocked_details": "Original3month blocks within available historical pool:3/4/5blocks for historical outer trials,6only when all18months available. Not claiming all historical trials are six-fold.",
+  "forward_details": "Expanding past-only models predict each next3month block; pool available historical forward predictions for threshold. First3month block has no forward OOF and is excluded from calibration.",
+  "random_details": "Six stratified shuffled folds inside available past only; future outer labels excluded. Not assumed appropriate or superior by design.",
+  "selection": "First select policy by highest common-outer pooled score, then screen8predeclared params under that policy; baseline always included. Auxiliary metrics do not veto.",
+  "limitations": "These historical months/features have been repeatedly examined. This is a controlled diagnostic and adaptive selection, not untouched/nested-unbiased final evaluation or private/public guarantee.",
+  "no_feature_changes_or_test_or_submissions": true,
+  "policy_jobs": [
+    {
+      "run_id": "BASE__a99f9eeba3c13172",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "precal",
+        "k": 3
+      },
+      "split_sha256": "a99f9eeba3c13172b9655d4dda990ed1b88747a94b8ab4c4a390df7c48ede82f"
+    },
+    {
+      "run_id": "BASE__357bbd18f1961bca",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "precal",
+        "k": 4
+      },
+      "split_sha256": "357bbd18f1961bcaa07c6584937928f33dddd5e2fc8fad9e2db9e55e3552369a"
+    },
+    {
+      "run_id": "BASE__9de0e5b9e03c2f88",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "precal",
+        "k": 5
+      },
+      "split_sha256": "9de0e5b9e03c2f88f1877a195e9866cda8c10a82952fb3f7d8fb5913a4ad2217"
+    },
+    {
+      "run_id": "BASE__9c6b05aee7ce2b8d",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 3
+      },
+      "split_sha256": "9c6b05aee7ce2b8d995e8176a74d918c76f5a629d1160735d11274904d2ed19d"
+    },
+    {
+      "run_id": "BASE__e4c7672ceb2693f8",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 4
+      },
+      "split_sha256": "e4c7672ceb2693f827dff7e19719bd1bdac10fbd87e628a303da7ac74a61338d"
+    },
+    {
+      "run_id": "BASE__77c3740609e23bff",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 5
+      },
+      "split_sha256": "77c3740609e23bff9aaa984de877b4bb1de2e09d1a59d4c0d17ae0b2bd02de78"
+    },
+    {
+      "run_id": "BASE__d47c46efd7fb67be",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 3,
+        "j": 0
+      },
+      "split_sha256": "d47c46efd7fb67be769125ce47d4d95b166da2c63c0941531c8a256581e55e1b"
+    },
+    {
+      "run_id": "BASE__44bd9225d46581d0",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 3,
+        "j": 1
+      },
+      "split_sha256": "44bd9225d46581d0e4953c794d99af989932b200c8677f01909235ecf85a650d"
+    },
+    {
+      "run_id": "BASE__f880be0e58f1b8e1",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 3,
+        "j": 2
+      },
+      "split_sha256": "f880be0e58f1b8e1796cd18522eaf9e8c80e55217b57d1304ee73cb30fc07031"
+    },
+    {
+      "run_id": "BASE__4c7a96c609216b55",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 4,
+        "j": 0
+      },
+      "split_sha256": "4c7a96c609216b5597bce9c0954073a4d09e66172aa20c24517dd6d7d0870547"
+    },
+    {
+      "run_id": "BASE__a0426c7da335c6dd",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 4,
+        "j": 1
+      },
+      "split_sha256": "a0426c7da335c6ddbf2ea28959957066e7991467acbd4783cfd06b9807904c82"
+    },
+    {
+      "run_id": "BASE__e6552d544a0741f4",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 4,
+        "j": 2
+      },
+      "split_sha256": "e6552d544a0741f4c9e3714f582d3f90cec67b380cffaf970f0a17ba0e53a3bf"
+    },
+    {
+      "run_id": "BASE__1a1f1b9acb2c39ea",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 0
+      },
+      "split_sha256": "1a1f1b9acb2c39ea0c1e917f994bf9b76bce5f826bde6a7c49353450ddcd0cf6"
+    },
+    {
+      "run_id": "BASE__093050da26c3f692",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 1
+      },
+      "split_sha256": "093050da26c3f6921a5c333cb298cb1744caf8ba4e7ff19e10c92e836d808c59"
+    },
+    {
+      "run_id": "BASE__8e949c1e876b12f3",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 2
+      },
+      "split_sha256": "8e949c1e876b12f3c40cea68e4fc534b2a002321e68efb054ab00966be71b97b"
+    },
+    {
+      "run_id": "BASE__6108e15660f211a2",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "leave_block",
+        "k": 5,
+        "j": 3
+      },
+      "split_sha256": "6108e15660f211a2e00b0c78f1bcbb6e9d93f9945f314d008d5c0539c0ed2f41"
+    },
+    {
+      "run_id": "BASE__ea5e30890780e4b4",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "prefix",
+        "k": 1
+      },
+      "split_sha256": "ea5e30890780e4b484dbf805118ea231a51b4dfbb22ae24e61a2b069c8eb7ccb"
+    },
+    {
+      "run_id": "BASE__96953b6457d04187",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 0
+      },
+      "split_sha256": "96953b6457d0418770c17669499ccf141a095e938ff70eda458d0df50d966326"
+    },
+    {
+      "run_id": "BASE__9fa628c60112c4db",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 1
+      },
+      "split_sha256": "9fa628c60112c4dbaff4d5f7f465983adf530ddfc5fcd88c1c1d2ba0d3acf655"
+    },
+    {
+      "run_id": "BASE__45eaa6ad8cb5836f",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 2
+      },
+      "split_sha256": "45eaa6ad8cb5836f02ae762c8a2389fbcb8c03c6089b61c958ff351794984d56"
+    },
+    {
+      "run_id": "BASE__d5a605ae7672dc7b",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 3
+      },
+      "split_sha256": "d5a605ae7672dc7be1f6b7716cf0f0233ab94db2b26e40b7db84991da6ce0e6e"
+    },
+    {
+      "run_id": "BASE__470e8df6c2c4f214",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 4
+      },
+      "split_sha256": "470e8df6c2c4f214cd66dcd377dc1032d128251e5e69ce8cc09fa17486091110"
+    },
+    {
+      "run_id": "BASE__488ed59376659a4e",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 3,
+        "j": 5
+      },
+      "split_sha256": "488ed59376659a4e8a373857cebe39badfbe1f379efec6bd6aee40a85c4e4658"
+    },
+    {
+      "run_id": "BASE__10704242fb40fb17",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 0
+      },
+      "split_sha256": "10704242fb40fb1781ef6f46e4b617d35dc79dcce8eedb9331e55b2ad054b59b"
+    },
+    {
+      "run_id": "BASE__340422adc716a7fd",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 1
+      },
+      "split_sha256": "340422adc716a7fd602c3ab6de521d797feadfeea85625035e674084d3349327"
+    },
+    {
+      "run_id": "BASE__b4b8d8730f9cbe65",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 2
+      },
+      "split_sha256": "b4b8d8730f9cbe65ea7cda38bb5494fa2ba4d3a3e496e25da352fe790aa49916"
+    },
+    {
+      "run_id": "BASE__01bb128d21f968de",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 3
+      },
+      "split_sha256": "01bb128d21f968de286cbe4a3a9704ebe0161d158ff99f50262695cc56cb6a3a"
+    },
+    {
+      "run_id": "BASE__e5dd163c969a7abf",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 4
+      },
+      "split_sha256": "e5dd163c969a7abf0b0c30a63debf9188bbf22cbecfad716325b7d9c6aadca14"
+    },
+    {
+      "run_id": "BASE__21d03654cff34e18",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 4,
+        "j": 5
+      },
+      "split_sha256": "21d03654cff34e183094ac7ecbae5c4ceddff71a956b075e822db2db02e5f277"
+    },
+    {
+      "run_id": "BASE__4c8c08bfc7c4cea3",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 0
+      },
+      "split_sha256": "4c8c08bfc7c4cea350460948b9bbcb3c84bdbd98a993c93e4e087a14408016f1"
+    },
+    {
+      "run_id": "BASE__969d63d0b633f1cf",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 1
+      },
+      "split_sha256": "969d63d0b633f1cf293025aab091dee80deeb5b630084bd5d124107db0107a83"
+    },
+    {
+      "run_id": "BASE__c8849ecfb0fe5b88",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 2
+      },
+      "split_sha256": "c8849ecfb0fe5b880bd79657107cacf2715078b323ed88686e510fbe0459706e"
+    },
+    {
+      "run_id": "BASE__80e537ea9b9c64ad",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 3
+      },
+      "split_sha256": "80e537ea9b9c64add239d81547716220756a84de60b022a5ced03b5d27e53d2c"
+    },
+    {
+      "run_id": "BASE__89491badc268b24f",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 4
+      },
+      "split_sha256": "89491badc268b24fa947518afd75081569462c37e6131f28927fdbdcf5227a68"
+    },
+    {
+      "run_id": "BASE__4f078a9586cc213b",
+      "config": {
+        "id": "BASE",
+        "max_depth": 5,
+        "n_estimators": 1200,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "spec": {
+        "kind": "random",
+        "k": 5,
+        "j": 5
+      },
+      "split_sha256": "4f078a9586cc213b8823c184ca5bd63b0f2e477b1d442c03c7c0728592cdd6d9"
+    }
+  ],
+  "policy_aliases": {
+    "{\"k\": 3, \"kind\": \"precal\"}": "BASE__a99f9eeba3c13172",
+    "{\"k\": 4, \"kind\": \"precal\"}": "BASE__357bbd18f1961bca",
+    "{\"k\": 5, \"kind\": \"precal\"}": "BASE__9de0e5b9e03c2f88",
+    "{\"k\": 3, \"kind\": \"prefix\"}": "BASE__9c6b05aee7ce2b8d",
+    "{\"k\": 4, \"kind\": \"prefix\"}": "BASE__e4c7672ceb2693f8",
+    "{\"k\": 5, \"kind\": \"prefix\"}": "BASE__77c3740609e23bff",
+    "{\"j\": 0, \"k\": 3, \"kind\": \"leave_block\"}": "BASE__d47c46efd7fb67be",
+    "{\"j\": 1, \"k\": 3, \"kind\": \"leave_block\"}": "BASE__44bd9225d46581d0",
+    "{\"j\": 2, \"k\": 3, \"kind\": \"leave_block\"}": "BASE__f880be0e58f1b8e1",
+    "{\"j\": 0, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__4c7a96c609216b55",
+    "{\"j\": 1, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__a0426c7da335c6dd",
+    "{\"j\": 2, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__e6552d544a0741f4",
+    "{\"j\": 3, \"k\": 4, \"kind\": \"leave_block\"}": "BASE__9c6b05aee7ce2b8d",
+    "{\"j\": 0, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__1a1f1b9acb2c39ea",
+    "{\"j\": 1, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__093050da26c3f692",
+    "{\"j\": 2, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__8e949c1e876b12f3",
+    "{\"j\": 3, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__6108e15660f211a2",
+    "{\"j\": 4, \"k\": 5, \"kind\": \"leave_block\"}": "BASE__e4c7672ceb2693f8",
+    "{\"k\": 1, \"kind\": \"prefix\"}": "BASE__ea5e30890780e4b4",
+    "{\"k\": 2, \"kind\": \"prefix\"}": "BASE__f880be0e58f1b8e1",
+    "{\"j\": 0, \"k\": 3, \"kind\": \"random\"}": "BASE__96953b6457d04187",
+    "{\"j\": 1, \"k\": 3, \"kind\": \"random\"}": "BASE__9fa628c60112c4db",
+    "{\"j\": 2, \"k\": 3, \"kind\": \"random\"}": "BASE__45eaa6ad8cb5836f",
+    "{\"j\": 3, \"k\": 3, \"kind\": \"random\"}": "BASE__d5a605ae7672dc7b",
+    "{\"j\": 4, \"k\": 3, \"kind\": \"random\"}": "BASE__470e8df6c2c4f214",
+    "{\"j\": 5, \"k\": 3, \"kind\": \"random\"}": "BASE__488ed59376659a4e",
+    "{\"j\": 0, \"k\": 4, \"kind\": \"random\"}": "BASE__10704242fb40fb17",
+    "{\"j\": 1, \"k\": 4, \"kind\": \"random\"}": "BASE__340422adc716a7fd",
+    "{\"j\": 2, \"k\": 4, \"kind\": \"random\"}": "BASE__b4b8d8730f9cbe65",
+    "{\"j\": 3, \"k\": 4, \"kind\": \"random\"}": "BASE__01bb128d21f968de",
+    "{\"j\": 4, \"k\": 4, \"kind\": \"random\"}": "BASE__e5dd163c969a7abf",
+    "{\"j\": 5, \"k\": 4, \"kind\": \"random\"}": "BASE__21d03654cff34e18",
+    "{\"j\": 0, \"k\": 5, \"kind\": \"random\"}": "BASE__4c8c08bfc7c4cea3",
+    "{\"j\": 1, \"k\": 5, \"kind\": \"random\"}": "BASE__969d63d0b633f1cf",
+    "{\"j\": 2, \"k\": 5, \"kind\": \"random\"}": "BASE__c8849ecfb0fe5b88",
+    "{\"j\": 3, \"k\": 5, \"kind\": \"random\"}": "BASE__80e537ea9b9c64ad",
+    "{\"j\": 4, \"k\": 5, \"kind\": \"random\"}": "BASE__89491badc268b24f",
+    "{\"j\": 5, \"k\": 5, \"kind\": \"random\"}": "BASE__4f078a9586cc213b"
+  },
+  "reused": {
+    "BASE__77c3740609e23bff": "models/correlation_joint_prune/runs/xgboost__joint_prune/block5"
+  },
+  "phase1_new_fits": 34,
+  "parameter_configs": 8,
+  "max_new_fits": 202
+}

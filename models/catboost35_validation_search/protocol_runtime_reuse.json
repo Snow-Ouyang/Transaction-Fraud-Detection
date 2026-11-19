@@ -1,0 +1,8 @@
+{
+  "BASE__9c6b05aee7ce2b8d": "models/catboost_postprune_additions/runs/r002_add21__prefix3",
+  "BASE__e4c7672ceb2693f8": "models/catboost_postprune_additions/runs/r002_add21__prefix4",
+  "BASE__77c3740609e23bff": "models/catboost_postprune_additions/runs/r002_add21__prefix5",
+  "BASE__ea5e30890780e4b4": "models/catboost_postprune_additions/runs/r002_add21__prefix1",
+  "depth8_800__ea5e30890780e4b4": "models\\catboost35_training_search\\runs\\depth8_800_1",
+  "depth7_800__ea5e30890780e4b4": "models\\catboost35_training_search\\runs\\depth7_800_1"
+}

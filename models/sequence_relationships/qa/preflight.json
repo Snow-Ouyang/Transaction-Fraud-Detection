@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "new_fits": 20,
+  "reused_baseline_fits": 5,
+  "count_exact_previous_feature": true,
+  "literal_history_records": 60
+}

@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "causal_history_replays": 60,
+  "same_second_and24h_boundaries": true,
+  "new_fits": 15,
+  "baseline_reuse": 5
+}

@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 5,
+  "reused_fits": 5,
+  "rows": 1402996,
+  "peer_inputs": 46,
+  "xgb_inputs": 30,
+  "no_official_test": true
+}

@@ -1,0 +1,81 @@
+{
+  "all_passed": true,
+  "training_rows": 1402996,
+  "correlation_rule": "abs(pairwise Pearson)>0.95; categorical eta>0.95",
+  "repetition_rule": "dominant value >=99 percent including missing as one value",
+  "pairs": [
+    {
+      "a": "log_amt",
+      "b": "amt_vs_cat_7d",
+      "correlation": 0.9679674252557947,
+      "n": 1402845,
+      "method": "pairwise Pearson"
+    },
+    {
+      "a": "cnt_24h",
+      "b": "nmerch_24h",
+      "correlation": 0.9884695338814958,
+      "n": 1402996,
+      "method": "pairwise Pearson"
+    },
+    {
+      "a": "rel_category_7d",
+      "b": "rel_merchant_7d",
+      "correlation": 0.978840352709498,
+      "n": 1402996,
+      "method": "pairwise Pearson"
+    },
+    {
+      "a": "lcnt_category_7d",
+      "b": "lcnt_merchant_7d",
+      "correlation": 0.9832889849224096,
+      "n": 1402996,
+      "method": "pairwise Pearson"
+    },
+    {
+      "a": "rel_state_1d",
+      "b": "rel_state_7d",
+      "correlation": 0.9953758099706728,
+      "n": 1402996,
+      "method": "pairwise Pearson"
+    }
+  ],
+  "categorical_eta": [],
+  "repeat_candidates": [],
+  "flagged_in_source_order": [
+    "log_amt",
+    "cnt_24h",
+    "rel_category_7d",
+    "lcnt_category_7d",
+    "rel_merchant_7d",
+    "lcnt_merchant_7d",
+    "rel_state_1d",
+    "rel_state_7d",
+    "nmerch_24h",
+    "amt_vs_cat_7d"
+  ],
+  "already_tested": [
+    "log_amt",
+    "cnt_24h",
+    "rel_category_7d",
+    "lcnt_category_7d",
+    "rel_merchant_7d",
+    "lcnt_merchant_7d"
+  ],
+  "untested_priority": [
+    "rel_state_1d",
+    "rel_state_7d",
+    "nmerch_24h",
+    "amt_vs_cat_7d"
+  ],
+  "completed_baseline_score": 492070,
+  "old_completed_candidates": 27,
+  "partial_folds_preserved": [
+    {
+      "feature": "rel_hour_7d",
+      "completed_folds": 3
+    }
+  ],
+  "original_features_sha256": "35d4230dae7c9484d62bd1f87f51527b6b4cef06f60c1b8c870564fcfe888399",
+  "no_test": true
+}

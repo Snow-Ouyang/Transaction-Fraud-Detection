@@ -1,0 +1,23 @@
+{
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday"
+  ],
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb33_six_conditional_drop/run_drop.py",
+  "baseline_local_score": 260415,
+  "status": "complete; all6 ranked and QA passed",
+  "threads": 4,
+  "candidates": 6,
+  "do_not_duplicate": true,
+  "no_prediction_or_submission": true,
+  "workers": 6,
+  "baseline_inputs": 33,
+  "new_fits": 30,
+  "controller_session": 44320,
+  "automation_id": "automation-2",
+  "completed_utc": "2026-10-26T04:05:52.093624+00:00",
+  "post_run_audit_passed": true,
+  "post_run_audit_session": 34222,
+  "post_run_audit": "qa/post_run_audit.json",
+  "automation_deleted": true
+}

@@ -1,0 +1,106 @@
+{
+  "amount_bands_posthoc_diagnostic": [
+    {
+      "band": "amt<=25",
+      "n": 314713,
+      "FP": 76,
+      "TN": 313578,
+      "FN": 9,
+      "TP": 1050,
+      "FNR": 0.0084985835694051,
+      "FPR": 0.0002423052153009367
+    },
+    {
+      "band": "25<amt<=100",
+      "n": 284065,
+      "FP": 23,
+      "TN": 284027,
+      "FN": 0,
+      "TP": 15,
+      "FNR": 0.0,
+      "FPR": 8.097165991902834e-05
+    },
+    {
+      "band": "100<amt<=500",
+      "n": 111480,
+      "FP": 82,
+      "TN": 109805,
+      "FN": 1,
+      "TP": 1592,
+      "FNR": 0.0006277463904582549,
+      "FPR": 0.0007462211180576411
+    },
+    {
+      "band": "amt>500",
+      "n": 9747,
+      "FP": 58,
+      "TN": 7087,
+      "FN": 0,
+      "TP": 2602,
+      "FNR": 0.0,
+      "FPR": 0.008117564730580826
+    }
+  ],
+  "customer_counts_by_group": {
+    "FN": 8,
+    "FP": 177,
+    "TN": 949,
+    "TP": 540
+  },
+  "recent_regime_double_fraction": {
+    "FN": 0.5,
+    "FP": 0.5815899581589958,
+    "TN": 0.047318603157186105,
+    "TP": 0.6531660011409013
+  },
+  "category_diversity_atleast04_fraction": {
+    "FN": 0.8,
+    "FP": 0.7238493723849372,
+    "TN": 0.05172449989293167,
+    "TP": 0.8916143753565317
+  },
+  "pure_positive_outer_categories": {
+    "categories": [
+      "gas_transport",
+      "grocery_net",
+      "grocery_pos",
+      "misc_net",
+      "misc_pos",
+      "shopping_net"
+    ],
+    "fraud_count": 3803,
+    "fraction_of_frauds": 0.7217688365913836
+  },
+  "pure_category_pre_outer_support": [
+    {
+      "category": "gas_transport",
+      "normal": 120281,
+      "fraud": 464
+    },
+    {
+      "category": "grocery_net",
+      "normal": 58171,
+      "fraud": 90
+    },
+    {
+      "category": "grocery_pos",
+      "normal": 131119,
+      "fraud": 1244
+    },
+    {
+      "category": "misc_net",
+      "normal": 62732,
+      "fraud": 676
+    },
+    {
+      "category": "misc_pos",
+      "normal": 91511,
+      "fraud": 171
+    },
+    {
+      "category": "shopping_net",
+      "normal": 100294,
+      "fraud": 1228
+    }
+  ]
+}

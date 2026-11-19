@@ -1,0 +1,8 @@
+{
+  "status": "superseded_by_user",
+  "reason": "Replace recency and decay experiments with validation policy comparisons; preserve successful parameter fits",
+  "successes": [
+    "runs\\depth7_800_1\\result.json",
+    "runs\\depth8_800_1\\result.json"
+  ]
+}

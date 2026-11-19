@@ -1,0 +1,19 @@
+{
+  "mode": "historical_exports",
+  "main_episode_envelope": {
+    "rows": 469843,
+    "flagged": 10603,
+    "different_ids": 0,
+    "added": 0,
+    "removed": 0
+  },
+  "trajectory": {
+    "rows": 469843,
+    "flagged": 10590,
+    "different_ids": 0,
+    "added": 0,
+    "removed": 0
+  },
+  "sha256": "ff7dc10d87382e8119468976fad2d70a4c8172bafa85dbed1434595e9d439ba7",
+  "reference_sha256": "ff7dc10d87382e8119468976fad2d70a4c8172bafa85dbed1434595e9d439ba7"
+}

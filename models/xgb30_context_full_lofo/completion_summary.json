@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "candidates": 30,
+  "new_fits": 145,
+  "reused_candidate_fits": 5,
+  "baseline_score": 260755,
+  "baseline_public_user_reported": 150945,
+  "baseline_retained": true,
+  "positive_deletions": 0,
+  "smallest_loss": {
+    "feature": "personal_std_prior",
+    "score_loss": 340,
+    "score": 260415
+  },
+  "speed_addback_gain": 930,
+  "speed_without_score": 259825,
+  "speed_period_addback_gains": [
+    660,
+    215,
+    55
+  ],
+  "speed_addback_delta_FP": -156,
+  "speed_addback_delta_FN": -1,
+  "no_prediction_or_submission": true
+}

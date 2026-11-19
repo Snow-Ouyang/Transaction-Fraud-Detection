@@ -1,0 +1,473 @@
+{
+  "declared": [
+    {
+      "name": "tc2_transition1_log_amount_delta7",
+      "context": "transition1",
+      "op": "log_amount_delta7"
+    },
+    {
+      "name": "tc2_transition1_log_amount_delta30",
+      "context": "transition1",
+      "op": "log_amount_delta30"
+    },
+    {
+      "name": "tc2_transition1_log_amount_z7",
+      "context": "transition1",
+      "op": "log_amount_z7"
+    },
+    {
+      "name": "tc2_transition1_log_amount_z30",
+      "context": "transition1",
+      "op": "log_amount_z30"
+    },
+    {
+      "name": "tc2_transition2_log_amount_delta7",
+      "context": "transition2",
+      "op": "log_amount_delta7"
+    },
+    {
+      "name": "tc2_transition2_log_amount_delta30",
+      "context": "transition2",
+      "op": "log_amount_delta30"
+    },
+    {
+      "name": "tc2_transition2_log_amount_z7",
+      "context": "transition2",
+      "op": "log_amount_z7"
+    },
+    {
+      "name": "tc2_transition2_log_amount_z30",
+      "context": "transition2",
+      "op": "log_amount_z30"
+    },
+    {
+      "name": "tc2_transition_band_log_amount_delta7",
+      "context": "transition_band",
+      "op": "log_amount_delta7"
+    },
+    {
+      "name": "tc2_transition_band_log_amount_delta30",
+      "context": "transition_band",
+      "op": "log_amount_delta30"
+    },
+    {
+      "name": "tc2_transition_band_log_amount_z7",
+      "context": "transition_band",
+      "op": "log_amount_z7"
+    },
+    {
+      "name": "tc2_transition_band_log_amount_z30",
+      "context": "transition_band",
+      "op": "log_amount_z30"
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_delta7",
+      "context": "transition_gap",
+      "op": "log_amount_delta7"
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_delta30",
+      "context": "transition_gap",
+      "op": "log_amount_delta30"
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_z7",
+      "context": "transition_gap",
+      "op": "log_amount_z7"
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_z30",
+      "context": "transition_gap",
+      "op": "log_amount_z30"
+    },
+    {
+      "name": "tc2_transition_amount_direction_log_amount_delta7",
+      "context": "transition_amount_direction",
+      "op": "log_amount_delta7"
+    },
+    {
+      "name": "tc2_transition_amount_direction_log_amount_delta30",
+      "context": "transition_amount_direction",
+      "op": "log_amount_delta30"
+    },
+    {
+      "name": "tc2_transition_amount_direction_log_amount_z7",
+      "context": "transition_amount_direction",
+      "op": "log_amount_z7"
+    },
+    {
+      "name": "tc2_transition_amount_direction_log_amount_z30",
+      "context": "transition_amount_direction",
+      "op": "log_amount_z30"
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_delta7",
+      "context": "previous_merchant",
+      "op": "log_amount_delta7"
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_delta30",
+      "context": "previous_merchant",
+      "op": "log_amount_delta30"
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_z7",
+      "context": "previous_merchant",
+      "op": "log_amount_z7"
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_z30",
+      "context": "previous_merchant",
+      "op": "log_amount_z30"
+    }
+  ],
+  "retained": [
+    {
+      "name": "tc2_transition_amount_direction_log_amount_delta7",
+      "context": "transition_amount_direction",
+      "op": "log_amount_delta7",
+      "definition": "Current log1p amount minus conditional pair past7d mean,shrunk by20 personal log-amount pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch2\\columns\\tc2_transition_amount_direction_log_amount_delta7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "tc2_transition_amount_direction_log_amount_z7",
+      "context": "transition_amount_direction",
+      "op": "log_amount_z7",
+      "definition": "Conditional log-amount delta7 / (shrunk population std+1e-3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch2\\columns\\tc2_transition_amount_direction_log_amount_z7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "tc2_transition_amount_direction_log_amount_delta30",
+      "context": "transition_amount_direction",
+      "op": "log_amount_delta30",
+      "definition": "As delta7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch2\\columns\\tc2_transition_amount_direction_log_amount_delta30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "tc2_transition_amount_direction_log_amount_z30",
+      "context": "transition_amount_direction",
+      "op": "log_amount_z30",
+      "definition": "As z7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch2\\columns\\tc2_transition_amount_direction_log_amount_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0007833236873091584
+    }
+  ],
+  "excluded": [
+    {
+      "name": "tc2_transition1_log_amount_delta7",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Spearman",
+          "value": 0.953757760036238
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9618190387110821
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9594467254874339
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition1_log_amount_z7",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Spearman",
+          "value": 0.9540906339027388
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9529011469711635
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition1_log_amount_delta30",
+      "reasons": [
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9642590172752378
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.962232510337833
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition1_log_amount_z30",
+      "reasons": [
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9563000661617819
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition2_log_amount_delta7",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Spearman",
+          "value": 0.9534575799808912
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9616993228368292
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9594193570134348
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition2_log_amount_z7",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Spearman",
+          "value": 0.9537336842081202
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9528543572240606
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition2_log_amount_delta30",
+      "reasons": [
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9640848324806908
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9621475742943781
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition2_log_amount_z30",
+      "reasons": [
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9561888325851946
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_band_log_amount_delta7",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9522435990984597
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9608025500531414
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9582276406132583
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_band_log_amount_z7",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9509697792367484
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9513674363074501
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_band_log_amount_delta30",
+      "reasons": [
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9631414293154247
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9609128680265865
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_band_log_amount_z30",
+      "reasons": [
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9544839052945673
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_delta7",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9540222244575439
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9600902759341401
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9574261537233311
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_z7",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9524648796260367
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9504038926580718
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_delta30",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9508289289704887
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9620520275131614
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9597174259544458
+        }
+      ]
+    },
+    {
+      "name": "tc2_transition_gap_log_amount_z30",
+      "reasons": [
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9529021363603434
+        }
+      ]
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_delta7",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9584812838564412
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9583999768552917
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9554945461662516
+        }
+      ]
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_z7",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9562184931861937
+        }
+      ]
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_delta30",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9577728306265328
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Pearson",
+          "value": 0.9588666909927915
+        },
+        {
+          "existing": "logamt_vs_global_category_7d",
+          "method": "Spearman",
+          "value": 0.9560297863915631
+        }
+      ]
+    },
+    {
+      "name": "tc2_previous_merchant_log_amount_z30",
+      "reasons": [
+        {
+          "existing": "amt",
+          "method": "Spearman",
+          "value": 0.9555496744903947
+        }
+      ]
+    }
+  ]
+}

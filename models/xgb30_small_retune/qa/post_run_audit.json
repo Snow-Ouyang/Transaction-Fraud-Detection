@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "candidates": 13,
+  "new_fits": 60,
+  "reused_fits": 5,
+  "all65_fits_revalidated": true,
+  "all13_thresholds_metrics_recomputed": true,
+  "fixed30_ordered_inputs": true,
+  "configuration_ranking_verified": true,
+  "sources_native_parameters_ID_schema_probability_hashes_verified": true,
+  "no_new_training": true,
+  "no_official_test": true
+}

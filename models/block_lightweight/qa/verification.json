@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "folds_checked": 48,
+  "rows_checked": 11223968,
+  "source_hashes_verified": true,
+  "timing_fields_checked": 48,
+  "ordered40_features_and_native_parameters_verified": true,
+  "threshold_utility_independently_verified": true,
+  "no_test_access": true,
+  "old_ablation_remains_paused": true
+}

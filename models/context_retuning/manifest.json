@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "models/context_retuning/protocol.json": "11c47d141de4012c3576a8cd0c7501aa9d04ff536cbc088fa24566c9f1012dd9",
+    "models/context_retuning/run_search.py": "5c60280d5e3683621433217d62b5bdeddd78fc685cd052f214a8795e425b6857",
+    "models/context_addback/selected_models.json": "70c583755a27b0774f082da1e419a51e4b0351b9b2aa2c1eaeac1e245a730a79",
+    "models/context_addback/qa/verification.json": "61ec7da73c4182c5ce6b0f8b0a0c645ca797a8446460e4f937874fc4029a70ed",
+    "models/new_context/run.py": "b90bdfcbbab9d43637009dd0e501d1f7cfd1d67684463b49fb61dbf9ae126f5f",
+    "models/new_context/features.py": "ef3ec98575a99dbb4d7b8851ee241089691cdabd8e7c08ede21c6cd816ad475e",
+    "models/new_context/new_features.pkl": "79692c7726b07e73d2691e64bc1b3a9ed5cddf4cc859a14eee2b451e86f3eaba",
+    "models/selected_feature_engineering/feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "models/capacity_comparison/model_io.py": "252d97e8539384e8151ab30dedc7a11944f2326a9349bb2fe5d11402525440d3",
+    "models/core_baseline/run_core.py": "91f1bd43c2daf7fdd74828dbff8c5f859f1bcdda1a846aad4712947cd727e5a6",
+    "fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal/result.json": "461a534bcb2d6320ac58ddbf80ebf5ae77b9c1a9f67a9197a2cba79be87c4a24",
+    "models/context_addback/runs/xgboost__single__global_state_share_1d/result.json": "8761470a0211abd7901998dd98455405b96e467600190ee21b7734de06b26774"
+  },
+  "started_utc": "2026-10-23T13:29:24.821200+00:00"
+}

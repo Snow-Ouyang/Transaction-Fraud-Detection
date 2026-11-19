@@ -1,0 +1,141 @@
+{
+  "all_passed": true,
+  "stop_reason": "TEN_BATCHES_EXHAUSTED_NO_FURTHER_GAIN_GE200;remaining_dispatch_time_less_than90min",
+  "initial_local_score": 260385,
+  "final_local_score": 260755,
+  "gain": 370,
+  "initial_features": 29,
+  "final_features": 30,
+  "accepted": [
+    "bc3_category_past_share_transition_context_z"
+  ],
+  "declared_candidates": 358,
+  "unique_initial_screen_passed": 319,
+  "initial_screen_excluded": 39,
+  "conditional_new_input_screen_excluded": 5,
+  "complete_rounds": 11,
+  "successful_fits": 1695,
+  "baseline_fits_reused_not_counted": true,
+  "original_budget_start_utc": "2026-10-26T06:31:28Z",
+  "last_training_completed_utc": "2026-10-26T13:29:58.410398+00:00",
+  "last_training_elapsed_hours": 6.975,
+  "batches": [
+    {
+      "experiment": "xgb29_behavior_campaign",
+      "batch": 1,
+      "declared": 32,
+      "retained": 27,
+      "excluded": 5,
+      "rounds": 1,
+      "fits": 135,
+      "first_round_best_gain": 35,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb29_behavior_campaign",
+      "batch": 2,
+      "declared": 36,
+      "retained": 36,
+      "excluded": 0,
+      "rounds": 1,
+      "fits": 180,
+      "first_round_best_gain": 140,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb29_behavior_campaign",
+      "batch": 3,
+      "declared": 40,
+      "retained": 26,
+      "excluded": 14,
+      "rounds": 2,
+      "fits": 230,
+      "first_round_best_gain": 370,
+      "accepted": [
+        "bc3_category_past_share_transition_context_z"
+      ]
+    },
+    {
+      "experiment": "xgb29_behavior_campaign",
+      "batch": 4,
+      "declared": 32,
+      "retained": 32,
+      "excluded": 0,
+      "rounds": 1,
+      "fits": 160,
+      "first_round_best_gain": -75,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb29_behavior_campaign",
+      "batch": 5,
+      "declared": 36,
+      "retained": 36,
+      "excluded": 0,
+      "rounds": 1,
+      "fits": 180,
+      "first_round_best_gain": -280,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb29_behavior_campaign",
+      "batch": 6,
+      "declared": 32,
+      "retained": 32,
+      "excluded": 0,
+      "rounds": 1,
+      "fits": 160,
+      "first_round_best_gain": 0,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb_transition_continuation",
+      "batch": 1,
+      "declared": 42,
+      "retained": 42,
+      "excluded": 0,
+      "rounds": 1,
+      "fits": 210,
+      "first_round_best_gain": -265,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb_transition_continuation",
+      "batch": 2,
+      "declared": 24,
+      "retained": 4,
+      "excluded": 20,
+      "rounds": 1,
+      "fits": 20,
+      "first_round_best_gain": -390,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb_cyclic_continuation",
+      "batch": 1,
+      "declared": 48,
+      "retained": 48,
+      "excluded": 0,
+      "rounds": 1,
+      "fits": 240,
+      "first_round_best_gain": -225,
+      "accepted": []
+    },
+    {
+      "experiment": "xgb_spatial_continuation",
+      "batch": 1,
+      "declared": 36,
+      "retained": 36,
+      "excluded": 0,
+      "rounds": 1,
+      "fits": 180,
+      "first_round_best_gain": -115,
+      "accepted": []
+    }
+  ],
+  "manifest_paths_freshly_rehashed": 731,
+  "final_audits_reused_with_fresh_provenance_hash_check": true,
+  "all_controllers_exited_and_locks_released": true,
+  "public_champion_unchanged": true,
+  "no_prediction_or_submission": true
+}

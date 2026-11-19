@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "coverage",
+    "k": 3,
+    "category": "kids_pets",
+    "category_index": 7,
+    "n0": 69368,
+    "n1": 148,
+    "target_n": 49096,
+    "expert": true,
+    "alpha": 0.5967741935483871,
+    "run_id": "coverage_3_cat07"
+  },
+  "fit_n": 69516,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 3.3566058999967936,
+  "fit_ID_sha256": "5894c56059dddf1f114b35430e78527caa5e4ab3af7330ce00192e375f6fd1e8",
+  "score_sha256": "e20153ffa0f040416f583323b059e9e296a0c9e52007150c9546df5600153dfd",
+  "schema_sha256": "bf0e7a73afeb483ba67bd799a7f4d25e88793a3ee115140bd89230fd29d95ed8",
+  "native_sha256": "d40bfb6d825eaeaf6364eb1b3b5fe7a3d4d84c57eded44bc50c92626461f46c1"
+}

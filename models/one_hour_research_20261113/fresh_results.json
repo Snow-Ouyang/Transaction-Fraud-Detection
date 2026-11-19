@@ -1,0 +1,218 @@
+{
+  "2024H1": {
+    "flag_half": {
+      "score": 155210,
+      "fn": 110,
+      "fp": 108,
+      "added": 0,
+      "removed": 0,
+      "saved": 0,
+      "lost": 0,
+      "delta": 0
+    },
+    "baseprob": {
+      "score": 164980,
+      "fn": 48,
+      "fp": 14,
+      "added": 74,
+      "removed": 106,
+      "saved": 74,
+      "lost": 12,
+      "delta": 9770
+    },
+    "duration": {
+      "score": 165730,
+      "fn": 43,
+      "fp": 14,
+      "added": 74,
+      "removed": 101,
+      "saved": 74,
+      "lost": 7,
+      "delta": 10520
+    },
+    "joint": {
+      "score": 165730,
+      "fn": 43,
+      "fp": 14,
+      "added": 74,
+      "removed": 101,
+      "saved": 74,
+      "lost": 7,
+      "delta": 10520
+    },
+    "prune": {
+      "score": 164980,
+      "fn": 48,
+      "fp": 14,
+      "added": 74,
+      "removed": 106,
+      "saved": 74,
+      "lost": 12,
+      "delta": 9770
+    },
+    "consensus": {
+      "score": 166515,
+      "fn": 36,
+      "fp": 67,
+      "added": 74,
+      "removed": 41,
+      "saved": 74,
+      "lost": 0,
+      "delta": 11305
+    },
+    "emission_rule": {
+      "score": 166355,
+      "fn": 39,
+      "fp": 9,
+      "added": 75,
+      "removed": 103,
+      "saved": 74,
+      "lost": 3,
+      "delta": 11145
+    }
+  },
+  "2024H2": {
+    "flag_half": {
+      "score": 188580,
+      "fn": 0,
+      "fp": 44,
+      "added": 0,
+      "removed": 0,
+      "saved": 0,
+      "lost": 0,
+      "delta": 0
+    },
+    "baseprob": {
+      "score": 188795,
+      "fn": 0,
+      "fp": 1,
+      "added": 0,
+      "removed": 43,
+      "saved": 0,
+      "lost": 0,
+      "delta": 215
+    },
+    "duration": {
+      "score": 188795,
+      "fn": 0,
+      "fp": 1,
+      "added": 0,
+      "removed": 43,
+      "saved": 0,
+      "lost": 0,
+      "delta": 215
+    },
+    "joint": {
+      "score": 188795,
+      "fn": 0,
+      "fp": 1,
+      "added": 0,
+      "removed": 43,
+      "saved": 0,
+      "lost": 0,
+      "delta": 215
+    },
+    "prune": {
+      "score": 188795,
+      "fn": 0,
+      "fp": 1,
+      "added": 0,
+      "removed": 43,
+      "saved": 0,
+      "lost": 0,
+      "delta": 215
+    },
+    "consensus": {
+      "score": 188770,
+      "fn": 0,
+      "fp": 6,
+      "added": 0,
+      "removed": 38,
+      "saved": 0,
+      "lost": 0,
+      "delta": 190
+    },
+    "emission_rule": {
+      "score": 188795,
+      "fn": 0,
+      "fp": 1,
+      "added": 0,
+      "removed": 43,
+      "saved": 0,
+      "lost": 0,
+      "delta": 215
+    }
+  },
+  "2025H1": {
+    "flag_half": {
+      "score": 168225,
+      "fn": 2,
+      "fp": 15,
+      "added": 0,
+      "removed": 0,
+      "saved": 0,
+      "lost": 0,
+      "delta": 0
+    },
+    "baseprob": {
+      "score": 168575,
+      "fn": 0,
+      "fp": 5,
+      "added": 5,
+      "removed": 13,
+      "saved": 2,
+      "lost": 0,
+      "delta": 350
+    },
+    "duration": {
+      "score": 168585,
+      "fn": 0,
+      "fp": 3,
+      "added": 3,
+      "removed": 13,
+      "saved": 2,
+      "lost": 0,
+      "delta": 360
+    },
+    "joint": {
+      "score": 168585,
+      "fn": 0,
+      "fp": 3,
+      "added": 3,
+      "removed": 13,
+      "saved": 2,
+      "lost": 0,
+      "delta": 360
+    },
+    "prune": {
+      "score": 168590,
+      "fn": 0,
+      "fp": 2,
+      "added": 2,
+      "removed": 13,
+      "saved": 2,
+      "lost": 0,
+      "delta": 365
+    },
+    "consensus": {
+      "score": 168525,
+      "fn": 0,
+      "fp": 15,
+      "added": 2,
+      "removed": 0,
+      "saved": 2,
+      "lost": 0,
+      "delta": 300
+    },
+    "emission_rule": {
+      "score": 168565,
+      "fn": 0,
+      "fp": 7,
+      "added": 7,
+      "removed": 13,
+      "saved": 2,
+      "lost": 0,
+      "delta": 340
+    }
+  }
+}

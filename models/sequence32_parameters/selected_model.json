@@ -1,0 +1,15 @@
+{
+  "research_winner": "lambda5",
+  "config": {
+    "id": "lambda5",
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "learning_rate": 0.05
+  },
+  "score": 261195,
+  "gain": 175,
+  "gain_vs_original30": 440,
+  "production_adoption": false
+}

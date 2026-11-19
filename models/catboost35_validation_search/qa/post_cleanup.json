@@ -1,0 +1,306 @@
+{
+  "deleted": [
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__01bb128d21f968de\\scores.npz",
+      "sha256": "eb0115b52f7763c0ed8693dc2af618aa8b3f6752b556c62792604d3ceb4130c9",
+      "bytes": 1480826
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__093050da26c3f692\\scores.npz",
+      "sha256": "1a2093ff5afd45ae4a43ef35c0caa5dca2dbc218135790aba3dde93236536c59",
+      "bytes": 2192213
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__10704242fb40fb17\\scores.npz",
+      "sha256": "699f1b3279cb6694b8504d0de32b28608883e2df31fb01fd16c2912878e1f0e8",
+      "bytes": 1481056
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__1a1f1b9acb2c39ea\\scores.npz",
+      "sha256": "f08efb74544db5f281bcbc6bffe2a4f99c7d8cc202d7a22c7dd15e967b7c0d14",
+      "bytes": 1649090
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__21d03654cff34e18\\scores.npz",
+      "sha256": "c26f6cf736df02040fabe2cfebe34caf475c061220e1c1f612b1027e03ae19cb",
+      "bytes": 1481355
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__340422adc716a7fd\\scores.npz",
+      "sha256": "60b14c986cb0f81fad0a265651ff7830dfa37490ae8175e39e5f222793d70d09",
+      "bytes": 1480511
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__357bbd18f1961bca\\scores.npz",
+      "sha256": "74bf9ad5b1f0aa6051f9a784e910fb10d01900e32eff5a117a30f62e9b99eb8f",
+      "bytes": 2948492
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__44bd9225d46581d0\\scores.npz",
+      "sha256": "e4ad0651627e2b4b01af0bdadde171632ded4e6b9539c603d3701e3aa881f664",
+      "bytes": 2192497
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__45eaa6ad8cb5836f\\scores.npz",
+      "sha256": "381994615117a2ae1259224faad2c13c57d3f473abdab3278a486642f3c71aa9",
+      "bytes": 1034305
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__470e8df6c2c4f214\\scores.npz",
+      "sha256": "a16a9becdedf639ac6198c83ec8391b687fec467ddc24a35016776b748c80ac4",
+      "bytes": 1034257
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__488ed59376659a4e\\scores.npz",
+      "sha256": "82b82c812fcb3b0df72fcfecbebac75271ac82ff20c839db2882e02d1dd63ae4",
+      "bytes": 1034232
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__4c7a96c609216b55\\scores.npz",
+      "sha256": "12f7e66c327b2babff9db1eb21b4878f7d8305023ab5930bfc42998044092436",
+      "bytes": 1649071
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__4c8c08bfc7c4cea3\\scores.npz",
+      "sha256": "cfe4310c6fa1d7ecdf41de1859976e6aa7afaf7361febfeaacc998a599a4516a",
+      "bytes": 1754046
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__4f078a9586cc213b\\scores.npz",
+      "sha256": "63960578c7c62f0a5e5485b4ecedd1f46b9245ef0257a6e763518ee7d435672f",
+      "bytes": 1753850
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__6108e15660f211a2\\scores.npz",
+      "sha256": "3b76ad468c9d05bd9c24b481362c161b82c200e532159afdbf4897c9ab8285fa",
+      "bytes": 2678481
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__80e537ea9b9c64ad\\scores.npz",
+      "sha256": "4fb8aed3c2174e079b0453c25c179b19bdbf6adfc434590db0cecbc775cbc0d9",
+      "bytes": 1754680
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__89491badc268b24f\\scores.npz",
+      "sha256": "aa3c999e961a1ea7cc7f7c79ba7a8350b8521f6707db06cc74a4bc4f5f87afab",
+      "bytes": 1754223
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__8e949c1e876b12f3\\scores.npz",
+      "sha256": "42c99f67f2cc0c0d8af7743304d82e99334f41fbb7fa33dcada5ac1710b241ab",
+      "bytes": 2332955
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__96953b6457d04187\\scores.npz",
+      "sha256": "fad92f31f04dadd6c1dd6b97d810c1ec4c4dc6bb3a46b5c1a5d609807fb524c5",
+      "bytes": 1033952
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__969d63d0b633f1cf\\scores.npz",
+      "sha256": "6d904569f7d091c93bded233c279c44267d3ed41c29f7d7e15680a2a6fd581e9",
+      "bytes": 1754864
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__9de0e5b9e03c2f88\\scores.npz",
+      "sha256": "203f7888a821c46e93c09155817d31b1f8a6b08ce961b8fef28a636f69aef880",
+      "bytes": 2848284
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__9fa628c60112c4db\\scores.npz",
+      "sha256": "79ec18389f55359d1b28ef85e8d23d181749719eea36f218fccdb30a65ef8738",
+      "bytes": 1034249
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__a0426c7da335c6dd\\scores.npz",
+      "sha256": "e68d707395bab5d1aff65f3938c8ae3a3473c9641b4e01a79647eea6a91ef6db",
+      "bytes": 2192652
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__a99f9eeba3c13172\\scores.npz",
+      "sha256": "da3e0287514979549e1c9d9a39c326f5f8e97058b1f92c11d7d5ff4958717cf4",
+      "bytes": 3320015
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__b4b8d8730f9cbe65\\scores.npz",
+      "sha256": "203d7675a14bb453a1ef32b04a5b3c1d2941009ecbf190abca0f2976f11d6dc8",
+      "bytes": 1481120
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__c8849ecfb0fe5b88\\scores.npz",
+      "sha256": "f06fb4a19cb2f915d1e66a7e2fd7e65443171fcd4a0d48f955bca2eb99a07049",
+      "bytes": 1753693
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__d47c46efd7fb67be\\scores.npz",
+      "sha256": "f189770d976920b81360e52e5eecab98670692cf4b20fabd1dc9628b680f81f1",
+      "bytes": 1649221
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__d5a605ae7672dc7b\\scores.npz",
+      "sha256": "29171b6771ec53b67bfcb021e614c95728b962d8120766cbd56a82cef01b362f",
+      "bytes": 1034098
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__e5dd163c969a7abf\\scores.npz",
+      "sha256": "6b0266c3dac2e5eef7b7e1ab79bfbc335fe0e8bc7d1c92a5ccaa847a3fd7d62d",
+      "bytes": 1480680
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__e6552d544a0741f4\\scores.npz",
+      "sha256": "125323c4c49a28e2aafaa26f619d77dee47417a9340425860f8507f7e5ec64c8",
+      "bytes": 2334590
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth6_600__77c3740609e23bff\\scores.npz",
+      "sha256": "ba42d39de4651ad08f921cf71501586a45d8b2b8fe68f80fe52fb1ab40480a68",
+      "bytes": 2174725
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth6_600__9c6b05aee7ce2b8d\\scores.npz",
+      "sha256": "aabc7525023cc146957a04952c15fd911b86f1a33ba47ed4226d94b35c162a66",
+      "bytes": 2679237
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth6_600__e4c7672ceb2693f8\\scores.npz",
+      "sha256": "dcaff927625f59ef8e9b58b7d1af2078414c8e99797099d506eaffa7fb174886",
+      "bytes": 1640408
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth6_600__ea5e30890780e4b4\\scores.npz",
+      "sha256": "4b043918399790ac496bbcbd0a981cffb0cf404b8c1ad6782e8da93ad4f1b41e",
+      "bytes": 2192163
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth6_600__f880be0e58f1b8e1\\scores.npz",
+      "sha256": "b24b22792e0554d22e0cbd2a3ddb5d716549609814636fc8c847f57f5864122d",
+      "bytes": 2339772
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth7_800__77c3740609e23bff\\scores.npz",
+      "sha256": "b900175014a0eb9a8bd91321965cf51316058a503fec32eeec05e6576744e079",
+      "bytes": 2174170
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth7_800__9c6b05aee7ce2b8d\\scores.npz",
+      "sha256": "50eb99f468244ca8c1f9fb8e6838ccfcf92e1dfdef84bb2595d13370ef3bb0b4",
+      "bytes": 2675875
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth7_800__e4c7672ceb2693f8\\scores.npz",
+      "sha256": "3c4f5fcfb17c42ee1953009ffe899b88355fba5d6449dcc3581031bff0b714d7",
+      "bytes": 1637766
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth7_800__f880be0e58f1b8e1\\scores.npz",
+      "sha256": "ef76cc8ad07ce96fd13c9cd12e50b132065740af1ecbb64aaa95d289d495693d",
+      "bytes": 2340011
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_600__77c3740609e23bff\\scores.npz",
+      "sha256": "2c68eb51e2264f1640c5bb40118fb2eeb0a3694cdbd453b8a0ab3832db1923f2",
+      "bytes": 2172846
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_600__9c6b05aee7ce2b8d\\scores.npz",
+      "sha256": "1b9c78d65562ef2b2b0458ac09b986acfe2aec90969ce7c1ded4974cb5940ce0",
+      "bytes": 2676943
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_600__e4c7672ceb2693f8\\scores.npz",
+      "sha256": "64b56d56984a54b81d949c7b8c5f6da7e4d8d6d2bbdd1a43edcaf6f3df317e09",
+      "bytes": 1636579
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_600__ea5e30890780e4b4\\scores.npz",
+      "sha256": "47f855bc1532f3764698ce213b84c45e2643a758e33a49e62b2503a800bcf501",
+      "bytes": 2192852
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_600__f880be0e58f1b8e1\\scores.npz",
+      "sha256": "3d88b34cab59ca29ed113a9a9d049fb17775716b2c797d08298b47ffe0b34e3c",
+      "bytes": 2339549
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_800__77c3740609e23bff\\scores.npz",
+      "sha256": "a30ae87c9a14bc99f8777cdd543507feb5feb73a42e4a926db97b0a9cfd2ae9c",
+      "bytes": 2171451
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_800__9c6b05aee7ce2b8d\\scores.npz",
+      "sha256": "26ef8145e505d44c5172b01ae607be1b0bae16bec385b3bdbc44a03e9b370822",
+      "bytes": 2676124
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_800__e4c7672ceb2693f8\\scores.npz",
+      "sha256": "6f6ac8729a5b3deeb01d2cc288ec1b5deaaeb29e794c3ff2bdef879c55bb4b5f",
+      "bytes": 1636195
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\depth8_800__f880be0e58f1b8e1\\scores.npz",
+      "sha256": "7fe1dcbdc800daeea3171deafa2a4e6c1db74e03cbf29add939079d190c8ef33",
+      "bytes": 2339650
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_10__77c3740609e23bff\\scores.npz",
+      "sha256": "5eb1c57cea16d636cef7387bcbc93424543a0f43d396a958597756850e638c43",
+      "bytes": 2173764
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_10__9c6b05aee7ce2b8d\\scores.npz",
+      "sha256": "2386e2b755bb9a8f6acf3ffdf06c03058ec520b64f6df4a893ed2c0894b87951",
+      "bytes": 2675463
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_10__e4c7672ceb2693f8\\scores.npz",
+      "sha256": "f1067499697bb7642cf2c6e4733baec2db4c8abbd5c7d58526c9523b3d732b8e",
+      "bytes": 1637897
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_10__ea5e30890780e4b4\\scores.npz",
+      "sha256": "87faa24358605e14fab93d2f020626a78b3ebcdb2d2db341e0fa645264093a56",
+      "bytes": 2193167
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_10__f880be0e58f1b8e1\\scores.npz",
+      "sha256": "06dc0592cb00ce3edec1dd42e918c7ebbc74b0c55b3f7b324941d14289cfe12d",
+      "bytes": 2339557
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_60__77c3740609e23bff\\scores.npz",
+      "sha256": "275c057793e0fb806db914b84921d1eb69ea2e00751ade23f0d38413ef83fd4b",
+      "bytes": 2176575
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_60__9c6b05aee7ce2b8d\\scores.npz",
+      "sha256": "1b812edc68f3bcecf625c77b10b13f6b86153d12cb1b8717c8acfc887c5b20b8",
+      "bytes": 2678653
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_60__e4c7672ceb2693f8\\scores.npz",
+      "sha256": "ff3090fe2100bbf8f1cb585e6d8c1f174a68b0e1d9ae46a686c4c0487f21afa5",
+      "bytes": 1638220
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_60__ea5e30890780e4b4\\scores.npz",
+      "sha256": "86bb118f09e7a5c7793b6e4a58d1057a9073c8274a0c341f2a129ab2e943ab87",
+      "bytes": 2190767
+    },
+    {
+      "path": "models\\catboost35_validation_search\\runs\\l2_60__f880be0e58f1b8e1\\scores.npz",
+      "sha256": "946c6f607e15aace4e51419c9fe94fbfb23b1e2c562575d2fb1ac5eb2e62fac9",
+      "bytes": 2339114
+    }
+  ],
+  "retained": [
+    {
+      "path": "models\\catboost35_validation_search\\runs\\BASE__f880be0e58f1b8e1\\scores.npz",
+      "sha256": "26ef56ded2a2f740c98049b681905fb861ca1a3600cb636ce3c8c7a33373383a",
+      "bytes": 2339913
+    }
+  ],
+  "deleted_count": 58,
+  "deleted_bytes": 115343051,
+  "external_baseline_untouched": true,
+  "qa_before_cleanup": true,
+  "full_audit_replay_requires_regenerating_deleted_intermediates": true
+}

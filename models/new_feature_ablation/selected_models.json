@@ -1,0 +1,302 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "weekday",
+    "merchant",
+    "job",
+    "city",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "folds": [
+    {
+      "name": "D1",
+      "fit_end": "2024-10-01",
+      "threshold_end": "2024-11-01",
+      "dev_start": "2024-11-01",
+      "dev_end": "2025-01-01"
+    },
+    {
+      "name": "D2",
+      "fit_end": "2025-01-01",
+      "threshold_end": "2025-02-01",
+      "dev_start": "2025-02-01",
+      "dev_end": "2025-04-01"
+    },
+    {
+      "name": "D3",
+      "fit_end": "2025-04-01",
+      "threshold_end": "2025-05-01",
+      "dev_start": "2025-05-01",
+      "dev_end": "2025-06-01"
+    }
+  ],
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "feature_builder": "models/selected_feature_engineering/feature_definitions.py",
+  "feature_inputs": [
+    "amt",
+    "hour",
+    "past_mean_amt",
+    "amount_to_past_mean",
+    "amount_to_mean_7d",
+    "amount_to_shrunk_category_mean",
+    "past_count",
+    "category_past_share",
+    "count_1h",
+    "count_24h",
+    "gap_seconds"
+  ],
+  "feature_definitions": {
+    "amount_excess_personal": "amt - past_mean_amt, dollars.",
+    "amount_excess_recent7d": "amt - amt/amount_to_mean_7d, dollars above past 7-day mean.",
+    "amount_excess_category": "amt - amt/amount_to_shrunk_category_mean, dollars above shrunk category mean.",
+    "hour_activity_acceleration": "log((count_1h+0.5)/((count_24h-count_1h)/23+0.5)); last-hour rate versus preceding 23-hour mean rate.",
+    "gap_recent_activity_scale": "log1p(gap_seconds*(count_24h+0.5)/86400); gap relative to recent activity scale, not an estimated all-history cadence.",
+    "category_mean_to_personal_mean": "amount_to_past_mean/amount_to_shrunk_category_mean; shrunk category mean/personal all-history mean.",
+    "category_mean_to_recent_mean": "amount_to_mean_7d/amount_to_shrunk_category_mean; shrunk category mean/recent 7-day mean.",
+    "category_history_count": "round(past_count*category_past_share), zero on no history.",
+    "supported_category_amount_deviation": "(amount_to_shrunk_category_mean-1)*category_history_count/(category_history_count+5); support-weighted relative deviation, NaN on cold start.",
+    "hour_sin": "sin(2*pi*hour/24).",
+    "hour_cos": "cos(2*pi*hour/24)."
+  },
+  "models": {
+    "catboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "CBE01",
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "source_run": "CBA__drop__hour_activity_acceleration",
+      "source_folder": "models/new_feature_ablation/runs/CBA__drop__hour_activity_acceleration",
+      "baseline_run": "CBE01",
+      "dropped_new_fields": [
+        "hour_activity_acceleration"
+      ],
+      "expected_development_scores": [
+        46475,
+        46000,
+        27160
+      ],
+      "mean_score_per_10000": 3021.958705434013,
+      "expected_june_score": 20950
+    },
+    "xgboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "source_run": "XGA__drop__supported_category_amount_deviation",
+      "source_folder": "models/new_feature_ablation/runs/XGA__drop__supported_category_amount_deviation",
+      "baseline_run": "XGE05",
+      "dropped_new_fields": [
+        "supported_category_amount_deviation"
+      ],
+      "expected_development_scores": [
+        45785,
+        47810,
+        27830
+      ],
+      "mean_score_per_10000": 3087.0092209435447,
+      "expected_june_score": 20580
+    }
+  },
+  "pooled_models": {
+    "catboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "CBE01",
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "source_run": "CBA__drop__category_mean_to_personal_mean",
+      "source_folder": "models/new_feature_ablation/runs/CBA__drop__category_mean_to_personal_mean",
+      "baseline_run": "CBE01",
+      "dropped_new_fields": [
+        "category_mean_to_personal_mean"
+      ],
+      "expected_development_scores": [
+        46465,
+        46715,
+        26690
+      ],
+      "mean_score_per_10000": 3021.9253243869225,
+      "expected_june_score": 20870
+    },
+    "xgboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "source_run": "XGA__drop__supported_category_amount_deviation",
+      "source_folder": "models/new_feature_ablation/runs/XGA__drop__supported_category_amount_deviation",
+      "baseline_run": "XGE05",
+      "dropped_new_fields": [
+        "supported_category_amount_deviation"
+      ],
+      "expected_development_scores": [
+        45785,
+        47810,
+        27830
+      ],
+      "mean_score_per_10000": 3087.0092209435447,
+      "expected_june_score": 20580
+    }
+  },
+  "selection_basis": "Fixed CBE01/XGE05 parameters; 11 new-field single deletions, five natural-group deletions, all-new deletion, and predeclared positive-drop unions/top-three-only probes. Equal-window mean official score primary. June not used to select.",
+  "selection_lock_sha256": "1e38a1bee302317e858bfc7a72af9d28176c1b1b2751fbd336318c8fdf013895"
+}

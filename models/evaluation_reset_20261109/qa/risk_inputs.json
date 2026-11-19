@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "train_risk_exact": true,
+  "old_test_risk_exact": true,
+  "changed_test_input_rows": 9180,
+  "static_future_prefix_exact": true,
+  "literal_histories": 130,
+  "source_ID_sha256": "7290404c55e3216d955b71d2e510484762b81b3d0e2517e63b0c960404cad6ab",
+  "risk_sha256": "e8ebadf610166b493ef657c2708324e6a9ef85f723e202bd448618f9f2a281cf"
+}

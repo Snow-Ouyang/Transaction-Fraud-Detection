@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "unique_new_fits": 9,
+  "comparisons_recomputed": 8,
+  "calibration_curves_all_group_costs_verified": 12,
+  "independent_calendar_masks_and_decay_weights": true,
+  "probability_ID_source_hashes": true,
+  "no_training": true,
+  "no_official_test": true,
+  "audit_source_sha256": "38067d35881fe8e679204dfa7de03ffcec3c366ef0cba97d8eecc5baac253be3"
+}

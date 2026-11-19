@@ -1,0 +1,17 @@
+{
+  "status": "complete; independent audit passed; campaign closed",
+  "do_not_duplicate": true,
+  "previous_session87969_exit0": true,
+  "previous_final_audit_passed": true,
+  "previous_lock_absent": true,
+  "original_budget_unchanged": true,
+  "automation_id": "xgb29-8",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb_spatial_continuation/run_pipeline.py",
+  "controller_session": 71495,
+  "stop_reason": "ALL_DECLARED_BATCHES_EXHAUSTED",
+  "completed_utc": "2026-10-26T13:29:58.416411+00:00",
+  "post_run_audit_passed": true,
+  "campaign_closed_utc": "2026-10-26T13:47:34.539957+00:00",
+  "automation_deleted": true,
+  "no_further_dispatch": true
+}

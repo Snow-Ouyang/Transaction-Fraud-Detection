@@ -1,0 +1,23 @@
+{
+  "hashes": {
+    "models/context_addback/run_addback.py": "4e77a429d4a3c1d1176684a09facd6a5f437956935b39093c7e3a9de645130b6",
+    "models/context_addback/design.json": "ed7f3b4e340f834b6e41ecec0db3fc76cf26f3ee1d042d50292d10ead4f949df",
+    "models/context_addback/protocol.json": "6fe6bf26ca151b62075c3c416006accd9248b05932b81ffc33478e8e18eabd9e",
+    "models/new_context/run.py": "b90bdfcbbab9d43637009dd0e501d1f7cfd1d67684463b49fb61dbf9ae126f5f",
+    "models/new_context/features.py": "ef3ec98575a99dbb4d7b8851ee241089691cdabd8e7c08ede21c6cd816ad475e",
+    "models/new_context/new_features.pkl": "79692c7726b07e73d2691e64bc1b3a9ed5cddf4cc859a14eee2b451e86f3eaba",
+    "models/selected_feature_engineering/feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "models/capacity_comparison/model_io.py": "252d97e8539384e8151ab30dedc7a11944f2326a9349bb2fe5d11402525440d3",
+    "models/core_baseline/run_core.py": "91f1bd43c2daf7fdd74828dbff8c5f859f1bcdda1a846aad4712947cd727e5a6",
+    "fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "models/context_ablation/results.json": "8abbdf34a0f8ee28d4188f21b466a0d28c95ff01c64ee1ab93ac32994863cad5",
+    "models/context_ablation/selected_models.json": "47e99dafe25b084bcda37739be5ee533aabec9c4370abe0d5f9bb372c5ac5fe0",
+    "models/context_ablation/qa/verification.json": "f2d664adb61316aee2e06a27ece469a1fc428b44b6408eeba431ac11128807a4",
+    "models/earlier_engineering_ablation/results.json": "5183a6af3591decf8d683d338262ab8228d3ca830dc72da5fc5e8823848b9773",
+    "models/earlier_engineering_ablation/selected_models.json": "28846704c6976ac95cd354de28f4bfddaf2d62628401f2a95f561c3ec58ea395",
+    "models/earlier_engineering_ablation/qa/verification.json": "58b97b6e1a5aa1374afb9fd1217c619b996dc5dd31dc1344da9e1497dbf3d02c",
+    "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal/result.json": "461a534bcb2d6320ac58ddbf80ebf5ae77b9c1a9f67a9197a2cba79be87c4a24",
+    "models/earlier_engineering_ablation/runs/xgboost__single__category_mean_to_personal_mean/result.json": "f3e83db7a8cd9fcf547c047d3016c531f02e7fd330d75990b09c0e0fa96687c4"
+  },
+  "started_utc": "2026-10-23T09:58:41.714893+00:00"
+}

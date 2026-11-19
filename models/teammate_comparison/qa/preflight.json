@@ -1,0 +1,18 @@
+{
+  "all_passed": true,
+  "notebook_git_blob_exact": true,
+  "source_code_cells_unchanged": true,
+  "original_cv_enabled": true,
+  "block_counts": {
+    "0": 182306,
+    "1": 242250,
+    "2": 258435,
+    "3": 296575,
+    "4": 181801,
+    "5": 241629
+  },
+  "our_features_fixed40_each": true,
+  "planned_new_fits": 22,
+  "existing_own_forward_predictions_available": true,
+  "no_model_fit_during_preflight": true
+}

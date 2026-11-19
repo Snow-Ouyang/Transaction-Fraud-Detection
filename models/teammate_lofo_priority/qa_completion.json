@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "new_fits": 21,
+  "reused_folds": 3,
+  "selected_variables": [
+    "rel_state_1d",
+    "rel_state_7d",
+    "nmerch_24h",
+    "amt_vs_cat_7d"
+  ],
+  "thread_compatibility_bitwise": true,
+  "independent_audit_pending": true
+}

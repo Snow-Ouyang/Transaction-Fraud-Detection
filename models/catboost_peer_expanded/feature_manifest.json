@@ -1,0 +1,803 @@
+{
+  "columns": {
+    "hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_029.npy",
+      "categorical": true,
+      "dtype": "<U2",
+      "source_path": "columns/feature_029.npy"
+    },
+    "amount_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_004.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_004.npy"
+    },
+    "has_customer_history": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\has_customer_history.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_027.npy"
+    },
+    "past_mean_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_040.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_040.npy"
+    },
+    "gap_seconds": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_016.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_016.npy"
+    },
+    "count_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_013.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_013.npy"
+    },
+    "new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\new_merchant.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_038.npy"
+    },
+    "mean_7d_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_035.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_035.npy"
+    },
+    "amount_to_shrunk_category_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_005.npy"
+    },
+    "amount_excess_recent7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_002.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_002.npy"
+    },
+    "amount_excess_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_excess_category.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_000.npy"
+    },
+    "gap_recent_activity_scale": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_015.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_015.npy"
+    },
+    "category_mean_to_personal_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\category_mean_to_personal_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_009.npy"
+    },
+    "category_mean_to_recent_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_010.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_010.npy"
+    },
+    "category_history_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_008.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_008.npy"
+    },
+    "supported_category_amount_deviation": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\supported_category_amount_deviation.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_101.npy"
+    },
+    "hour_cos": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_031.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_031.npy"
+    },
+    "global_category_logmean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\global_category_logmean_7d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_018.npy"
+    },
+    "logamt_vs_global_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_034.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_034.npy"
+    },
+    "personal_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_max_prior.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_093.npy"
+    },
+    "amt_over_personal_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_007.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_007.npy"
+    },
+    "personal_std_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_097.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_097.npy"
+    },
+    "personal_amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_092.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_092.npy"
+    },
+    "personal_nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_096.npy"
+    },
+    "personal_ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_094.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_094.npy"
+    },
+    "seconds_same_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\seconds_same_category.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_100.npy"
+    },
+    "personal_amt_rank": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_091.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_091.npy"
+    },
+    "personal_night_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_095.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_095.npy"
+    },
+    "home_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_028.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_028.npy"
+    },
+    "previous_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_099.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_099.npy"
+    },
+    "merchant_speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_037.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_037.npy"
+    },
+    "peer__lcnt_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\peer__lcnt_merchant_1d.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_064.npy"
+    },
+    "amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_006.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_006.npy"
+    },
+    "past_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_039.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_039.npy"
+    },
+    "merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_036.npy",
+      "categorical": true,
+      "dtype": "<U43",
+      "source_path": "columns/feature_036.npy"
+    },
+    "amount_to_mean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_003.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_003.npy"
+    },
+    "category_past_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_011.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_011.npy"
+    },
+    "hour_activity_acceleration": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_030.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_030.npy"
+    },
+    "hour_sin": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_032.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_032.npy"
+    },
+    "personal_sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_098.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_098.npy"
+    },
+    "global_state_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_025.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_025.npy"
+    },
+    "peer__rel_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_076.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_076.npy"
+    },
+    "nf_seq_last5_category_diversity": {
+      "name": "nf_seq_last5_category_diversity",
+      "family": "sequence",
+      "metric": "last5_category_diversity",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_last5_category_diversity.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_last5_mean_regime": {
+      "name": "nf_last5_mean_regime",
+      "family": "last",
+      "k": 5,
+      "metric": "mean_regime",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_last5_mean_regime.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_seq_previous_amount_z": {
+      "name": "nf_seq_previous_amount_z",
+      "family": "sequence",
+      "metric": "previous_amount_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_previous_amount_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "bc3_category_past_share_transition_context_z": {
+      "name": "bc3_category_past_share_transition_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "transition",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32"
+    },
+    "bc1_peer__rel_category_1d_z10": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc1_peer__rel_category_1d_z10.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "bc2_personal_night_share_stress_current_x5": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc2_personal_night_share_stress_current_x5.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_person_merchant_weekend_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_person_merchant_weekend_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_sequence_merchant_repeat_run": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_sequence_merchant_repeat_run.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_global_merchant_band_rate7_vs23": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_global_merchant_band_rate7_vs23.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_max_ratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_max_ratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cat_band_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cat_band_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cell_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cell_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_merchant_logcount": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_merchant_logcount.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_weekday_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_weekday_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_30d_sum_daily_relative": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_30d_sum_daily_relative.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_3d_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_3d_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_6h_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_6h_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_demographic_category_diversity5_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_demographic_category_diversity5_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_occupation_short_amount_regime_delta": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_occupation_short_amount_regime_delta.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "sq_category_js5_vs20": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\sq_category_js5_vs20.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "peer__log_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__log_amt.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__hour.npy",
+      "categorical": false,
+      "dtype": "int32"
+    },
+    "peer__dow": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__dow.npy",
+      "categorical": false,
+      "dtype": "int32"
+    },
+    "peer__is_weekend": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__is_weekend.npy",
+      "categorical": false,
+      "dtype": "int64"
+    },
+    "peer__dist_home_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__dist_home_merch.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__secs_since_prev": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__secs_since_prev.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__cnt_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__cnt_24h.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__mean_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__mean_amt_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_ratio_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_ratio_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__dist_prev_merch": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__dist_prev_merch.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__speed_kmh.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__new_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__new_category.npy",
+      "categorical": false,
+      "dtype": "int64"
+    },
+    "peer__category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__category.npy",
+      "categorical": true,
+      "dtype": "<U14"
+    },
+    "peer__lcnt_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_category_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_category_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_category_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_merchant_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_merchant_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_merchant_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_hour_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_hour_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_hour_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_hour_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_hour_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_hour_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_state_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_state_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_state_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_state_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_state_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_job_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_job_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_job_1d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__rel_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__rel_job_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__lcnt_job_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__lcnt_job_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__card_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__card_max_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_over_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_over_max.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__nmerch_24h.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__ncat_24h.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__secs_same_cat": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__secs_same_cat.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_rank_card": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_rank_card.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__std_amt_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__std_amt_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_z.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__night_frac_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__night_frac_prior.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__mean_amt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__mean_amt_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__cat_lamt_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__cat_lamt_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    },
+    "peer__amt_vs_cat_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\columns\\peer__amt_vs_cat_7d.npy",
+      "categorical": false,
+      "dtype": "float64"
+    }
+  },
+  "records": [
+    {
+      "feature": "peer__log_amt",
+      "sha256": "d5480d7eef31b58fe26ed7c764681fd42f4783514796b9b33b1eaf21e59e3277",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__hour",
+      "sha256": "995744defd6635d711c75b52b297f714fcb77c2b70702f7421af11ccaec0ba20",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__dow",
+      "sha256": "777a8b6bd3474c8662987d78b59ed1cec24defaf47dd73fc4737cbf2ece4fc68",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__is_weekend",
+      "sha256": "304e387e38264909d6da888a7bc985c2757d9bb1c58d9cf01e7905dc1ca90ed3",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__dist_home_merch",
+      "sha256": "89ac75045135c5c32fda61f30b9eec3574ef4798c112114944d73ae633208e3f",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__secs_since_prev",
+      "sha256": "d604efd840faa7dbc96303918cb60c2aec4f780c752b301565be084135c27e39",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__cnt_24h",
+      "sha256": "2084d354f42f9682c9688ad56f3389315458d3a0600668ef61facad4beb925d5",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__mean_amt_prior",
+      "sha256": "2d954986104105d587295b08f32f2c5215447f2f8fca2fa65ebc1822b2bc4e2f",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__amt_ratio_prior",
+      "sha256": "4df4b92bced4df63aa006883e158e22033e91f08f6ecb4033819a396b4016bf7",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__dist_prev_merch",
+      "sha256": "d0197a6578d7e5395ed4b1baab3371c51392116e062916056ce7d0e4b55b2420",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__speed_kmh",
+      "sha256": "930ad40a605ab8183b8a2b125f344e511e7d78b5d13fc9f80609711478017c3c",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__new_category",
+      "sha256": "228f108661fe172b3ddc72bb0f6997b96e32c8eca8812c7feda2e8bb9a632ee9",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__category",
+      "sha256": "6e2b3742e53ba3587ccbfc3da72ff197de27d651dec25010e74db950b52dca1b",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_category_1d",
+      "sha256": "78dcf3ded9a7aad697917304985f79389b845d61ef1fde061f91701c64041d54",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_category_7d",
+      "sha256": "d0cdad76f3271daf7ccc865a84b7b832be2b2e5f3df75655e126db4ec4aaa607",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_category_7d",
+      "sha256": "4d31486b44981d1e5755eac79d9526db4552b58987bda469e53243b487646b99",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_merchant_7d",
+      "sha256": "e8e48fc66fb02f262d9fe59493a885f24d9a32875070b8a40a7a5c68620fc377",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_merchant_7d",
+      "sha256": "09fbd182485dff12379645e858a64322e79c41cc944174f309c44ac1a95ce031",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_hour_1d",
+      "sha256": "54fda882c97c54043e998a7bd5aeb18aaee3ceded3e9757abcdc3c802eb087b3",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_hour_1d",
+      "sha256": "95c24aaf2dbeb6a5745803b2ada7ae60dcf5795b127c72bebe20cf2fcac4658e",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_hour_7d",
+      "sha256": "a87845fa1da942fa1a6096afe2d1a6104656eb193829b74b9a5908d505f6404c",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_hour_7d",
+      "sha256": "5f0c235b4fe3f96d4989baa54961eb4257b2046406ccf9e8ec544e7efe0faea1",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_state_1d",
+      "sha256": "008bee2ae22010df52bfb165023fcf3129330d99d544cebc71065c5901a826ab",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_state_1d",
+      "sha256": "20c6391e515f61d0ec7d2dffd5e3dd13fdb2f1e2f20bae9cb7a5c411aff9548b",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_state_7d",
+      "sha256": "b4f7e27496989fda620700eb2448ff4fe7a8875195a0a434b83f4216aadaea84",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_state_7d",
+      "sha256": "44fa81063caf16d373769494107ecb0a1625a2f2b821df2807c60676a0e6f136",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_job_1d",
+      "sha256": "6dc18a507a7ca8a1779dd347b9b9c63787010ee1274fa9e8498be1b97e597104",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_job_1d",
+      "sha256": "4e224486a7e77ffd488dcccbb353ddd9b8ff06110b35a10af31976f92839f3f2",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__rel_job_7d",
+      "sha256": "bb5ac36dacb2ae245de60cffbb69e76faea350696000bfb8ad0bc4225bbdfbcd",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__lcnt_job_7d",
+      "sha256": "659bd6a5c3ae3db1093bd8626d7368cddcd12d7dc842a5c9cfb386759b68828a",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__card_max_prior",
+      "sha256": "c1fd988e1f8233713adc151972e7a22054642c31f3bfef1871a95e74ecb44c10",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__amt_over_max",
+      "sha256": "d0fe3e5389d0f89f4c1a7f32147bc9b8e842c8eadcb139b09a5da08470b120bd",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__nmerch_24h",
+      "sha256": "b075a112e7459b360506740aba20d21c3c915f22da21a46dce07c27ae23fd149",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__ncat_24h",
+      "sha256": "5835fcf7e7e3c82dc42809d403077131ea39e1e327837c51c069f5b4b8708865",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__secs_same_cat",
+      "sha256": "41a39385060511cfb2b0fa9203c120c8566cc2f665e8dadb0245fbcaa8f486b8",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__amt_rank_card",
+      "sha256": "9cee30efeeb38b1404b6bdc92c74aa93edbbca91ace70fc6f2066f94df98da9b",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__std_amt_prior",
+      "sha256": "547681b85a447b8bd27d8b93295afe4e8e7bf2723946a38d34f68ebda4c4c558",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__amt_z",
+      "sha256": "71ac9cb18c8bf19b4314742938e0863902eb01dd7b45ab5c50f9819ceae84b86",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__night_frac_prior",
+      "sha256": "32253d97fb47fd70ceeb5eadba33006a2e9997586d2ea4c18a9f4e465cfe8be3",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__mean_amt_7d",
+      "sha256": "9ff51d81a24ef92e66eca07afee63b90045cf47c9d46c4b0a84dc67e9c39d5d5",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__cat_lamt_7d",
+      "sha256": "f031dd9e435929dfb5c5e8ee9ecaae17b046b448af4dd39883cb74bec007b30a",
+      "original_hash_exact": true
+    },
+    {
+      "feature": "peer__amt_vs_cat_7d",
+      "sha256": "180551bc2f5f54336abfc2e4c6f41d26d0d515908a9c9bf2927755ac365112af",
+      "original_hash_exact": true
+    }
+  ],
+  "source_notebook_sha256": "158fd84c9ce4ff2cc188f01eb249a1ea496e065c03fd8b8bfe37609a63cc838d",
+  "builder_sha256": "cc8f06c6331564a58c46284f905873e80d7567b22031c6ab2ec00f8a3b551a27",
+  "raw_sha256": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd"
+}

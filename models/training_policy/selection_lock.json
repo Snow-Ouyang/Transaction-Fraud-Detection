@@ -1,0 +1,31 @@
+{
+  "selections": {
+    "catboost": {
+      "overall": {
+        "training_method": "leave_calibration_out",
+        "threshold_method": "latest_month",
+        "mean": 3557.7532296589693,
+        "mean_gain": 0.0
+      },
+      "full_label_candidate": {
+        "threshold_method": "latest_month",
+        "mean": 3557.5208578776123,
+        "mean_gain": -0.2323717813572633
+      }
+    },
+    "xgboost": {
+      "overall": {
+        "training_method": "leave_calibration_out",
+        "threshold_method": "latest_month",
+        "mean": 3567.453611623134,
+        "mean_gain": 0.0
+      },
+      "full_label_candidate": {
+        "threshold_method": "latest_month",
+        "mean": 3562.5558770000157,
+        "mean_gain": -4.897734623117837
+      }
+    }
+  },
+  "june_final_not_used_for_selection": true
+}

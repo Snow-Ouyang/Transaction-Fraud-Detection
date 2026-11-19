@@ -1,0 +1,9 @@
+{
+  "user_request": "先不要探索二者融合，先看预测差异",
+  "supersedes": "protocol.json fusion and weighting analysis only; fixed 5 forward prediction fits retained",
+  "prior_parent": 52252,
+  "prior_children_confirmed_exited": true,
+  "successful_previous_fits": 0,
+  "no_blend_evaluated": true,
+  "source_sha256": "4a3942bdf6111fe353b678a12d3cdd42e8efb773219e3fd61f395d7a6b823ea9"
+}

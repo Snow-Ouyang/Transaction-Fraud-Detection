@@ -1,0 +1,20 @@
+{
+  "catboost": {
+    "block_score_gap": 31850,
+    "teammate_additional_TP": 166,
+    "teammate_fewer_FP": 1390,
+    "TP_contribution": 24900,
+    "FP_contribution": 6950,
+    "first_half2024_gap": 22380,
+    "first_half_share": 0.7026687598116169
+  },
+  "xgboost": {
+    "block_score_gap": 20990,
+    "teammate_additional_TP": 130,
+    "teammate_fewer_FP": 298,
+    "TP_contribution": 19500,
+    "FP_contribution": 1490,
+    "first_half2024_gap": 14965,
+    "first_half_share": 0.7129585516912815
+  }
+}

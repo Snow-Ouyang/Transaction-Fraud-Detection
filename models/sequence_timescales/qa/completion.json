@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "new_fits": 30,
+  "reused_baseline": 5,
+  "threshold_curves": 28,
+  "baseline_exact": true,
+  "source_hashes": true,
+  "winner": "baseline",
+  "gain": 0
+}

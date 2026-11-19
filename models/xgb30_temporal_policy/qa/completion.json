@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "new_fits": 9,
+  "reused_policy_prefixes": 11,
+  "comparisons": 8,
+  "baseline_exactly_reproduced": true,
+  "probability_ID_native_schema_hashes_verified": true,
+  "fit_only_vocab_recomputed": true,
+  "prior_only_thresholds": true,
+  "curves_tie_groups_verified": true,
+  "no_official_test": true
+}

@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "priority_candidates": 4,
+  "combined_candidates": 31,
+  "original_baseline": 492070,
+  "new_fold_hash_ID_native_threshold_metrics_recomputed": true,
+  "pearson_pairs_recomputed": true,
+  "thread_compatibility_exact": true,
+  "unfinished_original_experiment_not_completed": true,
+  "no_test": true
+}

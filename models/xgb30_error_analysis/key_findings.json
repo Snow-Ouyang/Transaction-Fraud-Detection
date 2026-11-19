@@ -1,0 +1,19 @@
+{
+  "FN_amount_le25": 9,
+  "FN_low_probability_ratio_lt01": 9,
+  "FN_near_boundary_ratio_05_to1": 0,
+  "FP_ratio1to2": 86,
+  "FP_p_ge05": 22,
+  "FP_p_ge09": 5,
+  "FN_past_count_min": 378.0,
+  "FN_past_count_max": 2482.0,
+  "unknown_merchant_FPR": 0.0006343694701345531,
+  "known_merchant_FPR": 0.0003212687193790752,
+  "mixed_category_fraud_n": 1466,
+  "mixed_category_FN": 10,
+  "mixed_category_FNR": 0.0068212824010914054,
+  "pure_category_frauds": 3803,
+  "pure_category_fraction": 0.7217688365913836,
+  "normal_category_support_shift_confirmed_raw": true,
+  "no_model_changes": true
+}

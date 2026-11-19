@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "coverage",
+    "k": 2,
+    "category": "shopping_net",
+    "category_index": 11,
+    "n0": 56888,
+    "n1": 1381,
+    "target_n": 40980,
+    "expert": true,
+    "alpha": 0.9324780553679946,
+    "run_id": "coverage_2_cat11"
+  },
+  "fit_n": 58269,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 4.0112034999983734,
+  "fit_ID_sha256": "361b608523577e204dc012d7f8f58e3c40705cb3e692cbc73ecdec22cca87e5a",
+  "score_sha256": "724d8367450cdcc28abb9122d60d0ea2a9b09ca019dcca76a795229b1ea13541",
+  "schema_sha256": "d5063eaa84ecd93849d17484096f1b6e0185e2fb1245612f41e40f3643c1d9bb",
+  "native_sha256": "6afe5db93ab7f9f34676e6fb71df4758c412b345a4cd42effe5df7a8d4dabfd6"
+}

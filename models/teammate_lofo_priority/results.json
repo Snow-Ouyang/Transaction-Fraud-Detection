@@ -1,0 +1,373 @@
+{
+  "baseline": 492070,
+  "new_priority": [
+    {
+      "drop": "rel_state_1d",
+      "score": 490520,
+      "gain": -1550,
+      "threshold": 0.02419159669275258,
+      "scan_score": 490520,
+      "scan_matches_actual": true,
+      "period_scores": [
+        64760,
+        79375,
+        87850,
+        92890,
+        88860,
+        76785
+      ]
+    },
+    {
+      "drop": "rel_state_7d",
+      "score": 490540,
+      "gain": -1530,
+      "threshold": 0.02300841944297852,
+      "scan_score": 490540,
+      "scan_matches_actual": true,
+      "period_scores": [
+        64265,
+        79590,
+        87815,
+        93075,
+        88950,
+        76845
+      ]
+    },
+    {
+      "drop": "nmerch_24h",
+      "score": 489465,
+      "gain": -2605,
+      "threshold": 0.014864961961829369,
+      "scan_score": 489465,
+      "scan_matches_actual": true,
+      "period_scores": [
+        64130,
+        80125,
+        87615,
+        92720,
+        88150,
+        76725
+      ]
+    },
+    {
+      "drop": "amt_vs_cat_7d",
+      "score": 492145,
+      "gain": 75,
+      "threshold": 0.02932022620424563,
+      "scan_score": 492145,
+      "scan_matches_actual": true,
+      "period_scores": [
+        66090,
+        79075,
+        88580,
+        93180,
+        88495,
+        76725
+      ]
+    }
+  ],
+  "combined_tested_ranking": [
+    {
+      "drop": "rel_merchant_1d",
+      "score": 492450,
+      "threshold": 0.021242202140030177,
+      "scan_score": 492450,
+      "scan_matches_actual": true,
+      "gain": 380
+    },
+    {
+      "drop": "amt_ratio_prior",
+      "score": 492300,
+      "threshold": 0.019741610328126,
+      "scan_score": 492300,
+      "scan_matches_actual": true,
+      "gain": 230
+    },
+    {
+      "drop": "amt_vs_cat_7d",
+      "score": 492145,
+      "gain": 75,
+      "threshold": 0.02932022620424563,
+      "scan_score": 492145,
+      "scan_matches_actual": true,
+      "period_scores": [
+        66090,
+        79075,
+        88580,
+        93180,
+        88495,
+        76725
+      ]
+    },
+    {
+      "drop": "rel_category_7d",
+      "score": 491855,
+      "threshold": 0.019998051694448384,
+      "scan_score": 491855,
+      "scan_matches_actual": true,
+      "gain": -215
+    },
+    {
+      "drop": "speed_kmh",
+      "score": 491640,
+      "threshold": 0.02231973528809358,
+      "scan_score": 491640,
+      "scan_matches_actual": true,
+      "gain": -430
+    },
+    {
+      "drop": "log_amt",
+      "score": 491400,
+      "threshold": 0.019301615670466336,
+      "scan_score": 491400,
+      "scan_matches_actual": true,
+      "gain": -670
+    },
+    {
+      "drop": "amt",
+      "score": 491345,
+      "threshold": 0.022310066438955077,
+      "scan_score": 491345,
+      "scan_matches_actual": true,
+      "gain": -725
+    },
+    {
+      "drop": "cnt_1h",
+      "score": 491290,
+      "threshold": 0.021388265547808687,
+      "scan_score": 491290,
+      "scan_matches_actual": true,
+      "gain": -780
+    },
+    {
+      "drop": "new_merchant",
+      "score": 491290,
+      "threshold": 0.017164708888812136,
+      "scan_score": 491290,
+      "scan_matches_actual": true,
+      "gain": -780
+    },
+    {
+      "drop": "dist_prev_merch",
+      "score": 491260,
+      "threshold": 0.02164561328667463,
+      "scan_score": 491260,
+      "scan_matches_actual": true,
+      "gain": -810
+    },
+    {
+      "drop": "lcnt_merchant_1d",
+      "score": 491180,
+      "threshold": 0.024954516183330933,
+      "scan_score": 491180,
+      "scan_matches_actual": true,
+      "gain": -890
+    },
+    {
+      "drop": "rel_category_1d",
+      "score": 490750,
+      "threshold": 0.018284624983303688,
+      "scan_score": 490750,
+      "scan_matches_actual": true,
+      "gain": -1320
+    },
+    {
+      "drop": "cnt_24h",
+      "score": 490700,
+      "threshold": 0.016263288706147135,
+      "scan_score": 490700,
+      "scan_matches_actual": true,
+      "gain": -1370
+    },
+    {
+      "drop": "rel_state_7d",
+      "score": 490540,
+      "gain": -1530,
+      "threshold": 0.02300841944297852,
+      "scan_score": 490540,
+      "scan_matches_actual": true,
+      "period_scores": [
+        64265,
+        79590,
+        87815,
+        93075,
+        88950,
+        76845
+      ]
+    },
+    {
+      "drop": "lcnt_merchant_7d",
+      "score": 490520,
+      "threshold": 0.020730686714037785,
+      "scan_score": 490520,
+      "scan_matches_actual": true,
+      "gain": -1550
+    },
+    {
+      "drop": "rel_state_1d",
+      "score": 490520,
+      "gain": -1550,
+      "threshold": 0.02419159669275258,
+      "scan_score": 490520,
+      "scan_matches_actual": true,
+      "period_scores": [
+        64760,
+        79375,
+        87850,
+        92890,
+        88860,
+        76785
+      ]
+    },
+    {
+      "drop": "secs_since_prev",
+      "score": 490505,
+      "threshold": 0.02161472259446379,
+      "scan_score": 490505,
+      "scan_matches_actual": true,
+      "gain": -1565
+    },
+    {
+      "drop": "lcnt_category_1d",
+      "score": 490420,
+      "threshold": 0.03075411849021265,
+      "scan_score": 490420,
+      "scan_matches_actual": true,
+      "gain": -1650
+    },
+    {
+      "drop": "rel_hour_1d",
+      "score": 490360,
+      "threshold": 0.02207511914422088,
+      "scan_score": 490360,
+      "scan_matches_actual": true,
+      "gain": -1710
+    },
+    {
+      "drop": "dow",
+      "score": 490345,
+      "threshold": 0.012764179636812159,
+      "scan_score": 490345,
+      "scan_matches_actual": true,
+      "gain": -1725
+    },
+    {
+      "drop": "dist_home_merch",
+      "score": 490155,
+      "threshold": 0.023650463502385335,
+      "scan_score": 490155,
+      "scan_matches_actual": true,
+      "gain": -1915
+    },
+    {
+      "drop": "lcnt_category_7d",
+      "score": 490040,
+      "threshold": 0.02204453561775841,
+      "scan_score": 490040,
+      "scan_matches_actual": true,
+      "gain": -2030
+    },
+    {
+      "drop": "new_category",
+      "score": 490010,
+      "threshold": 0.03314429086047203,
+      "scan_score": 490010,
+      "scan_matches_actual": true,
+      "gain": -2060
+    },
+    {
+      "drop": "lcnt_hour_1d",
+      "score": 489930,
+      "threshold": 0.018419849595085535,
+      "scan_score": 489930,
+      "scan_matches_actual": true,
+      "gain": -2140
+    },
+    {
+      "drop": "mean_amt_prior",
+      "score": 489830,
+      "threshold": 0.01618097222929014,
+      "scan_score": 489830,
+      "scan_matches_actual": true,
+      "gain": -2240
+    },
+    {
+      "drop": "is_weekend",
+      "score": 489715,
+      "threshold": 0.024154461113153128,
+      "scan_score": 489715,
+      "scan_matches_actual": true,
+      "gain": -2355
+    },
+    {
+      "drop": "rel_merchant_7d",
+      "score": 489700,
+      "threshold": 0.02927389783664261,
+      "scan_score": 489700,
+      "scan_matches_actual": true,
+      "gain": -2370
+    },
+    {
+      "drop": "nmerch_24h",
+      "score": 489465,
+      "gain": -2605,
+      "threshold": 0.014864961961829369,
+      "scan_score": 489465,
+      "scan_matches_actual": true,
+      "period_scores": [
+        64130,
+        80125,
+        87615,
+        92720,
+        88150,
+        76725
+      ]
+    },
+    {
+      "drop": "category",
+      "score": 489390,
+      "threshold": 0.02101956094393876,
+      "scan_score": 489390,
+      "scan_matches_actual": true,
+      "gain": -2680
+    },
+    {
+      "drop": "sum_24h",
+      "score": 488930,
+      "threshold": 0.018554755268972413,
+      "scan_score": 488930,
+      "scan_matches_actual": true,
+      "gain": -3140
+    },
+    {
+      "drop": "hour",
+      "score": 487620,
+      "threshold": 0.035023331129359396,
+      "scan_score": 487620,
+      "scan_matches_actual": true,
+      "gain": -4450
+    }
+  ],
+  "remaining_untested": [
+    "rel_hour_7d",
+    "lcnt_hour_7d",
+    "lcnt_state_1d",
+    "lcnt_state_7d",
+    "rel_job_1d",
+    "lcnt_job_1d",
+    "rel_job_7d",
+    "lcnt_job_7d",
+    "card_max_prior",
+    "amt_over_max",
+    "ncat_24h",
+    "secs_same_cat",
+    "amt_rank_card",
+    "std_amt_prior",
+    "amt_z",
+    "night_frac_prior",
+    "mean_amt_7d",
+    "amt_ratio_7d",
+    "cat_lamt_7d"
+  ],
+  "no_automatic_deletion": true
+}

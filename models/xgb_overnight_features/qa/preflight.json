@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "baseline_exact_score": 255625,
+  "initial_inputs": 32,
+  "first_batch_features": 147,
+  "second_batch_declared": 47,
+  "first_round_fits": 735,
+  "baseline_reused_fits": 5,
+  "workers": 6,
+  "threads": 4,
+  "no_test": true
+}

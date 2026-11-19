@@ -1,0 +1,33 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "columns": {
+    "tc_near_amount_category_24h_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb30_targeted_context\\columns\\tc_near_amount_category_24h_count.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "sha256": "3b4205180ac7d3ca675a5ca607914916cb3826ee8d3a74334ea62830b9283eac"
+    },
+    "tc_near_amount_category_recency": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb30_targeted_context\\columns\\tc_near_amount_category_recency.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "sha256": "1f4a8827ba2a54e7408426881b4bcc56b5688207ee551a0b842224a626cf896e"
+    },
+    "tc_recent_amount_dispersion_change": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb30_targeted_context\\columns\\tc_recent_amount_dispersion_change.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "sha256": "ce68535bdc8e60cb78b6239da7bbf999db4395de1130b6fdad1dd705236cfde3"
+    }
+  },
+  "source_sha256": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+  "builder_sha256": "934f8127d0e41a52b5c709a24ea18ee74a9bc5619572fc4f94dc17ce143d83a3",
+  "toy_literal": true,
+  "real_points": 30,
+  "same_second_excluded": true,
+  "prefix_rows": 1161367,
+  "label_rejected": true,
+  "no_test": true,
+  "customer_identity_matches_baseline_past_count": true
+}

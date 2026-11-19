@@ -1,0 +1,21 @@
+{
+  "hashes": {
+    "models/category_frequency_depth/protocol.json": "f792f230713992d9a5000462d9c55f1c6f1482144c6b06770f329690b84da547",
+    "models/category_frequency_depth/run_interaction.py": "bac1f6841ad5c984bf091f96486c04a2fbb888f16fd4ad682737bff50686a564",
+    "models/context_retuning/selected_models.json": "af425e897bcc299e3a41e302ccdcec0b5f51b1ec32dc28d2b67a88742a42395b",
+    "models/context_retuning/qa/verification.json": "a6de4b4ce7feb185e7817fbae782214437e4f7cf195a0e421e3267252b395587",
+    "models/new_context/run.py": "b90bdfcbbab9d43637009dd0e501d1f7cfd1d67684463b49fb61dbf9ae126f5f",
+    "models/new_context/features.py": "ef3ec98575a99dbb4d7b8851ee241089691cdabd8e7c08ede21c6cd816ad475e",
+    "models/new_context/new_features.pkl": "79692c7726b07e73d2691e64bc1b3a9ed5cddf4cc859a14eee2b451e86f3eaba",
+    "models/new_context/qa/feature_checks.json": "484b9751b71e22e0f9a433f1814c849afe7ad6dd8ad4b51d267f2a622b0eaab6",
+    "models/selected_feature_engineering/feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "models/capacity_comparison/model_io.py": "252d97e8539384e8151ab30dedc7a11944f2326a9349bb2fe5d11402525440d3",
+    "models/core_baseline/run_core.py": "91f1bd43c2daf7fdd74828dbff8c5f859f1bcdda1a846aad4712947cd727e5a6",
+    "fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal/result.json": "461a534bcb2d6320ac58ddbf80ebf5ae77b9c1a9f67a9197a2cba79be87c4a24",
+    "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal/D1_scores.npz": "d8d9d951739989dfeec10731419b78bb1e7d1e9c37e69f1b865fc2e21d92bd68",
+    "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal/D2_scores.npz": "dbd1422b73c74761dc6d33f7501dd301c6c2d9b949ab037ff7b8576ca0c39227",
+    "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal/D3_scores.npz": "da63543c05a3fe6ecc6ee58ee9e4f33a0812f8621b8ace570480a4f93d77bfd0"
+  },
+  "started_utc": "2026-10-23T19:05:24.938719+00:00"
+}

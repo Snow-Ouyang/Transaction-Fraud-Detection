@@ -1,0 +1,511 @@
+{
+  "columns": {
+    "hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_029.npy",
+      "categorical": true,
+      "dtype": "<U2",
+      "source_path": "columns/feature_029.npy"
+    },
+    "amount_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_004.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_004.npy"
+    },
+    "has_customer_history": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\has_customer_history.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_027.npy"
+    },
+    "past_mean_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_040.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_040.npy"
+    },
+    "gap_seconds": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_016.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_016.npy"
+    },
+    "count_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_013.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_013.npy"
+    },
+    "new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\new_merchant.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_038.npy"
+    },
+    "mean_7d_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_035.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_035.npy"
+    },
+    "amount_to_shrunk_category_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_005.npy"
+    },
+    "amount_excess_recent7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_002.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_002.npy"
+    },
+    "amount_excess_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_excess_category.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_000.npy"
+    },
+    "gap_recent_activity_scale": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_015.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_015.npy"
+    },
+    "category_mean_to_personal_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\category_mean_to_personal_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_009.npy"
+    },
+    "category_mean_to_recent_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_010.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_010.npy"
+    },
+    "category_history_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_008.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_008.npy"
+    },
+    "supported_category_amount_deviation": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\supported_category_amount_deviation.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_101.npy"
+    },
+    "hour_cos": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_031.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_031.npy"
+    },
+    "global_category_logmean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\global_category_logmean_7d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_018.npy"
+    },
+    "logamt_vs_global_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_034.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_034.npy"
+    },
+    "personal_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_max_prior.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_093.npy"
+    },
+    "amt_over_personal_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_007.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_007.npy"
+    },
+    "personal_std_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_097.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_097.npy"
+    },
+    "personal_amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_092.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_092.npy"
+    },
+    "personal_nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_096.npy"
+    },
+    "personal_ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_094.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_094.npy"
+    },
+    "seconds_same_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\seconds_same_category.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_100.npy"
+    },
+    "personal_amt_rank": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_091.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_091.npy"
+    },
+    "personal_night_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_095.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_095.npy"
+    },
+    "home_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_028.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_028.npy"
+    },
+    "previous_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_099.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_099.npy"
+    },
+    "merchant_speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_037.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_037.npy"
+    },
+    "peer__lcnt_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\peer__lcnt_merchant_1d.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_064.npy"
+    },
+    "amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_006.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_006.npy"
+    },
+    "past_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_039.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_039.npy"
+    },
+    "merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_036.npy",
+      "categorical": true,
+      "dtype": "<U43",
+      "source_path": "columns/feature_036.npy"
+    },
+    "amount_to_mean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_003.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_003.npy"
+    },
+    "category_past_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_011.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_011.npy"
+    },
+    "hour_activity_acceleration": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_030.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_030.npy"
+    },
+    "hour_sin": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_032.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_032.npy"
+    },
+    "personal_sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_098.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_098.npy"
+    },
+    "global_state_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_025.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_025.npy"
+    },
+    "peer__rel_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_076.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_076.npy"
+    },
+    "nf_seq_last5_category_diversity": {
+      "name": "nf_seq_last5_category_diversity",
+      "family": "sequence",
+      "metric": "last5_category_diversity",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_last5_category_diversity.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_last5_mean_regime": {
+      "name": "nf_last5_mean_regime",
+      "family": "last",
+      "k": 5,
+      "metric": "mean_regime",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_last5_mean_regime.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_seq_previous_amount_z": {
+      "name": "nf_seq_previous_amount_z",
+      "family": "sequence",
+      "metric": "previous_amount_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_previous_amount_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "bc3_category_past_share_transition_context_z": {
+      "name": "bc3_category_past_share_transition_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "transition",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32"
+    },
+    "bc1_peer__rel_category_1d_z10": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc1_peer__rel_category_1d_z10.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "bc2_personal_night_share_stress_current_x5": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc2_personal_night_share_stress_current_x5.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_person_merchant_weekend_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_person_merchant_weekend_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_sequence_merchant_repeat_run": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_sequence_merchant_repeat_run.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_global_merchant_band_rate7_vs23": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_global_merchant_band_rate7_vs23.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_max_ratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_max_ratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cat_band_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cat_band_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cell_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cell_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_merchant_logcount": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_merchant_logcount.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_weekday_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_weekday_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_30d_sum_daily_relative": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_30d_sum_daily_relative.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_3d_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_3d_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_6h_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_6h_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_demographic_category_diversity5_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_demographic_category_diversity5_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_occupation_short_amount_regime_delta": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_occupation_short_amount_regime_delta.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "sq_category_js5_vs20": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\sq_category_js5_vs20.npy",
+      "dtype": "float32",
+      "categorical": false
+    }
+  },
+  "hashes": {
+    "models\\block_feature_selection\\columns\\feature_029.npy": "d2ede5852f30373a70cc187bc325fc66143303d71f2cea2a653cdbbb006afb3f",
+    "models\\block_feature_selection\\columns\\feature_004.npy": "05c3f6a7721f777f99442d47599e1dc9fdcd494944190956fa54e3f7a33e132a",
+    "models\\catboost40_revisit\\columns\\has_customer_history.npy": "8bf7136843cb257916ce2b444b4c993948a2bd80ead85bdba72ce25702c78c63",
+    "models\\block_feature_selection\\columns\\feature_040.npy": "81bdf201e01cc35cc45efb87a152a217bc727359a561741befc6fa87651235fa",
+    "models\\block_feature_selection\\columns\\feature_016.npy": "e71b0bd8498194b2ed76432408dd3c8aa837b61cab13d5003e661ec58cb561fd",
+    "models\\block_feature_selection\\columns\\feature_013.npy": "3279cd778a307e686927f30071dadb6ef39986c2a3f7d657f238999d9967a478",
+    "models\\catboost40_revisit\\columns\\new_merchant.npy": "11753726d5f6f06cd5c29c8730040536a73c23f534b3dde5e888635bcd6380b1",
+    "models\\block_feature_selection\\columns\\feature_035.npy": "ad1c2f0c1fc1e70508f748abd8acb38c7b363836b738a84f409fadfb0d2012a6",
+    "models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy": "43b57f4d07180464f0578b16a1f37b1e51d13980277ec991c59af50b39abe9b9",
+    "models\\block_feature_selection\\columns\\feature_002.npy": "4ff7fe47ffe3e2f15b85f0bfb1469c1f4e8d3fbb9a97c5b0e6047084e4ced207",
+    "models\\catboost40_revisit\\columns\\amount_excess_category.npy": "3a4071ed0f11752c7b3037ac9b117d25397ec812f405b212ceb7b31303d5727a",
+    "models\\block_feature_selection\\columns\\feature_015.npy": "21e1707963992b8bdaf1fa6af3dc943b5e171cbcbbe9dead8fefab5bbf7b6f10",
+    "models\\catboost40_revisit\\columns\\category_mean_to_personal_mean.npy": "69e358998583c060280753d0b97710868607bb149adbbd1f79eb2438f01aae5b",
+    "models\\block_feature_selection\\columns\\feature_010.npy": "857804a49253d829021f4e9afa570a074c059e7cb6352240589e9cde97ac51a1",
+    "models\\block_feature_selection\\columns\\feature_008.npy": "297ffa7663d18a43220563e4b1faee633eb1fb67db65ca17b07b612553b6fa45",
+    "models\\catboost40_revisit\\columns\\supported_category_amount_deviation.npy": "6e94d23e385aadd7bfdba67e2b58c2c1335ecd770a770e9505b7839086ded753",
+    "models\\block_feature_selection\\columns\\feature_031.npy": "feff49eaad40f310cd2c708ff63161cf57319aa1b28cd653d7627a15f4bab041",
+    "models\\catboost40_revisit\\columns\\global_category_logmean_7d.npy": "a8b45db8774b5447feba63693bacebc35e0d196bb554f72df3bec1dbd9aeda58",
+    "models\\block_feature_selection\\columns\\feature_034.npy": "8b1c42a9a68d6a1d9f155f04ac82a83e929d6492f903662f5fafee8ccb37db0b",
+    "models\\catboost40_revisit\\columns\\personal_max_prior.npy": "8c75dabaec0842943dfa634b24bb4424910d5b3ace58ea8e04d2fdb45b606edf",
+    "models\\block_feature_selection\\columns\\feature_007.npy": "ed8a366a5226070f017a59160ae0fe9235e0866b6d1aa55e1bebd89b9c745891",
+    "models\\block_feature_selection\\columns\\feature_097.npy": "9a5952ada36a30bacc7519bafbaa81af96d883997f9c8b4d069125462f113d1a",
+    "models\\block_feature_selection\\columns\\feature_092.npy": "2ab2b2441b4c18354dba57731ebbb11dd059cb35fdfd7149df33d80ccb3aa30c",
+    "models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy": "4f69299fc6e1298e89db5507a654857f9e8aee660584ddf5988be8ba1a50b6ad",
+    "models\\block_feature_selection\\columns\\feature_094.npy": "f891ad300081426d6826f84ed06305c34fc0251e6edf6f5726e01da632f24552",
+    "models\\catboost40_revisit\\columns\\seconds_same_category.npy": "680f6a7906b67ea9b1a27de67e8e231e1f498f5e76b960f9bdeec79cade08c4a",
+    "models\\block_feature_selection\\columns\\feature_091.npy": "1c0acb7b98bd0edda59028555261ebd44debb94c2095e7fb7415dc260cc69139",
+    "models\\block_feature_selection\\columns\\feature_095.npy": "c9a1797c044f4cdacd751cca16921f8be7a39fbbe81fff06f8490f95c3a4c1cc",
+    "models\\block_feature_selection\\columns\\feature_028.npy": "80fc94e18534680fefa2c4088881be61f6869834254d3e9f1403c17a9f0e49b2",
+    "models\\block_feature_selection\\columns\\feature_099.npy": "972879c7bad5326aedbf915611016181075a16681a380a8474f521958435aaef",
+    "models\\block_feature_selection\\columns\\feature_037.npy": "7a5f7747e8f4a3d69f600d5956b58b7e5ded1eaa6dd618b952af62fe2d4ed311",
+    "models\\catboost40_revisit\\columns\\peer__lcnt_merchant_1d.npy": "1423f4b28de0fb98ed68a70992474f8b4d7b215f4ec386c9505b4df10cf04655",
+    "models\\block_feature_selection\\columns\\feature_006.npy": "664eb6a5b8bedc78a81db50a81abcc7fc8d5d837bdce6b59582a6fe026e9e8b2",
+    "models\\block_feature_selection\\columns\\feature_039.npy": "c322f60a2b7b104669951f6d1680b7a6087f7bf132ccbd7c5753139a3d296acc",
+    "models\\block_feature_selection\\columns\\feature_036.npy": "c54100433200453d670721fbc26a7f12cb4db735fa8839f78fb72180b7220a6a",
+    "models\\block_feature_selection\\columns\\feature_003.npy": "fbe3ac59b31e1ca0dba8a420206aec41ec413183f28657610e417906d026f4bc",
+    "models\\block_feature_selection\\columns\\feature_011.npy": "18b32171e3543d106708a0e0680bee8cfc7848b94674279aeaefa303bcbd6040",
+    "models\\block_feature_selection\\columns\\feature_030.npy": "72176c45a7957db953169a9e9ddcfbe18a275e177334ec5407ce34dd4e60ddb7",
+    "models\\block_feature_selection\\columns\\feature_032.npy": "85cdb0940dc1196b12ff9aaaa5f41d42021e498db1687fd1b1603e8fc8e1a351",
+    "models\\block_feature_selection\\columns\\feature_098.npy": "7f3ce184f00e8ff1ac36e112f50ced316f30e38b5edba0e9ede2d57ccc4c47a5",
+    "models\\block_feature_selection\\columns\\feature_025.npy": "6cad55fbd3a26980449c0276d0fd54e32702e55b23846210e91a873e4de512e2",
+    "models\\block_feature_selection\\columns\\feature_076.npy": "e5e17dbb3dd5ab51d8569d3c0ac1587c352d0938f64872d4692810c22871c3e9",
+    "models\\xgb_overnight_features\\columns\\nf_seq_last5_category_diversity.npy": "015cca9950e02f2e25a119f67150fc1c8eddea3a70fb9e9c436113cb0a4f4ffd",
+    "models\\xgb_overnight_features\\columns\\nf_last5_mean_regime.npy": "2e075d822ab2d61d392de6a269dfa35211b3751054151bcdd05c1f6380aaae30",
+    "models\\xgb_overnight_features\\columns\\nf_seq_previous_amount_z.npy": "4b1ae6e54cc0739d4545e7701009ab0975307f7b8396b8b705296a5222742251",
+    "models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_transition_context_z.npy": "fd932e86510f4452ee368815a319213f3e34a5ae5cdd02f817d3e54a6200df93",
+    "models\\catboost_postprune_additions\\columns\\bc1_peer__rel_category_1d_z10.npy": "d7aa63f8c70e41983a16460b901b6a1dc7b134c5525dda34f589fb5d31b3b589",
+    "models\\catboost_postprune_additions\\columns\\bc2_personal_night_share_stress_current_x5.npy": "a79962f38bd6235e855ac4d64eb28dd7a900a4359ab6029754dfe65d5e73c064",
+    "models\\catboost_postprune_additions\\columns\\n2_person_merchant_weekend_shrunk_z.npy": "d1191a1a58a2ead19c39f41e73cd86d78b2b2281f5bdef6e45a711230b074767",
+    "models\\catboost_postprune_additions\\columns\\n2_sequence_merchant_repeat_run.npy": "c646496069f30277fbdb52c7377e3914f4fc42bc213c27995227c2f01d9d2569",
+    "models\\catboost_postprune_additions\\columns\\nf_global_merchant_band_rate7_vs23.npy": "9f36fdbc3efdf493e6844b0f63774b751ec6f24cd1f52899e7ed8dc45a488fb1",
+    "models\\catboost_postprune_additions\\columns\\nf_last20_max_ratio.npy": "342cbc31c31eb50332ea554b60c94dfebb81d57c339bb9b4d3a01f391aa57e0b",
+    "models\\catboost_postprune_additions\\columns\\nf_last20_mean_logratio.npy": "ef832d7b89fdfbd7b753ba83f43bd4a906c46f6066f14d83add509dd10ee4784",
+    "models\\catboost_postprune_additions\\columns\\nf_person_cat_band_logcount7.npy": "caccffc04a0a0a5c7ace0c0450a8eec959edda5cdf4e342b1af8a59ea37fc471",
+    "models\\catboost_postprune_additions\\columns\\nf_person_cell_shrunk_z.npy": "0cbe93218989a8e3b89e1c079acdcb60c2de7db72c4a1d8a1021631259814a1a",
+    "models\\catboost_postprune_additions\\columns\\nf_person_merchant_logcount.npy": "3c4711c8b7b93f2a64ff5667091de6d71fda604faca56d977030e2ed85eab8a1",
+    "models\\catboost_postprune_additions\\columns\\nf_person_weekday_logcount7.npy": "cee0db9cc827a1176008cb0181b09a22f27ee9cc4ee87f545371022b39d51d44",
+    "models\\catboost_postprune_additions\\columns\\nf_window_30d_sum_daily_relative.npy": "09dccaa2f1aed8ec7a954eb013d982b15ac156e3118373454eff711177c9c92e",
+    "models\\catboost_postprune_additions\\columns\\nf_window_3d_mean_logratio.npy": "363cb27d7cdfe68da43e61ab92a53b0612099834278545142701877445805f58",
+    "models\\catboost_postprune_additions\\columns\\nf_window_6h_mean_logratio.npy": "9cf975fa9d5dac852d3e5c79b0cefdaa0ff7ae70c6f0e644e7e30edec66af48b",
+    "models\\catboost_postprune_additions\\columns\\pb_demographic_category_diversity5_z.npy": "b4ff834a25b4953f56c9c481e3c974d8226ece39bdd47f3a8ac1fc0a7fba6383",
+    "models\\catboost_postprune_additions\\columns\\pb_occupation_short_amount_regime_delta.npy": "10fd2cd969a56b1e64a2098f0d872bac19ffeaaa4c62025347b2a448b8a8e7df",
+    "models\\catboost_postprune_additions\\columns\\sq_category_js5_vs20.npy": "0b9f1f3c58261da3b0d2f6fc23f90540a07e98c9af56f436d1da6cbfc82d2152"
+  },
+  "source_hashes": {
+    "models\\catboost_postprune_additions\\prepare_features.py": "4af2e370f4d15e368026bfd2358e4d26d8ddf121fbe7108716b89d11e277d0b3",
+    "models\\catboost_postprune_additions\\selected_builders.py": "cd0f9b6927ac0f131b1d8e877cd65f417004b7cef262f93cd22b6c339443185d",
+    "models\\catboost_postprune_additions\\candidate_pool.json": "00885d4852123692422e2a4eebdea5ce0fe6b5f8dd0a8f843de5d5ec68ef6f61",
+    "models\\catboost_postprune_additions\\candidate_lock.json": "397b3c7e782aa90fc65933b307b71b78203ad4995f07f2b8e12902350ea78ab7",
+    "fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "models\\xgb_overnight_features\\feature_manifest.json": "d0eb9dc44a8b3f052434661187f9bfe843fcae09198164ce3c79b68527cc56da",
+    "models\\xgb_overnight_features\\batch2\\feature_manifest.json": "da1555a32935c79880e3cb9b6d174aa132f8cfd2d8d0bb1f07063ec34ff286c0",
+    "models\\xgb_peer_behavior\\feature_manifest.json": "99b7696ddc3ee0a6a85dfa2fa85ccadf64884025f282b3541d792fb5d21e8e53",
+    "models\\xgb_sequence_screened\\feature_manifest.json": "2e4fea179c09644c196259dd08b62a6e30be8cd19f423e7ccb449393dbec8798",
+    "models\\xgb29_behavior_campaign\\batch1\\feature_manifest.json": "df92e1b82bdfba0af70982ecf603f22ee2146455c460224934c7be0f8d2a2b3a",
+    "models\\xgb29_behavior_campaign\\batch2\\feature_manifest.json": "ebe5a8af4a43046bd364637a262f57d3374309b657bf1d984a9c82af2fd9cbe5",
+    "models\\xgb_overnight_features\\qa\\post_run_audit.json": "40e96cf6d335c030ae3c10a1b4b2a9b30b58660b0d7f1d010f4f00ba26f6ffca",
+    "models\\xgb_overnight_features\\audit_completion.py": "18723323f69a0db13bc8e573e9fe37abcd95e4616dd7ed2b33270d4cde9c76c5",
+    "models\\xgb_overnight_features\\features.py": "b73e01edc9d682c4886d4d1b549f3f50e021353710b7b4f3f89314729e40cf09",
+    "models\\xgb_overnight_features\\prepare_features.py": "26f39eeb5f97b2c0a1eb85a424247582dd0839334ffc9a82658a0b919b6e0cc0",
+    "models\\xgb_overnight_features\\run_campaign.py": "dd14dfd3507588b18f160f16e95dea3fd147d4b49dfb7b24f50307fcf5e53e4c",
+    "models\\xgb_overnight_features\\batch2\\features.py": "3cf2c7260ca3390b310a2f32faa867c6295f2f3b711cd3d100c3617de6a777f2",
+    "models\\xgb_overnight_features\\batch2\\prepare_batch2.py": "c22f3e373c6ed0839b757e2aef57d6ce14a7e0b93fcc2992399140cd60226634",
+    "models\\xgb_peer_behavior\\qa\\post_run_audit.json": "ff472f38987608541baf688edc4b03016663a1ae1512bb1f0a30f83ee3206ee8",
+    "models\\xgb_peer_behavior\\audit_completion.py": "ca455a64548fe141bc82f40e3c6d691a04634d99d5b07e263b34ac4740422f98",
+    "models\\xgb_peer_behavior\\features.py": "51af77414963059b7d4b1e0f2062ec6312cec41c35ae7bf20e61571955ccc562",
+    "models\\xgb_peer_behavior\\prepare_features.py": "00f6a4dced5e8e93c0fc80efc3e12ae13756f1d1e6d5d18da343117fe8b8c4e4",
+    "models\\xgb_peer_behavior\\resume_until_convergence.py": "6070482f1701b3377644c1b91e2ff5954fb3d1d88edbe7f81c1408ef03424020",
+    "models\\xgb_peer_behavior\\run_iteration.py": "14e7b754d59e1b61f524afcfc958a55f21b6b3bfedaac23983c6ebc0b1a8bef3",
+    "models\\xgb_sequence_screened\\qa\\post_run_audit.json": "dc80c5f3fdd27a88c4335623aa259af70077d7102600b26f48f60298cd7d1829",
+    "models\\xgb_sequence_screened\\audit_completion.py": "6d581b4ff93ef7684e5a2375265f65321f7e0419d9837198595ac5a27d71c303",
+    "models\\xgb_sequence_screened\\features.py": "f8b70c2096da9006e30c250882fcf9026d877120ba6999f34122b926f586c24d",
+    "models\\xgb_sequence_screened\\prepare_features.py": "d636e998b6e624fce54c29ab05bf5c37b66025c13748afb23c8cee089d3b63f5",
+    "models\\xgb_sequence_screened\\run_iteration.py": "5fe180813ad5a72a1e5428eed24da631512fe95ea1aed27dbe2debd8808cc0df",
+    "models\\xgb_sequence_screened\\run_pipeline.py": "b09d2567880b4955d8256f81c63c7fd27a12175ec035daf970f9cb359a02d4c2",
+    "models\\xgb29_behavior_campaign\\qa\\post_run_audit.json": "a1acf4d4e929bd8f9883596ad95bf5ece0d24977f9d342e7055df835285f6908",
+    "models\\xgb29_behavior_campaign\\audit_completion.py": "715e3bf363f5a985b2c12e65138738fdaba5337b0a6f770fa15a1cc6c78cc570",
+    "models\\xgb29_behavior_campaign\\features.py": "604c4876688e1c0ab7af6e4d01039102400ad768e8a737c6d2583c54b0e3974a",
+    "models\\xgb29_behavior_campaign\\prepare_batch.py": "b1306f2abdf4f45ff571fd4579fa9b97231753ca9fb5a8baa054aa858734ec5d",
+    "models\\xgb29_behavior_campaign\\run_campaign.py": "0268de7595a50f2c402511b6da8b260352e19fd7b8854cbca0e293cd1ba56218",
+    "models\\xgb29_behavior_campaign\\run_pipeline.py": "eea777205af4e84aee64947210abe497134edbcbdb1f6bd52d1fcc608d95625e",
+    "models\\xgb_transition_continuation\\qa\\post_run_audit.json": "ebc130ff7aab2fe87b28c86e2d34d211c726410e67bdeaffb87d99652a707f4e",
+    "models\\xgb_transition_continuation\\audit_completion.py": "25b0dc8f38a4c7ea687f2bb413c3cfbde23b3bf94126bcebf531c8d736350cd7",
+    "models\\xgb_transition_continuation\\features.py": "41a2fc4f5d9290f8b44d1db5c59ca19ec7a6214f2e2213fd8a4d16c41c26d03b",
+    "models\\xgb_transition_continuation\\prepare_batch.py": "d4bed39d3f9155a05d17d75f674d5202c4d1948649e2d56cf6210e3935c43bef",
+    "models\\xgb_transition_continuation\\run_campaign.py": "7f57eaeb906d73483ea4c4d659c051733af04fc6fbf090188c9510688d9a1715",
+    "models\\xgb_transition_continuation\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_cyclic_continuation\\qa\\post_run_audit.json": "fc23506bd9c00f8a0f4663c90c103ffc295cc63adea9b33c84f1bafb05e5f267",
+    "models\\xgb_cyclic_continuation\\audit_completion.py": "59206fa026e4f2117d24ea910b156777c42f7e290e0efd5587b36611b4834f21",
+    "models\\xgb_cyclic_continuation\\features.py": "f87890f3f2c5d585560a1dbb48ac5745437b807857fd17347c0fd47fce0f4b49",
+    "models\\xgb_cyclic_continuation\\prepare_batch.py": "d4bed39d3f9155a05d17d75f674d5202c4d1948649e2d56cf6210e3935c43bef",
+    "models\\xgb_cyclic_continuation\\run_campaign.py": "6bd1d7322716bb5d5646b976a1c585cc9326ed5027c8b05938a12670aaa1659f",
+    "models\\xgb_cyclic_continuation\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_spatial_continuation\\qa\\post_run_audit.json": "e3c7c181c6738d674879080393aeb14127037ae251731ce205ecdbf0fe487834",
+    "models\\xgb_spatial_continuation\\audit_completion.py": "fbff2f346561c9872d48a86cf27a9064a2d38328b408094695c5d8d1cbac1ae8",
+    "models\\xgb_spatial_continuation\\features.py": "849a4cdd9bf501492b187c0ff50a9a095b8f80b21f2e09d1ad3b266906b0c1b9",
+    "models\\xgb_spatial_continuation\\prepare_batch.py": "80e5a725a6b801bbb3d541088248145ea92a14c84c46203867a55a467f0b3bfb",
+    "models\\xgb_spatial_continuation\\run_campaign.py": "e8857987cb570e5877856f27bf7e3df2fc67913f38ad787c005847fd013246ec",
+    "models\\xgb_spatial_continuation\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_population_network\\qa\\post_run_audit.json": "dccba36847e7100efe88ef70aebe162727fb96bfbea83c79f350e1aedf2b3444",
+    "models\\xgb_population_network\\audit_completion.py": "16302c9cf5419eb7579f41498718776b86087fe1d037a5aee840ecb3d7df89fe",
+    "models\\xgb_population_network\\features.py": "a5c69b192090202a1a5d29b609edb95a0d79e0fbc3edca664943e9c92f93f271",
+    "models\\xgb_population_network\\prepare_batch.py": "da2cada4e91aa7d99e1dd8295085a54b6538b14b2620df9de676b24635bf285a",
+    "models\\xgb_population_network\\run_campaign.py": "bd9ba8b29636d0e3b7626af79ee87f9b2a7df4d6f18586d3fe011d025b45dcf9",
+    "models\\xgb_population_network\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd",
+    "models\\xgb_error_driven_single_add\\qa\\post_run_audit.json": "82b805605229b5511f2b0abdea7b34989d23e109991d94d97f1a6c8113d6e8a2",
+    "models\\xgb_error_driven_single_add\\audit_completion.py": "b3e2e1913988729d3d63e0fbc819ecd96e5310a33054234c3706dbf918b7cad9",
+    "models\\xgb_error_driven_single_add\\features.py": "b8a4e8f2f9f9b18e16612edeb93e1f3a2e9d660aa3d2cf251eb386f5ff712bfd",
+    "models\\xgb_error_driven_single_add\\prepare_batch.py": "7b3706d0fd36da76737dccfef9b94d6d642a96ecbdfbbeb54c5486fc149ebf71",
+    "models\\xgb_error_driven_single_add\\run_campaign.py": "e3af55722934352468f88d40bed9935b54740fc96aa10636520ee1699b09404d",
+    "models\\xgb_error_driven_single_add\\run_pipeline.py": "7c1592540907ba148ef6a42a5d4bc59f1932bde3b7340d5c5c55f2d18f6ec7fd"
+  }
+}

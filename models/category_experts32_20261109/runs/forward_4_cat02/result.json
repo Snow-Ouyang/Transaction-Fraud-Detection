@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "forward",
+    "k": 4,
+    "category": "gas_transport",
+    "category_index": 2,
+    "n0": 120281,
+    "n1": 627,
+    "target_n": 172,
+    "expert": true,
+    "alpha": 0.8624484181568088,
+    "run_id": "forward_4_cat02"
+  },
+  "fit_n": 120908,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 9.569951900000888,
+  "fit_ID_sha256": "422396d6f7adee4bce0b113bf7020c87c50ad128b6c4e1a2446fb4281e23f4a6",
+  "score_sha256": "2599c652f898ebf7f3a3c3aa197bbff6aa0047804ad7fbb20de032af2bab92cb",
+  "schema_sha256": "da2649d623b4356e6bf0f087d6c53a5621c0ed31be4169ff225a7093c241705e",
+  "native_sha256": "72d0185434cc31cb9d38d294dbd15246d947d2970ed11870df795bd7132b68ea"
+}

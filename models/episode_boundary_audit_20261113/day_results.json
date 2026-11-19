@@ -1,0 +1,22 @@
+{
+  "Test": {
+    "flagged_outside_decisive": 54
+  },
+  "Train": {
+    "true_day_span": {
+      "1": 1066,
+      "0": 17,
+      "2": 4
+    },
+    "outside_decisive_fraud": 8,
+    "outside_decisive_normal": 1222493,
+    "outside_decisive_near": [
+      8,
+      9619
+    ],
+    "on_true_days": [
+      10593,
+      0
+    ]
+  }
+}

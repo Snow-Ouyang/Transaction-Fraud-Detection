@@ -1,0 +1,173 @@
+[
+  {
+    "variant": "baseline35",
+    "removed": [],
+    "inputs": 35,
+    "score": 260195,
+    "gain_vs35": 0,
+    "outer_score_gains": [
+      0,
+      0,
+      0
+    ],
+    "metrics": {
+      "n": 720005,
+      "fraud": 5269,
+      "normal": 714736,
+      "threshold": null,
+      "TP": 5258,
+      "FP": 321,
+      "FN": 11,
+      "TN": 714415,
+      "flags": 5579,
+      "utility": 260195,
+      "always_normal_utility": -526900,
+      "delta_vs_always_normal": 787095,
+      "utility_per_10000": 3613.7943486503564,
+      "delta_per_10000": 10931.799084728576,
+      "precision": 0.9424628069546513,
+      "recall": 0.9979123173277662,
+      "false_positive_rate": 0.00044911687672091516,
+      "false_positives_per_10000_normal": 4.491168767209151,
+      "accuracy": 0.9995388920910272,
+      "f1": 0.9693952802359882,
+      "average_precision": 0.9989902448782613,
+      "roc_auc": 0.9998765653440479,
+      "logloss": 0.0004345288005597195,
+      "brier_score": 0.00010470766472783026,
+      "true_positive_gain": 262900,
+      "false_negative_cost": -1100,
+      "false_positive_cost": -1605
+    }
+  },
+  {
+    "variant": "drop_regime",
+    "removed": [
+      "nf_last5_mean_regime"
+    ],
+    "inputs": 34,
+    "score": 259690,
+    "gain_vs35": -505,
+    "outer_score_gains": [
+      -370,
+      -125,
+      -10
+    ],
+    "metrics": {
+      "n": 720005,
+      "fraud": 5269,
+      "normal": 714736,
+      "threshold": null,
+      "TP": 5254,
+      "FP": 302,
+      "FN": 15,
+      "TN": 714434,
+      "flags": 5556,
+      "utility": 259690,
+      "always_normal_utility": -526900,
+      "delta_vs_always_normal": 786590,
+      "utility_per_10000": 3606.780508468691,
+      "delta_per_10000": 10924.785244546913,
+      "precision": 0.9456443484521239,
+      "recall": 0.9971531599924084,
+      "false_positive_rate": 0.00042253363479662423,
+      "false_positives_per_10000_normal": 4.225336347966242,
+      "accuracy": 0.9995597252796855,
+      "f1": 0.970715935334873,
+      "average_precision": 0.9990016373045301,
+      "roc_auc": 0.9998597488432531,
+      "logloss": 0.00043616811744615205,
+      "brier_score": 0.00010357210481725338,
+      "true_positive_gain": 262700,
+      "false_negative_cost": -1500,
+      "false_positive_cost": -1510
+    }
+  },
+  {
+    "variant": "drop_prev_z",
+    "removed": [
+      "nf_seq_previous_amount_z"
+    ],
+    "inputs": 34,
+    "score": 259760,
+    "gain_vs35": -435,
+    "outer_score_gains": [
+      -145,
+      -215,
+      -75
+    ],
+    "metrics": {
+      "n": 720005,
+      "fraud": 5269,
+      "normal": 714736,
+      "threshold": null,
+      "TP": 5253,
+      "FP": 258,
+      "FN": 16,
+      "TN": 714478,
+      "flags": 5511,
+      "utility": 259760,
+      "always_normal_utility": -526900,
+      "delta_vs_always_normal": 786660,
+      "utility_per_10000": 3607.752723939417,
+      "delta_per_10000": 10925.757460017638,
+      "precision": 0.9531845400108874,
+      "recall": 0.996963370658569,
+      "false_positive_rate": 0.0003609724429719505,
+      "false_positives_per_10000_normal": 3.609724429719505,
+      "accuracy": 0.999619447087173,
+      "f1": 0.974582560296846,
+      "average_precision": 0.9987631588972299,
+      "roc_auc": 0.9998450723105605,
+      "logloss": 0.000459028841954457,
+      "brier_score": 0.00010728949977458467,
+      "true_positive_gain": 262650,
+      "false_negative_cost": -1600,
+      "false_positive_cost": -1290
+    }
+  },
+  {
+    "variant": "drop_both",
+    "removed": [
+      "nf_last5_mean_regime",
+      "nf_seq_previous_amount_z"
+    ],
+    "inputs": 33,
+    "score": 259255,
+    "gain_vs35": -940,
+    "outer_score_gains": [
+      -405,
+      -260,
+      -275
+    ],
+    "metrics": {
+      "n": 720005,
+      "fraud": 5269,
+      "normal": 714736,
+      "threshold": null,
+      "TP": 5255,
+      "FP": 419,
+      "FN": 14,
+      "TN": 714317,
+      "flags": 5674,
+      "utility": 259255,
+      "always_normal_utility": -526900,
+      "delta_vs_always_normal": 786155,
+      "utility_per_10000": 3600.7388837577514,
+      "delta_per_10000": 10918.743619835974,
+      "precision": 0.9261543884384914,
+      "recall": 0.9973429493262479,
+      "false_positive_rate": 0.0005862304403304157,
+      "false_positives_per_10000_normal": 5.862304403304156,
+      "accuracy": 0.9993986152873938,
+      "f1": 0.960431325961802,
+      "average_precision": 0.9987979953368143,
+      "roc_auc": 0.9998608388753984,
+      "logloss": 0.000465375868189926,
+      "brier_score": 0.00010978032034039695,
+      "true_positive_gain": 262750,
+      "false_negative_cost": -1400,
+      "false_positive_cost": -2095
+    }
+  }
+]

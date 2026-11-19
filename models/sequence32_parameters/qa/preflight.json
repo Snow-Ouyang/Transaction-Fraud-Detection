@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "second_stage_only": true,
+  "inputs": 32,
+  "new_fits": 30,
+  "reused_baseline": 5
+}

@@ -1,0 +1,4 @@
+{
+  "reason": "Preflight source path points selected_model.json,not nonexistent aggregate results.json. Baseline probability verification had passed;failure before any manifest or training. No original campaign changed. Added inherited source feature manifest checks.",
+  "successful_fits": 0
+}

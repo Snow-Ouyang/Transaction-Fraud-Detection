@@ -1,0 +1,15 @@
+{
+  "status": "complete; QA passed; findings generated",
+  "workers": 6,
+  "native_threads_per_model": 4,
+  "total_fits": 114,
+  "total_configurations": 38,
+  "command": "C:/ProgramData/anaconda3/python.exe models/earlier_engineering_ablation/run_ablation.py",
+  "instruction": "No duplicate training. Do not repeatedly poll or read intermediate scores. Summarize only after all runs/QA. No submission/push/HPO. Resume completed folds if interrupted.",
+  "exec_session_id": 9017,
+  "summary_runs_automatically_after_success": true,
+  "next_stage": "models/context_addback/run_addback.py",
+  "next_stage_trigger": "Invoked automatically by post-QA summarize_findings.py",
+  "next_stage_authorized": true,
+  "completed_fits": 114
+}

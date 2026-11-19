@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "blocks": 6,
+  "baseline_scores": {
+    "catboost": 477600,
+    "xgboost": 492855
+  },
+  "counts": {
+    "catboost": {
+      "drop": 1,
+      "add": 39
+    },
+    "xgboost": {
+      "drop": 14,
+      "add": 25
+    }
+  },
+  "planned_core_configurations": 79,
+  "planned_core_fits": 474,
+  "reused_fast_and_high_baseline_fits": 24,
+  "checks": "Exact prior selected40/high-confirmation OOF ID,label,threshold,utility reconstruction; unchanged params/frozen candidate provenance; strict positive previous integer gain; present/absent filtering."
+}

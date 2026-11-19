@@ -1,0 +1,15 @@
+{
+  "all_passed": true,
+  "all_fits_revalidated": 1410,
+  "complete_rounds": 6,
+  "all_probability_ID_schema_native_hashes_verified": true,
+  "all_native_parameters_fixed": true,
+  "each_winner_thresholds_and_metrics_recomputed": true,
+  "positive_only_next_pools_exact": true,
+  "no_mechanical_union": true,
+  "selected_model_matches_last_winner": true,
+  "original_and_feature_sources_unchanged": true,
+  "pipeline_lock_released": true,
+  "no_training": true,
+  "no_official_test": true
+}

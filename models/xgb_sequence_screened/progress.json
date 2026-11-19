@@ -1,0 +1,13 @@
+{
+  "stage": "complete; final QA passed",
+  "batch": 1,
+  "round": 2,
+  "completed_fits": 85,
+  "current_inputs": 36,
+  "selected_additions": [
+    "sq_amount_order_corr10"
+  ],
+  "last_complete_score": 260420,
+  "updated_utc": "2026-10-26T02:22:17.047496+00:00",
+  "stop_reason": "NO_REMAINING_POSITIVE_CANDIDATES"
+}

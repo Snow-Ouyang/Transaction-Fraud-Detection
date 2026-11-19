@@ -1,0 +1,10 @@
+{
+  "status": "complete; QA passed",
+  "workers": 6,
+  "total_fits": 120,
+  "training_complete": true,
+  "qa_complete": true,
+  "qa_recovery": "finalize_results.py; float tolerance only; zero retraining",
+  "original_exec_session_id": 18716,
+  "findings": "models/context_retuning/FINDINGS.md"
+}

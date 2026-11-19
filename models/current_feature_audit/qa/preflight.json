@@ -1,0 +1,16 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "baselines": {
+    "catboost": 483335,
+    "xgboost": 494305
+  },
+  "configurations": 81,
+  "total_fold_evaluations": 486,
+  "new_fits": 474,
+  "reused_drop_fits": 12,
+  "baseline_fits_reused": 12,
+  "actual_submitted_parameters": true,
+  "eda_training_only": true,
+  "no_test_access": true
+}

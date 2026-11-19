@@ -1,0 +1,63 @@
+{
+  "all_passed": true,
+  "coverage_group_splits": 5,
+  "score_rows_exactly_once": true,
+  "independent_24h_isolation": true,
+  "all_roles_have14_normal_and_fraud_categories": true,
+  "no_coverage_models_trained": true,
+  "coverage_roles": [
+    {
+      "outer": 0,
+      "fit": 810594,
+      "calibration": 268946,
+      "score": 278003,
+      "purged_fit": 39060,
+      "purged_calibration": 6393
+    },
+    {
+      "outer": 1,
+      "fit": 806933,
+      "calibration": 275378,
+      "score": 275339,
+      "purged_fit": 38965,
+      "purged_calibration": 6381
+    },
+    {
+      "outer": 2,
+      "fit": 799765,
+      "calibration": 275503,
+      "score": 281759,
+      "purged_fit": 39232,
+      "purged_calibration": 6737
+    },
+    {
+      "outer": 3,
+      "fit": 795471,
+      "calibration": 279076,
+      "score": 282240,
+      "purged_fit": 39630,
+      "purged_calibration": 6579
+    },
+    {
+      "outer": 4,
+      "fit": 800039,
+      "calibration": 271193,
+      "score": 285655,
+      "purged_fit": 39299,
+      "purged_calibration": 6810
+    }
+  ],
+  "one_final32_fit": true,
+  "old_probability_replay_exact": true,
+  "old_CSV_replay_exact": true,
+  "unchanged_inputs_score_exact": true,
+  "threshold_curve_independent": true,
+  "native_schema_source_hashes": true,
+  "submission_ID_and_binary_format": true,
+  "changed_decisions": 57,
+  "flags_added": 45,
+  "flags_removed": 12,
+  "no_public_performance_claim": true,
+  "lock_released": true,
+  "audit_source_sha256": "df6607848a4ac376150e39c6d5c5b6fcd14d07c8760c79e94a44ac30a931c71e"
+}

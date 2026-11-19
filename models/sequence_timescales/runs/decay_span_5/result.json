@@ -1,0 +1,32 @@
+{
+  "name": "decay_span",
+  "k": 5,
+  "fit_n": 1161367,
+  "fit_seconds": 41.72127820000014,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "884ac61cdd1b1a2c73e774bb4db16c02c68f4d6a6352384b034a9b34ccc6ea87",
+  "schema_sha256": "b4af031fa78134346ea7db43759c70a768ceb7cd1cb7d9f2233607d285b25252",
+  "native_sha256": "4c24a744f5a039398107cbc53b83562fb2166ee0e54c2f67065b4e22e48ce645"
+}

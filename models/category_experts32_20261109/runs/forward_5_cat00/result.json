@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "forward",
+    "k": 5,
+    "category": "entertainment",
+    "category_index": 0,
+    "n0": 101625,
+    "n1": 241,
+    "target_n": 48,
+    "expert": true,
+    "alpha": 0.7067448680351907,
+    "run_id": "forward_5_cat00"
+  },
+  "fit_n": 101866,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 5.467584699999861,
+  "fit_ID_sha256": "c01a336362c3adab0f70654806bf20e61490c2d115204423559f85299c21ce11",
+  "score_sha256": "6b5da24f85457b931769b9416128a74601e3a853cb88c7949600585fcac94d28",
+  "schema_sha256": "eb4639cdff252e7663c4348934de92951c2b53ef91d68d4dd6b44330bb2b9553",
+  "native_sha256": "b6625da886c10aa66a38da92d058dcae935ee2ecf6348106f2de96e7feec67e1"
+}

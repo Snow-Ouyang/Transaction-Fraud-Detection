@@ -1,0 +1,21 @@
+{
+  "new_fits": 160,
+  "workers": 6,
+  "wait_this_turn": true,
+  "do_not_duplicate": true,
+  "baseline_local_score": 260415,
+  "status": "complete; 160 fits and independent post-run audit passed",
+  "baseline_inputs": 32,
+  "candidates": 32,
+  "threads": 4,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h"
+  ],
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb32_full_lofo/run_lofo.py",
+  "no_prediction_or_submission": true,
+  "controller_session": 62740,
+  "completed_utc": "2026-10-26T04:38:32.306861+00:00",
+  "post_run_audit_passed": true
+}

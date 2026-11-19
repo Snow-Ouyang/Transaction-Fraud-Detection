@@ -1,0 +1,13 @@
+{
+  "status": "waiting for prior priority completion and independent audit",
+  "pipeline_session": 29270,
+  "prior_session": 17683,
+  "baseline_score": 492070,
+  "configs": 5,
+  "workers": 3,
+  "threads": 4,
+  "default_score_tolerance": 200,
+  "minimum_speedup_fraction": 0.15,
+  "score_tolerance_user_question_pending": false,
+  "score_tolerance_user_confirmed": 200
+}

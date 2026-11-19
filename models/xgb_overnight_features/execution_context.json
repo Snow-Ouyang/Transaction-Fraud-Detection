@@ -1,0 +1,17 @@
+{
+  "do_not_duplicate": true,
+  "threads": 4,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb_overnight_features/run_campaign.py",
+  "feature_preparation_session": 52519,
+  "log": "models/xgb_overnight_features/execution.log",
+  "workers": 6,
+  "status": "complete; final QA passed",
+  "controller_session": 70205,
+  "automation_id": "xgboost",
+  "stop_reason": "BATCHES_EXHAUSTED",
+  "completed_utc": "2026-10-25T10:47:03.529391+00:00",
+  "post_run_audit": "qa/post_run_audit.json",
+  "post_run_audit_passed": true,
+  "post_run_audit_session": 54212,
+  "automation_deleted": true
+}

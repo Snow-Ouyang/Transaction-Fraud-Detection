@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "new_fit_records": 495,
+  "unique_complete_candidates": 99,
+  "completed_candidate_reviews": 113,
+  "partial_rounds": [],
+  "baseline_exact": 261195,
+  "score": 261650,
+  "gain": 455,
+  "first_stage_cache_frozen": true,
+  "fit_vocab_native_ID_probability_audits": true,
+  "monotonic_actual_measured_selection": true,
+  "source_hashes": true,
+  "source_sha256": "fc1d63d8a129f070b4c9e809e57ab9eccb55197ed602a92687af47b0ec7130ca",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.2.0"
+  },
+  "final_report_sha256": "0448d3abf1ff4fcdcf353c4bf9a01e1ad11be5f8a3c8e6eb446991659bb429c6"
+}

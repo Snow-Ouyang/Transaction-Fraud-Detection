@@ -1,0 +1,9 @@
+{
+  "status": "running",
+  "session_id": 32409,
+  "baseline_inputs": 35,
+  "baseline_score": 259850,
+  "new_fits": 39,
+  "reused_baseline_fits": 5,
+  "check_interval_minutes": 40
+}

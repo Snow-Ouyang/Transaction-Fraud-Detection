@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "new_fits": 109,
+  "baseline_exact": true,
+  "source_hashes": true,
+  "independent_cost_curves": 27
+}

@@ -1,0 +1,20 @@
+{
+  "status": "complete;145new+5reused fits and final audit passed",
+  "inputs": 30,
+  "local_baseline_score": 260755,
+  "public_score_user_reported": 150945,
+  "candidates": 30,
+  "new_fits": 145,
+  "reused_candidate_fits": 5,
+  "workers": 6,
+  "threads": 4,
+  "do_not_duplicate": true,
+  "no_prediction_or_submission": true,
+  "controller_session": 38190,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb30_context_full_lofo/run_pipeline.py",
+  "completed_utc": "2026-10-26T15:09:08.265210+00:00",
+  "post_run_audit_passed": true,
+  "baseline_retained": true,
+  "best_new_loss": 340,
+  "no_active_training": true
+}

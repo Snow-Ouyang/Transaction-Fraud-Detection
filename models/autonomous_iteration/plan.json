@@ -1,0 +1,43 @@
+{
+  "authorization": "User leaving and explicitly authorizes autonomous local model iteration, periodic completion checks, summaries and meaningful crosses involving previously weak/excluded inputs. Kaggle gate unchanged.",
+  "cadence": "Hourly heartbeat in this chat; silent when unchanged or training normally. Controller uses5minute file checks only to sequence dependency, without model-score reads.",
+  "current": {
+    "directory": "models/category_frequency_depth",
+    "session_id": 54607,
+    "fits": 21
+  },
+  "next": {
+    "directory": "models/unused_cross",
+    "groups": [
+      "demographic_category",
+      "job_category",
+      "state_category",
+      "population_category",
+      "hour_band_category",
+      "geographic_habit"
+    ],
+    "new_features": 24,
+    "groups_plus_union_per_family": 7,
+    "fits": 42,
+    "workers": 6,
+    "baseline": "CB completed factorial highest-mean candidate; XGB retained current40. Baseline sources/hparams frozen before next fit.",
+    "formulas": "Each peer group: category share/logcount and shrunk7day logamount deviation plus peer-vs-personal background. Geography: personal strict-past distance log deviations/z and speed x recent activity. Alpha20 fixed; all same-second events excluded.",
+    "construction": "Training data only; raw DOB/gender/job/state/population create coarse cohort contexts, never raw identity predictors; no target encoding or test labels. Build strict-past caches plus brute-force/tie/prefix/whitelist QA."
+  },
+  "phase2": {
+    "eligibility": "Selected highest-mean new-cross winner mean_gain>5 score/10000 and >=2/3 improved windows.",
+    "scope": "Conditionally delete each newly added natural group from that fixed winner; max6 group removals/family, max36 fits. Independent deletions do not mechanically combine.",
+    "if_no_stable_increment": "Report NO_STABLE_INCREMENT, retain old candidates and public champion; do not blindly expand features or grids.",
+    "after_finish": "Summarize all stages and promising/failed directions in Markdown; delete heartbeat after this bounded two-round feature campaign and final notification, without claiming global optimum."
+  },
+  "metric": "Official utility50TP-100FN-5FP; equal-window mean/10000 primary; pooled and per-window reported. Stability affects resource allocation only, not rank or score objective.",
+  "restrictions": [
+    "No Kaggle upload/read without explicit upload-and-read instruction;4/rolling2h user quota only when later authorized",
+    "No Git push, external messages, source/raw data overwrites or native model sealing",
+    "No repeated score inspection before complete; do not restart active fits",
+    "Keep public champion CatBoost40=135310 and full-label132905 separate from local selections; full-label XGB score unknown",
+    "No extra broad HPO, blind variable enumeration, randomized validation replacement or future-label training for older dev windows",
+    "No automatic test-based threshold tuning; local/dev/June repeatedly inspected, public/private performance unknown"
+  ],
+  "recovery": "Read state/progress/log tail, reuse successful fold results, preserve original frozen evidence; if repair changes frozen code create explicit post-run repair/new source instead of concealing hashes. QA before interpreting results."
+}

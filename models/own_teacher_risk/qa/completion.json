@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "new_fits": 28,
+  "baseline_exact": true,
+  "source_hashes": true,
+  "features_sha256": {
+    "lambda5": "e03278611863e2cdb7198d63dc11ea0b29a93de6877a4019e299689290e64cde",
+    "lambda20": "bb7d16007f19d2f9f29820de19994dd9ebcd402d931d802d375128664494186c",
+    "recent6": "c968d315406dd0c5dc15fb3ce6ecfea333be9688904b0672ee67ac319752cf2a"
+  },
+  "winner": "recent6"
+}

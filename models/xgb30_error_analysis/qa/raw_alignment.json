@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "raw_training_labels_exact": true,
+  "raw_training_categories_exact": true,
+  "raw_training_times_exact": true,
+  "cache_labels_exact": true,
+  "no_cache_label_category_misalignment": true,
+  "no_official_test": true
+}

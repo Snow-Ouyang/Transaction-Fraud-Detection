@@ -1,0 +1,16 @@
+{
+  "research_winner": "recent6",
+  "score": 261345,
+  "gain": 150,
+  "stage2": {
+    "id": "lambda5",
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "learning_rate": 0.05
+  },
+  "public_champion": 151190,
+  "production_adoption": false,
+  "interpretation": "recent6 remains local leader; gains concentrate in2025Q1. New3/9/12 windows all below full-history baseline. Do not adopt or expand horizon grid."
+}

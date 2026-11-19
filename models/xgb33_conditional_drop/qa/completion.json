@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "candidates": 6,
+  "new_fits": 30,
+  "fixed_removed": "personal_amt_rank",
+  "parameters_and_hashes_verified": true,
+  "common_outer_IDs_verified": true,
+  "thresholds_strictly_prior": true,
+  "no_official_test": true
+}

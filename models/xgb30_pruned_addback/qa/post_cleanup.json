@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "deleted_nonwinner_scores": 35,
+  "deleted_unselected_own_columns": 2,
+  "deleted_bytes": 70984513,
+  "external_baseline5_hashes_unchanged": true,
+  "CB_shared_columns_untouched": true,
+  "all_QA_before_cleanup": true,
+  "original_manifests_unchanged": true,
+  "no_retraining": true
+}

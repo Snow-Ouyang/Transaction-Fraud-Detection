@@ -1,0 +1,729 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "weekday",
+    "merchant",
+    "job",
+    "city",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "folds": [
+    {
+      "name": "D1",
+      "fit_end": "2024-10-01",
+      "threshold_end": "2024-11-01",
+      "dev_start": "2024-11-01",
+      "dev_end": "2025-01-01"
+    },
+    {
+      "name": "D2",
+      "fit_end": "2025-01-01",
+      "threshold_end": "2025-02-01",
+      "dev_start": "2025-02-01",
+      "dev_end": "2025-04-01"
+    },
+    {
+      "name": "D3",
+      "fit_end": "2025-04-01",
+      "threshold_end": "2025-05-01",
+      "dev_start": "2025-05-01",
+      "dev_end": "2025-06-01"
+    }
+  ],
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "experiment": "v9_selected_feature_engineering",
+  "workers": 4,
+  "primary": "Equal-window mean absolute score/10000. Pooled total leader locked separately.",
+  "selection": "Rank baseline, every predeclared branch and conditional union by mean score, worst window, fewer inputs, run id. Report all gains; no auxiliary-metric veto.",
+  "stability": "Display mean-positive and >=2/3 positive-window flag; not a hidden selection gate.",
+  "feature_scope": "Eleven numeric transformations built only from eleven predictors already selected in BOTH baselines. No new raw fields, labels, fitted statistics or history windows. Native categorical adapters unchanged.",
+  "fixed": "Exact selected CBT01 and XGT02 numeric hyperparameters, existing feature order, seed and windows unchanged. No new parameter tuning.",
+  "thresholds": "Exact score optimum only on preceding calibration window; equal utility fewer flags.",
+  "union_rule": "After all 12 initial branches: per family union only the mean-positive groups among five disjoint natural groups, if at least two groups. Deduplicate against the six initial sets. At most one new union per family; no iterative subsets.",
+  "june": "Previously observed diagnosis. All mean/pooled choices locked before any new June predictions. No reselection.",
+  "official_test": "Never loaded/scored/submitted; no GitHub push.",
+  "output": "Markdown/JSON and necessary local machine artifacts only.",
+  "new_fields": [
+    "amount_excess_personal",
+    "amount_excess_recent7d",
+    "amount_excess_category",
+    "hour_activity_acceleration",
+    "gap_recent_activity_scale",
+    "category_mean_to_personal_mean",
+    "category_mean_to_recent_mean",
+    "category_history_count",
+    "supported_category_amount_deviation",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "feature_inputs": [
+    "amt",
+    "hour",
+    "past_mean_amt",
+    "amount_to_past_mean",
+    "amount_to_mean_7d",
+    "amount_to_shrunk_category_mean",
+    "past_count",
+    "category_past_share",
+    "count_1h",
+    "count_24h",
+    "gap_seconds"
+  ],
+  "feature_definitions": {
+    "amount_excess_personal": "amt - past_mean_amt, dollars.",
+    "amount_excess_recent7d": "amt - amt/amount_to_mean_7d, dollars above past 7-day mean.",
+    "amount_excess_category": "amt - amt/amount_to_shrunk_category_mean, dollars above shrunk category mean.",
+    "hour_activity_acceleration": "log((count_1h+0.5)/((count_24h-count_1h)/23+0.5)); last-hour rate versus preceding 23-hour mean rate.",
+    "gap_recent_activity_scale": "log1p(gap_seconds*(count_24h+0.5)/86400); gap relative to recent activity scale, not an estimated all-history cadence.",
+    "category_mean_to_personal_mean": "amount_to_past_mean/amount_to_shrunk_category_mean; shrunk category mean/personal all-history mean.",
+    "category_mean_to_recent_mean": "amount_to_mean_7d/amount_to_shrunk_category_mean; shrunk category mean/recent 7-day mean.",
+    "category_history_count": "round(past_count*category_past_share), zero on no history.",
+    "supported_category_amount_deviation": "(amount_to_shrunk_category_mean-1)*category_history_count/(category_history_count+5); support-weighted relative deviation, NaN on cold start.",
+    "hour_sin": "sin(2*pi*hour/24).",
+    "hour_cos": "cos(2*pi*hour/24)."
+  },
+  "groups": [
+    {
+      "id": "absolute_amount_deviation",
+      "add": [
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category"
+      ]
+    },
+    {
+      "id": "activity_regime",
+      "add": [
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale"
+      ]
+    },
+    {
+      "id": "category_budget",
+      "add": [
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean"
+      ]
+    },
+    {
+      "id": "category_support",
+      "add": [
+        "category_history_count",
+        "supported_category_amount_deviation"
+      ]
+    },
+    {
+      "id": "circular_hour",
+      "add": [
+        "hour_sin",
+        "hour_cos"
+      ]
+    },
+    {
+      "id": "all_engineered",
+      "add": [
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ]
+    }
+  ],
+  "union_source_groups": [
+    "absolute_amount_deviation",
+    "activity_regime",
+    "category_budget",
+    "category_support",
+    "circular_hour"
+  ],
+  "baselines": {
+    "catboost": {
+      "folder": "models/parameter_retuning/runs/CBT01",
+      "run_id": "CBT01",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "tag": "CBF"
+    },
+    "xgboost": {
+      "folder": "models/parameter_retuning/runs/XGT02",
+      "run_id": "XGT02",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "tag": "XGF"
+    }
+  },
+  "jobs": [
+    {
+      "run_id": "CBF__absolute_amount_deviation",
+      "family": "catboost",
+      "group": "absolute_amount_deviation",
+      "added": [
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBF__activity_regime",
+      "family": "catboost",
+      "group": "activity_regime",
+      "added": [
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBF__category_budget",
+      "family": "catboost",
+      "group": "category_budget",
+      "added": [
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBF__category_support",
+      "family": "catboost",
+      "group": "category_support",
+      "added": [
+        "category_history_count",
+        "supported_category_amount_deviation"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "category_history_count",
+        "supported_category_amount_deviation"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBF__circular_hour",
+      "family": "catboost",
+      "group": "circular_hour",
+      "added": [
+        "hour_sin",
+        "hour_cos"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "CBF__all_engineered",
+      "family": "catboost",
+      "group": "all_engineered",
+      "added": [
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGF__absolute_amount_deviation",
+      "family": "xgboost",
+      "group": "absolute_amount_deviation",
+      "added": [
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGF__activity_regime",
+      "family": "xgboost",
+      "group": "activity_regime",
+      "added": [
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGF__category_budget",
+      "family": "xgboost",
+      "group": "category_budget",
+      "added": [
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGF__category_support",
+      "family": "xgboost",
+      "group": "category_support",
+      "added": [
+        "category_history_count",
+        "supported_category_amount_deviation"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "category_history_count",
+        "supported_category_amount_deviation"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGF__circular_hour",
+      "family": "xgboost",
+      "group": "circular_hour",
+      "added": [
+        "hour_sin",
+        "hour_cos"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    },
+    {
+      "run_id": "XGF__all_engineered",
+      "family": "xgboost",
+      "group": "all_engineered",
+      "added": [
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "kind": "initial"
+    }
+  ]
+}

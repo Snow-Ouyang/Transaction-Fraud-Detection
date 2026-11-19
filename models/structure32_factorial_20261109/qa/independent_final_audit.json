@@ -1,0 +1,17 @@
+{
+  "all_passed": true,
+  "new_fits": 30,
+  "reused_stage2_baselines": 10,
+  "unchanged_teacher_risks": true,
+  "fit_only_vocabularies": 60,
+  "independent_cost_curves": 36,
+  "independent_weight_formulas": 10,
+  "heldout_label_perturbation_does_not_change_weights": true,
+  "category_label_weight_mass_preserved": true,
+  "unweighted_calibration_and_score": true,
+  "native_schema_ID_hashes": true,
+  "factorial_interaction_exact": true,
+  "pareto_exact": true,
+  "lock_released": true,
+  "audit_source_sha256": "7da94b0e70f67ce42f2a608de4984d7f16026eefaf9dc9302952d106fba49e38"
+}

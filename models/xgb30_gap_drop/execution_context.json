@@ -1,0 +1,19 @@
+{
+  "status": "complete; fits and post-run audit passed",
+  "baseline_inputs": 30,
+  "candidates": 1,
+  "new_fits": 5,
+  "workers": 6,
+  "threads": 4,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h",
+    "category_mean_to_recent_mean",
+    "past_mean_amt"
+  ],
+  "no_official_test": true,
+  "do_not_duplicate": true,
+  "completed_utc": "2026-10-26T05:17:41.446792+00:00",
+  "post_run_audit_passed": true
+}

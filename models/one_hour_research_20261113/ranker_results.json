@@ -1,0 +1,96 @@
+{
+  "2024H1": {
+    "score": 172190,
+    "fn": 0,
+    "fp": 12,
+    "added": 2,
+    "removed": 24,
+    "saved": 0,
+    "lost": 0,
+    "delta": 110
+  },
+  "2024H2": {
+    "score": 188800,
+    "fn": 0,
+    "fp": 0,
+    "added": 0,
+    "removed": 35,
+    "saved": 0,
+    "lost": 0,
+    "delta": 175
+  },
+  "2025H1": {
+    "score": 168595,
+    "fn": 0,
+    "fp": 1,
+    "added": 0,
+    "removed": 16,
+    "saved": 0,
+    "lost": 0,
+    "delta": 80
+  },
+  "2025H2": {
+    "added": 4,
+    "removed": 17
+  },
+  "2024Q1": {
+    "score": 81940,
+    "fn": 0,
+    "fp": 2,
+    "added": 2,
+    "removed": 3,
+    "saved": 0,
+    "lost": 0,
+    "delta": 5
+  },
+  "2024Q2": {
+    "score": 90250,
+    "fn": 0,
+    "fp": 10,
+    "added": 0,
+    "removed": 21,
+    "saved": 0,
+    "lost": 0,
+    "delta": 105
+  },
+  "2024Q3": {
+    "score": 93950,
+    "fn": 0,
+    "fp": 0,
+    "added": 0,
+    "removed": 21,
+    "saved": 0,
+    "lost": 0,
+    "delta": 105
+  },
+  "2024Q4": {
+    "score": 94850,
+    "fn": 0,
+    "fp": 0,
+    "added": 0,
+    "removed": 14,
+    "saved": 0,
+    "lost": 0,
+    "delta": 70
+  },
+  "2025Q1": {
+    "score": 90600,
+    "fn": 0,
+    "fp": 0,
+    "added": 0,
+    "removed": 11,
+    "saved": 0,
+    "lost": 0,
+    "delta": 55
+  },
+  "2025Q2": {
+    "score": 77995,
+    "fn": 0,
+    "fp": 1,
+    "added": 0,
+    "removed": 5,
+    "saved": 0,
+    "lost": 0,
+    "delta": 25
+  }
+}

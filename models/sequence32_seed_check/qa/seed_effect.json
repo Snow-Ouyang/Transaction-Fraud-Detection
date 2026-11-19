@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "cell": "f30_l10",
+      "bitwise_equal": true,
+      "maximum_difference": 0.0,
+      "n": 296575
+    },
+    {
+      "cell": "f32_l5",
+      "bitwise_equal": true,
+      "maximum_difference": 0.0,
+      "n": 296575
+    }
+  ],
+  "main_subsample": 0.9,
+  "interpretation": "No observed seed effect in both representative unchanged fits; activate common90percent row sampling for paired stress"
+}

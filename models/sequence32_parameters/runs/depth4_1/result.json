@@ -1,0 +1,32 @@
+{
+  "name": "depth4",
+  "k": 1,
+  "fit_n": 182306,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 4,
+    "n_estimators": 800,
+    "reg_lambda": 10,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 23.31443909999507,
+  "score_sha256": "d59324265a593758ef043ad355f9b5380dd05ebbc95fa4ddbb7ffc00cba55ad2",
+  "schema_sha256": "bf055add5434ff3a7448f020157d0647de3fa49265839189fac9fdb699e41a77",
+  "native_sha256": "774925fabc8dd04fb0da2f8efb48917a655f03e69b7d02ab1c6bf0b0dd91bfe2"
+}

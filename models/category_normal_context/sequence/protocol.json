@@ -1,0 +1,12 @@
+{
+  "candidate": "Count flags among last10 strictly earlier transactions within24h; missing if no past transaction has an available historical forward decision",
+  "feature_sha256": "c18f0c412cac6d7dcaebd4e03eb4b80a91f977bec053fb9483863bc44af5d115",
+  "source_diagnostic_sha256": "4d8ac123e1a9d99baa06ba483ab5b2e4a53c8aa609eedcadb7472874e5fa5acc",
+  "source_sha256": "32dd1adafa7758a06332be9d691c5e59573b61b3d40ccc2f3696d11bb025f13d",
+  "prefixes": 5,
+  "new_fits": 5,
+  "parameters": "unchanged XGB30",
+  "thresholds": "each branch prior-only pool",
+  "conditional_basis": "8/10 FN have preceding forward flags vs0/50 matched controls",
+  "limitations": "posthoc-generated hypothesis on repeatedly inspected local development"
+}

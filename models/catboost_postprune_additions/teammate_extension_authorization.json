@@ -1,0 +1,619 @@
+{
+  "status": "authorized pending next expanded round; do not mutate active frozen controller",
+  "current_session": 22155,
+  "current_round": 1,
+  "deleted_blacklist": [
+    "distinct_merchants_1h",
+    "count_1h",
+    "peer__rel_merchant_1d",
+    "personal_sum_24h",
+    "amount_to_mean_7d",
+    "hour_sin",
+    "hour_unusualness",
+    "amt"
+  ],
+  "new_teammate_candidates": [
+    {
+      "feature": "peer__log_amt",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "log_amt",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_068.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__hour",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "hour",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_056.npy",
+        "categorical": false,
+        "dtype": "int32"
+      }
+    },
+    {
+      "feature": "peer__dow",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "dow",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_055.npy",
+        "categorical": false,
+        "dtype": "int32"
+      }
+    },
+    {
+      "feature": "peer__is_weekend",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "is_weekend",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_057.npy",
+        "categorical": false,
+        "dtype": "int64"
+      }
+    },
+    {
+      "feature": "peer__dist_home_merch",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "dist_home_merch",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_053.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__secs_since_prev",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "secs_since_prev",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_087.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__cnt_24h",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "cnt_24h",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_052.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__mean_amt_prior",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "mean_amt_prior",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_070.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__amt_ratio_prior",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "amt_ratio_prior",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_045.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__dist_prev_merch",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "dist_prev_merch",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_054.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__speed_kmh",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "speed_kmh",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_088.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__new_category",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "new_category",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_072.npy",
+        "categorical": false,
+        "dtype": "int64"
+      }
+    },
+    {
+      "feature": "peer__category",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "category",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_050.npy",
+        "categorical": true,
+        "dtype": "<U14"
+      }
+    },
+    {
+      "feature": "peer__lcnt_category_1d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_category_1d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_058.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_category_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_category_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_077.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_category_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_category_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_059.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_merchant_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_merchant_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_083.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_merchant_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_merchant_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_065.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_hour_1d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_hour_1d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_078.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_hour_1d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_hour_1d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_060.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_hour_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_hour_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_079.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_hour_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_hour_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_061.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_state_1d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_state_1d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_084.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_state_1d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_state_1d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_066.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_state_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_state_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_085.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_state_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_state_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_067.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_job_1d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_job_1d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_080.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_job_1d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_job_1d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_062.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__rel_job_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "rel_job_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_081.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__lcnt_job_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "lcnt_job_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_063.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__card_max_prior",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "card_max_prior",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_048.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__amt_over_max",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "amt_over_max",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_042.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__nmerch_24h",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "nmerch_24h",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_075.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__ncat_24h",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "ncat_24h",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_071.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__secs_same_cat",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "secs_same_cat",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_086.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__amt_rank_card",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "amt_rank_card",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_043.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__std_amt_prior",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "std_amt_prior",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_089.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__amt_z",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "amt_z",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_047.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__night_frac_prior",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "night_frac_prior",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_074.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__mean_amt_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "mean_amt_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_069.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__cat_lamt_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "cat_lamt_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_049.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    },
+    {
+      "feature": "peer__amt_vs_cat_7d",
+      "spec": {
+        "source": "teammate_original",
+        "original_feature": "amt_vs_cat_7d",
+        "semantics": "Exact replay cache; original row-based same-second histories retained, label-free. Distinct from own strict-second history."
+      },
+      "column": {
+        "path": "columns/feature_046.npy",
+        "categorical": false,
+        "dtype": "float64"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "feature": "peer__amt",
+      "reason": "deleted during40to32",
+      "aliases": [
+        "amt"
+      ]
+    },
+    {
+      "feature": "peer__new_merchant",
+      "reason": "already present",
+      "aliases": [
+        "new_merchant"
+      ]
+    },
+    {
+      "feature": "peer__rel_category_1d",
+      "reason": "already queued",
+      "aliases": []
+    },
+    {
+      "feature": "peer__rel_merchant_1d",
+      "reason": "deleted during40to32",
+      "aliases": []
+    },
+    {
+      "feature": "peer__lcnt_merchant_1d",
+      "reason": "already present",
+      "aliases": []
+    },
+    {
+      "feature": "peer__cnt_1h",
+      "reason": "counterpart of deleted feature; skip per user",
+      "deleted_counterpart": "count_1h"
+    },
+    {
+      "feature": "peer__sum_24h",
+      "reason": "counterpart of deleted feature; skip per user",
+      "deleted_counterpart": "personal_sum_24h"
+    },
+    {
+      "feature": "peer__amt_ratio_7d",
+      "reason": "counterpart of deleted feature; skip per user",
+      "deleted_counterpart": "amount_to_mean_7d"
+    }
+  ],
+  "source_protocol_sha256": "bf858e94f8094379faa3adea4b304634603adf6c1bbd9f544acd8b88d1bb72bc",
+  "minimum_gain": 200,
+  "retest_all_remaining": true,
+  "source_semantics": "Preserve original teammate formulas and historical same-second semantics; no target encoding or test. Exact alias dedupe only; similar names do not imply same values.",
+  "handoff": "After current immutable controller ends and QA, continue from its actual final model in a NEW directory, union all current remaining31 candidates with teammate additions. Recompute missing set at handoff; exclude the8 deleted names and exact aliases. No duplicate fits for identical baseline+feature+parameters. Preserve success folds, source hashes. If current next rounds happen before boundary, do not interrupt or modify frozen source. Prepare selected missing columns only, QA before fits.",
+  "deleted_counterpart_map": {
+    "peer__cnt_1h": "count_1h",
+    "peer__sum_24h": "personal_sum_24h",
+    "peer__amt_ratio_7d": "amount_to_mean_7d"
+  }
+}

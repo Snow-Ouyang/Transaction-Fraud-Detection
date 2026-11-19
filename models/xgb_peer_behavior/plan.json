@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-10-26T00:19:59.1875069+00:00",
+  "budget_type": "soft dispatch budget; active fits drain; not a hard kill guarantee",
+  "workers": 6,
+  "public_user_reported_score": 150005,
+  "threads": 4,
+  "declared_candidates": 40,
+  "authorization": "User authorizes renewed third-tier ingredient feature engineering combined with current35 behavior and conditional positive-only single-add iteration",
+  "dispatch_deadline_utc": "2026-10-26T04:19:59.1875069+00:00",
+  "no_kaggle_or_push": true,
+  "initial_inputs": 35,
+  "initial_local_score": 260195,
+  "no_official_test": true
+}

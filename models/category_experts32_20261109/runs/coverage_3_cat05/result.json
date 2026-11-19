@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "coverage",
+    "k": 3,
+    "category": "health_fitness",
+    "category_index": 5,
+    "n0": 48198,
+    "n1": 100,
+    "target_n": 35423,
+    "expert": true,
+    "alpha": 0.5,
+    "run_id": "coverage_3_cat05"
+  },
+  "fit_n": 48298,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 2.7572939000019687,
+  "fit_ID_sha256": "12c73164301ce58b783c8c93b8ce51785dc17b02c52a3e49e3ba856fba5f2b29",
+  "score_sha256": "4a87c4779a7b42d7c1e28a3d42c152e7b60ebf8bcfbb373c9036b2da185ecb88",
+  "schema_sha256": "09967e981de68d11ea0393d842eecc0a224b41adae4fc7c862e1c95468c5069c",
+  "native_sha256": "237cec7aca04ed56dfdca8b5853a1b23427063ce08b50df042b1230284e731b8"
+}

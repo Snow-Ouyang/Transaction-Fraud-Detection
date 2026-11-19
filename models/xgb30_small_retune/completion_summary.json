@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "candidates": 13,
+  "new_fits": 60,
+  "reused_fits": 5,
+  "baseline_retained": true,
+  "local_score": 260755,
+  "best_new_config": {
+    "n_estimators": 800,
+    "min_child_weight": 1,
+    "learning_rate": 0.05,
+    "id": "d6_lambda20",
+    "max_depth": 6,
+    "reg_lambda": 20
+  },
+  "best_new_gain": -190,
+  "new_candidates_with_positive_gain": 0,
+  "source_report_bug_repaired_without_training": true,
+  "no_public_score": true
+}

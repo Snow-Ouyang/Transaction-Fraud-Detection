@@ -1,0 +1,17 @@
+{
+  "all_passed": true,
+  "synthetic_points": 12,
+  "features": 24,
+  "checks": "Brute force, cold start, same-second exclusion/order, exact7day boundaries, prefix invariance, label whitelist.",
+  "real_points": 27,
+  "same_second_points": 6,
+  "prefix_rows": 4000,
+  "rows": 1402996,
+  "hashes": {
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\unused_cross\\feature_builder.py": "2565d0590d1224d27cca3b312ab5af969c67eac7fb09373377b6e456b2c9f9e8",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\selected_feature_engineering\\feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\new_context\\new_features.pkl": "79692c7726b07e73d2691e64bc1b3a9ed5cddf4cc859a14eee2b451e86f3eaba"
+  },
+  "feature_cache_sha256": "ac3a8e6864a67fa35b1f7af34b1a23c6a5fcd55306da9abf124fd563e11cab0e"
+}

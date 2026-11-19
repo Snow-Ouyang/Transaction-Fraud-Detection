@@ -1,0 +1,532 @@
+{
+  "halves": {
+    "2024H1": {
+      "eligible_day_seeds": 5,
+      "eligible_edges": 13,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 171840,
+        "fn": 0,
+        "fp": 82,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 171840,
+        "fn": 0,
+        "fp": 82,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 7,
+        "days": 2,
+        "score": 171875,
+        "fn": 0,
+        "fp": 75,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 7,
+        "new_fn": 0,
+        "delta": 35,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 7,
+        "days": 2,
+        "score": 171875,
+        "fn": 0,
+        "fp": 75,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 7,
+        "new_fn": 0,
+        "delta": 35,
+        "lost_fraud_days": 0
+      }
+    },
+    "2024H2": {
+      "eligible_day_seeds": 4,
+      "eligible_edges": 3,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 188575,
+        "fn": 0,
+        "fp": 45,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 188575,
+        "fn": 0,
+        "fp": 45,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 2,
+        "days": 2,
+        "score": 188585,
+        "fn": 0,
+        "fp": 43,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 2,
+        "days": 2,
+        "score": 188585,
+        "fn": 0,
+        "fp": 43,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      }
+    },
+    "2025H1": {
+      "eligible_day_seeds": 6,
+      "eligible_edges": 5,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 168405,
+        "fn": 0,
+        "fp": 39,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 168405,
+        "fn": 0,
+        "fp": 39,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 2,
+        "days": 2,
+        "score": 168415,
+        "fn": 0,
+        "fp": 37,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 2,
+        "days": 2,
+        "score": 168415,
+        "fn": 0,
+        "fp": 37,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      }
+    }
+  },
+  "quarters": {
+    "2024Q1": {
+      "eligible_day_seeds": 2,
+      "eligible_edges": 0,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 81895,
+        "fn": 0,
+        "fp": 11,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 81895,
+        "fn": 0,
+        "fp": 11,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 0,
+        "days": 0,
+        "score": 81895,
+        "fn": 0,
+        "fp": 11,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 0,
+        "days": 0,
+        "score": 81895,
+        "fn": 0,
+        "fp": 11,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      }
+    },
+    "2024Q2": {
+      "eligible_day_seeds": 3,
+      "eligible_edges": 13,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 89945,
+        "fn": 0,
+        "fp": 71,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 89945,
+        "fn": 0,
+        "fp": 71,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 7,
+        "days": 2,
+        "score": 89980,
+        "fn": 0,
+        "fp": 64,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 7,
+        "new_fn": 0,
+        "delta": 35,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 7,
+        "days": 2,
+        "score": 89980,
+        "fn": 0,
+        "fp": 64,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 7,
+        "new_fn": 0,
+        "delta": 35,
+        "lost_fraud_days": 0
+      }
+    },
+    "2024Q3": {
+      "eligible_day_seeds": 3,
+      "eligible_edges": 3,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 93805,
+        "fn": 0,
+        "fp": 29,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 93805,
+        "fn": 0,
+        "fp": 29,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 2,
+        "days": 2,
+        "score": 93815,
+        "fn": 0,
+        "fp": 27,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 2,
+        "days": 2,
+        "score": 93815,
+        "fn": 0,
+        "fp": 27,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      }
+    },
+    "2024Q4": {
+      "eligible_day_seeds": 1,
+      "eligible_edges": 0,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 94770,
+        "fn": 0,
+        "fp": 16,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 94770,
+        "fn": 0,
+        "fp": 16,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 0,
+        "days": 0,
+        "score": 94770,
+        "fn": 0,
+        "fp": 16,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 0,
+        "days": 0,
+        "score": 94770,
+        "fn": 0,
+        "fp": 16,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      }
+    },
+    "2025Q1": {
+      "eligible_day_seeds": 4,
+      "eligible_edges": 3,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 90450,
+        "fn": 0,
+        "fp": 30,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 90450,
+        "fn": 0,
+        "fp": 30,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 2,
+        "days": 2,
+        "score": 90460,
+        "fn": 0,
+        "fp": 28,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 2,
+        "days": 2,
+        "score": 90460,
+        "fn": 0,
+        "fp": 28,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "lost_fraud_days": 0
+      }
+    },
+    "2025Q2": {
+      "eligible_day_seeds": 2,
+      "eligible_edges": 2,
+      "base": {
+        "removed": 0,
+        "days": 0,
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "day": {
+        "removed": 0,
+        "days": 0,
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "edge": {
+        "removed": 0,
+        "days": 0,
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      },
+      "both": {
+        "removed": 0,
+        "days": 0,
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "lost_fraud_days": 0
+      }
+    }
+  },
+  "test": {
+    "eligible_day_seeds": 7,
+    "eligible_edges": 19,
+    "base": {
+      "removed": 0,
+      "days": 0
+    },
+    "day": {
+      "removed": 0,
+      "days": 0
+    },
+    "edge": {
+      "removed": 5,
+      "days": 3
+    },
+    "both": {
+      "removed": 5,
+      "days": 3
+    }
+  },
+  "selected": "edge",
+  "sha256": "528de4b361eb567436326e6ef44e73d4426a7175bd9f78422f66d434d7ab00a4"
+}

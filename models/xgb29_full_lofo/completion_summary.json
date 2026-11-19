@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "total_new_fits": 150,
+  "baseline30": 260415,
+  "baseline29": 260200,
+  "gap_removal_gain": -215,
+  "best_tested28_removed": "gap_seconds",
+  "best_tested28_score": 260280,
+  "gain_vs29": 80,
+  "gain_vs30": -135,
+  "positive_deletions": [
+    "gap_seconds",
+    "home_merchant_km",
+    "past_count",
+    "personal_std_prior",
+    "personal_sum_24h"
+  ],
+  "no_combined_deletion": true,
+  "no_public_score": true
+}

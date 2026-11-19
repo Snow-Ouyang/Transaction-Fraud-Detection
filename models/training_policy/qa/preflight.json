@@ -1,0 +1,69 @@
+{
+  "all_passed": true,
+  "new_screen_fits": 14,
+  "new_final_fits": 2,
+  "workers": 6,
+  "checks": [
+    {
+      "family": "catboost",
+      "fold": "D1",
+      "existing_calibration_threshold_exact": true,
+      "three_month_oof": [
+        "2024-08",
+        "2024-09",
+        "2024-10"
+      ]
+    },
+    {
+      "family": "catboost",
+      "fold": "D2",
+      "existing_calibration_threshold_exact": true,
+      "three_month_oof": [
+        "2024-11",
+        "2024-12",
+        "2025-01"
+      ]
+    },
+    {
+      "family": "catboost",
+      "fold": "D3",
+      "existing_calibration_threshold_exact": true,
+      "three_month_oof": [
+        "2025-02",
+        "2025-03",
+        "2025-04"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "fold": "D1",
+      "existing_calibration_threshold_exact": true,
+      "three_month_oof": [
+        "2024-08",
+        "2024-09",
+        "2024-10"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "fold": "D2",
+      "existing_calibration_threshold_exact": true,
+      "three_month_oof": [
+        "2024-11",
+        "2024-12",
+        "2025-01"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "fold": "D3",
+      "existing_calibration_threshold_exact": true,
+      "three_month_oof": [
+        "2025-02",
+        "2025-03",
+        "2025-04"
+      ]
+    }
+  ],
+  "no_fit_performed": true
+}

@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "conclusion": "NO_CONCORDANT_INCREMENT",
+  "retained": "global_own32",
+  "new_fits": 109,
+  "expert_routing_candidates": 2,
+  "public_champion_user_reported": 151190,
+  "next_batch_started": false,
+  "production_adoption": false
+}

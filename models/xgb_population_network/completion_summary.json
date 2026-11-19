@@ -1,0 +1,16 @@
+{
+  "all_passed": true,
+  "declared_candidates": 66,
+  "screen_passed": 66,
+  "screen_excluded": 0,
+  "new_fits": 330,
+  "complete_rounds": 2,
+  "accepted": [],
+  "baseline_retained": true,
+  "local_score": 260755,
+  "public_user_reported_score": 150945,
+  "composition_best_gain": -190,
+  "network_best_gain": -495,
+  "no_active_training": true,
+  "no_prediction_or_submission": true
+}

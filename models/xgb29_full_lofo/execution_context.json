@@ -1,0 +1,23 @@
+{
+  "status": "complete; fits and post-run audit passed",
+  "baseline_inputs": 29,
+  "candidates": 29,
+  "new_fits": 145,
+  "workers": 6,
+  "threads": 4,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h",
+    "category_mean_to_recent_mean",
+    "past_mean_amt",
+    "gap_recent_activity_scale"
+  ],
+  "no_official_test": true,
+  "do_not_duplicate": true,
+  "controller_session": 15972,
+  "total_new_fits_with_baseline": 150,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb29_full_lofo/run_pipeline.py",
+  "completed_utc": "2026-10-26T05:41:49.536206+00:00",
+  "post_run_audit_passed": true
+}

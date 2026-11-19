@@ -1,0 +1,24 @@
+{
+  "all_passed": true,
+  "new_fits": 35,
+  "baseline30_score": 260755,
+  "positive_additions": 0,
+  "zero_additions": [
+    "has_customer_history"
+  ],
+  "negative_additions": 6,
+  "has_customer_history_all5prefix_probabilities_bitwise_identical": true,
+  "production_unchanged": true,
+  "no_new_public_score": true,
+  "post_cleanup": {
+    "all_passed": true,
+    "deleted_nonwinner_scores": 35,
+    "deleted_unselected_own_columns": 2,
+    "deleted_bytes": 70984513,
+    "external_baseline5_hashes_unchanged": true,
+    "CB_shared_columns_untouched": true,
+    "all_QA_before_cleanup": true,
+    "original_manifests_unchanged": true,
+    "no_retraining": true
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "weekday",
+    "merchant",
+    "job",
+    "city",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "folds": [
+    {
+      "name": "D1",
+      "fit_end": "2024-10-01",
+      "threshold_end": "2024-11-01",
+      "dev_start": "2024-11-01",
+      "dev_end": "2025-01-01"
+    },
+    {
+      "name": "D2",
+      "fit_end": "2025-01-01",
+      "threshold_end": "2025-02-01",
+      "dev_start": "2025-02-01",
+      "dev_end": "2025-04-01"
+    },
+    {
+      "name": "D3",
+      "fit_end": "2025-04-01",
+      "threshold_end": "2025-05-01",
+      "dev_start": "2025-05-01",
+      "dev_end": "2025-06-01"
+    }
+  ],
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "models": {
+    "catboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh"
+      ],
+      "config": {
+        "id": "CBG02",
+        "depth": 10,
+        "iterations": 1000,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "source_folder": "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal",
+      "run_id": "baseline",
+      "mean": 3557.7532296589693,
+      "mean_gain": 0.0
+    }
+  },
+  "native_weights_saved": false,
+  "selection_basis": "Highest equal-window mean absolute competition score/10000; also record pooled-score leader.",
+  "limitations": "Development/June repeatedly inspected; interaction contrasts are descriptive local effects, not significance tests."
+}

@@ -1,0 +1,571 @@
+{
+  "declared": [
+    {
+      "name": "bc2_nf_seq_last5_category_diversity_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc2_nf_seq_last5_category_diversity_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc2_nf_seq_last5_category_diversity_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc2_nf_last5_mean_regime_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc2_nf_last5_mean_regime_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc2_nf_last5_mean_regime_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc2_nf_seq_previous_amount_z_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc2_nf_seq_previous_amount_z_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc2_nf_seq_previous_amount_z_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc2_amount_to_mean_7d_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc2_amount_to_mean_7d_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc2_amount_to_mean_7d_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc2_category_past_share_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc2_category_past_share_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc2_category_past_share_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc2_merchant_speed_kmh_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc2_merchant_speed_kmh_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc2_merchant_speed_kmh_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc2_personal_night_share_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc2_personal_night_share_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc2_personal_night_share_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc2_peer__rel_category_1d_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc2_peer__rel_category_1d_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc2_peer__rel_category_1d_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc2_innovation_product_0_1",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc2_innovation_product_0_2",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc2_innovation_product_0_5",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc2_innovation_product_0_7",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc2_innovation_product_1_2",
+      "op": "innovation_product",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc2_innovation_product_1_5",
+      "op": "innovation_product",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc2_innovation_product_1_6",
+      "op": "innovation_product",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share"
+    },
+    {
+      "name": "bc2_innovation_product_2_5",
+      "op": "innovation_product",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc2_innovation_product_2_7",
+      "op": "innovation_product",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc2_innovation_product_3_4",
+      "op": "innovation_product",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share"
+    },
+    {
+      "name": "bc2_innovation_product_3_5",
+      "op": "innovation_product",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc2_innovation_product_4_7",
+      "op": "innovation_product",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d"
+    }
+  ],
+  "retained": [
+    {
+      "name": "bc2_nf_seq_last5_category_diversity_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_seq_last5_category_diversity_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_nf_seq_last5_category_diversity_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_seq_last5_category_diversity_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011857482131096596
+    },
+    {
+      "name": "bc2_nf_seq_last5_category_diversity_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_seq_last5_category_diversity_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_nf_last5_mean_regime_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_last5_mean_regime_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_nf_last5_mean_regime_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_last5_mean_regime_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011857482131096596
+    },
+    {
+      "name": "bc2_nf_last5_mean_regime_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "nf_last5_mean_regime",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_last5_mean_regime_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_nf_seq_previous_amount_z_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_seq_previous_amount_z_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_nf_seq_previous_amount_z_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_seq_previous_amount_z_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011857482131096596
+    },
+    {
+      "name": "bc2_nf_seq_previous_amount_z_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_nf_seq_previous_amount_z_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_amount_to_mean_7d_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "amount_to_mean_7d",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_amount_to_mean_7d_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0070050092801405
+    },
+    {
+      "name": "bc2_amount_to_mean_7d_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "amount_to_mean_7d",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_amount_to_mean_7d_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011868173537201817
+    },
+    {
+      "name": "bc2_amount_to_mean_7d_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "amount_to_mean_7d",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_amount_to_mean_7d_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007131880632589117
+    },
+    {
+      "name": "bc2_category_past_share_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "category_past_share",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_category_past_share_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_category_past_share_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "category_past_share",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_category_past_share_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011857482131096596
+    },
+    {
+      "name": "bc2_category_past_share_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "category_past_share",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_category_past_share_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_merchant_speed_kmh_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "merchant_speed_kmh",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_merchant_speed_kmh_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_merchant_speed_kmh_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "merchant_speed_kmh",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_merchant_speed_kmh_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011857482131096596
+    },
+    {
+      "name": "bc2_merchant_speed_kmh_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "merchant_speed_kmh",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_merchant_speed_kmh_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_personal_night_share_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "personal_night_share",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_personal_night_share_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_personal_night_share_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "personal_night_share",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_personal_night_share_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011857482131096596
+    },
+    {
+      "name": "bc2_personal_night_share_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "personal_night_share",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_personal_night_share_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006995030634442293
+    },
+    {
+      "name": "bc2_peer__rel_category_1d_stress_rate5",
+      "op": "stress_rate5",
+      "signal": "peer__rel_category_1d",
+      "definition": "Prior5 fraction of historical z10 >1.5 (min3).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_peer__rel_category_1d_stress_rate5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006248057727890885
+    },
+    {
+      "name": "bc2_peer__rel_category_1d_stress_shift5_vs20",
+      "op": "stress_shift5_vs20",
+      "signal": "peer__rel_category_1d",
+      "definition": "Prior5 stress rate minus disjoint preceding20 stress rate (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_peer__rel_category_1d_stress_shift5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "bc2_peer__rel_category_1d_stress_current_x5",
+      "op": "stress_current_x5",
+      "signal": "peer__rel_category_1d",
+      "definition": "tanh(current z10/3) times prior5 stress fraction.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_peer__rel_category_1d_stress_current_x5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006248057727890885
+    },
+    {
+      "name": "bc2_innovation_product_0_1",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_0_1.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_0_2",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_0_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_0_5",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_0_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_0_7",
+      "op": "innovation_product",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_0_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_1_2",
+      "op": "innovation_product",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_1_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_1_5",
+      "op": "innovation_product",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_1_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_1_6",
+      "op": "innovation_product",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_1_6.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_2_5",
+      "op": "innovation_product",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_2_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_2_7",
+      "op": "innovation_product",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_2_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc2_innovation_product_3_4",
+      "op": "innovation_product",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_3_4.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004836792122001774
+    },
+    {
+      "name": "bc2_innovation_product_3_5",
+      "op": "innovation_product",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_3_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004836792122001774
+    },
+    {
+      "name": "bc2_innovation_product_4_7",
+      "op": "innovation_product",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d",
+      "definition": "Product of two tanh(z10/3) innovations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch2\\columns\\bc2_innovation_product_4_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    }
+  ],
+  "excluded": []
+}

@@ -1,0 +1,493 @@
+{
+  "declared": [
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_median_delta10",
+      "op": "median_delta10",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_z10",
+      "op": "z10",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_z30",
+      "op": "z30",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "nf_seq_last5_category_diversity"
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_median_delta10",
+      "op": "median_delta10",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_z10",
+      "op": "z10",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_z30",
+      "op": "z30",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc1_nf_seq_previous_amount_z_median_delta10",
+      "op": "median_delta10",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc1_nf_seq_previous_amount_z_z10",
+      "op": "z10",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc1_nf_seq_previous_amount_z_z30",
+      "op": "z30",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc1_nf_seq_previous_amount_z_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_median_delta10",
+      "op": "median_delta10",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_z10",
+      "op": "z10",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_z30",
+      "op": "z30",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "amount_to_mean_7d"
+    },
+    {
+      "name": "bc1_category_past_share_median_delta10",
+      "op": "median_delta10",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc1_category_past_share_z10",
+      "op": "z10",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc1_category_past_share_z30",
+      "op": "z30",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc1_category_past_share_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "category_past_share"
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_median_delta10",
+      "op": "median_delta10",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_z10",
+      "op": "z10",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_z30",
+      "op": "z30",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc1_personal_night_share_median_delta10",
+      "op": "median_delta10",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc1_personal_night_share_z10",
+      "op": "z10",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc1_personal_night_share_z30",
+      "op": "z30",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc1_personal_night_share_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "personal_night_share"
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_median_delta10",
+      "op": "median_delta10",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_z10",
+      "op": "z10",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_z30",
+      "op": "z30",
+      "signal": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "peer__rel_category_1d"
+    }
+  ],
+  "retained": [
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_median_delta10",
+      "op": "median_delta10",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Current existing behavior signal minus prior10 median (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_seq_last5_category_diversity_median_delta10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_z10",
+      "op": "z10",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Current signal standardized by prior10 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_seq_last5_category_diversity_z10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_z30",
+      "op": "z30",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Current signal standardized by prior30 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_seq_last5_category_diversity_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_nf_seq_last5_category_diversity_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_seq_last5_category_diversity_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_median_delta10",
+      "op": "median_delta10",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Current existing behavior signal minus prior10 median (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_last5_mean_regime_median_delta10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_z10",
+      "op": "z10",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Current signal standardized by prior10 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_last5_mean_regime_z10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_z30",
+      "op": "z30",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Current signal standardized by prior30 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_last5_mean_regime_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_nf_last5_mean_regime_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_last5_mean_regime_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc1_nf_seq_previous_amount_z_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "nf_seq_previous_amount_z",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_nf_seq_previous_amount_z_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_z10",
+      "op": "z10",
+      "signal": "amount_to_mean_7d",
+      "definition": "Current signal standardized by prior10 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_amount_to_mean_7d_z10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004836792122001774
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_z30",
+      "op": "z30",
+      "signal": "amount_to_mean_7d",
+      "definition": "Current signal standardized by prior30 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_amount_to_mean_7d_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004836792122001774
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "amount_to_mean_7d",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_amount_to_mean_7d_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008446210823124228
+    },
+    {
+      "name": "bc1_category_past_share_median_delta10",
+      "op": "median_delta10",
+      "signal": "category_past_share",
+      "definition": "Current existing behavior signal minus prior10 median (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_category_past_share_median_delta10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_category_past_share_z10",
+      "op": "z10",
+      "signal": "category_past_share",
+      "definition": "Current signal standardized by prior10 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_category_past_share_z10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_category_past_share_z30",
+      "op": "z30",
+      "signal": "category_past_share",
+      "definition": "Current signal standardized by prior30 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_category_past_share_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_category_past_share_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "category_past_share",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_category_past_share_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_z10",
+      "op": "z10",
+      "signal": "merchant_speed_kmh",
+      "definition": "Current signal standardized by prior10 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_merchant_speed_kmh_z10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_z30",
+      "op": "z30",
+      "signal": "merchant_speed_kmh",
+      "definition": "Current signal standardized by prior30 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_merchant_speed_kmh_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "merchant_speed_kmh",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_merchant_speed_kmh_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc1_personal_night_share_median_delta10",
+      "op": "median_delta10",
+      "signal": "personal_night_share",
+      "definition": "Current existing behavior signal minus prior10 median (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_personal_night_share_median_delta10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_personal_night_share_z10",
+      "op": "z10",
+      "signal": "personal_night_share",
+      "definition": "Current signal standardized by prior10 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_personal_night_share_z10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_personal_night_share_z30",
+      "op": "z30",
+      "signal": "personal_night_share",
+      "definition": "Current signal standardized by prior30 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_personal_night_share_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc1_personal_night_share_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "personal_night_share",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_personal_night_share_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_median_delta10",
+      "op": "median_delta10",
+      "signal": "peer__rel_category_1d",
+      "definition": "Current existing behavior signal minus prior10 median (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_peer__rel_category_1d_median_delta10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.003916618436545792
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_z10",
+      "op": "z10",
+      "signal": "peer__rel_category_1d",
+      "definition": "Current signal standardized by prior10 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_peer__rel_category_1d_z10.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.003916618436545792
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_z30",
+      "op": "z30",
+      "signal": "peer__rel_category_1d",
+      "definition": "Current signal standardized by prior30 mean/population std (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_peer__rel_category_1d_z30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.003916618436545792
+    },
+    {
+      "name": "bc1_peer__rel_category_1d_regime5_vs20",
+      "op": "regime5_vs20",
+      "signal": "peer__rel_category_1d",
+      "definition": "Mean of last5 signal values minus disjoint preceding20, scaled by older std; min3/5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch1\\columns\\bc1_peer__rel_category_1d_regime5_vs20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007722759010004305
+    }
+  ],
+  "excluded": [
+    {
+      "name": "bc1_nf_seq_previous_amount_z_median_delta10",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Pearson",
+          "value": 0.9984004040627025
+        },
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9797061576597436
+        }
+      ]
+    },
+    {
+      "name": "bc1_nf_seq_previous_amount_z_z10",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.953213964516541
+        }
+      ]
+    },
+    {
+      "name": "bc1_nf_seq_previous_amount_z_z30",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9649275713881531
+        }
+      ]
+    },
+    {
+      "name": "bc1_amount_to_mean_7d_median_delta10",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Pearson",
+          "value": 0.9940150955174595
+        }
+      ]
+    },
+    {
+      "name": "bc1_merchant_speed_kmh_median_delta10",
+      "reasons": [
+        {
+          "existing": "merchant_speed_kmh",
+          "method": "Pearson",
+          "value": 0.9999531811983318
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "all_passed": true,
+  "batches": [
+    {
+      "batch": 1,
+      "candidates": 42,
+      "all_passed": true
+    },
+    {
+      "batch": 2,
+      "candidates": 24,
+      "all_passed": true
+    }
+  ]
+}

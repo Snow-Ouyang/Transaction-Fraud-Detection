@@ -1,0 +1,25 @@
+{
+  "source_url": "https://www.kaggle.com/competitions/transaction-fraud-detection/overview",
+  "observed_via": "Browser accessibility snapshot of public Overview/Evaluation; no login, submission records or leaderboard scores opened",
+  "observation_date": "2026-11-09",
+  "official_utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5
+  },
+  "public_test_share": 0.3,
+  "private_test_share": 0.7,
+  "published_submission_limit": "four submissions per team per day",
+  "prior_user_limit": "four submissions per rolling120minutes",
+  "future_quota_policy": "Observe both published daily cap and user rolling120minute cap; reset timezone and actual remaining quota must be checked before any separately authorized submission.",
+  "metric_scaling": "Overview describes Total Utility as the count-based sum and publishes no extra normalization. Backend custom-metric code not accessed; do not invent a multiplier.",
+  "submission_columns": [
+    "ID",
+    "is_fraud"
+  ],
+  "test_rows_in_page_example": 469842,
+  "actual_local_test_rows": 469843,
+  "PDF_source": "ISYE 7406 Project Description.pdf, pages2/3",
+  "PDF_count_difference": "Project description and webpage example use469842; original local test and existing submissions contain469843. Audit actual IDs; do not drop a row to match prose.",
+  "no_score_query": true
+}

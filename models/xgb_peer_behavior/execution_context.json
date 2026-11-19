@@ -1,0 +1,16 @@
+{
+  "feature_session": 61971,
+  "status": "complete; final QA passed",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb_peer_behavior/run_iteration.py",
+  "workers": 6,
+  "threads": 4,
+  "do_not_duplicate": true,
+  "controller_session": 4842,
+  "automation_id": "xgboost",
+  "completed_utc": "2026-10-26T00:56:32.534080+00:00",
+  "stop_reason": "NO_REMAINING_POSITIVE_CANDIDATES",
+  "post_run_audit_passed": true,
+  "post_run_audit": "qa/post_run_audit.json",
+  "post_run_audit_session": 75244,
+  "automation_deleted": true
+}

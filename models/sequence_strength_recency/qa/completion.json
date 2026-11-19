@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 15,
+  "reused_fits": 5,
+  "independent_threshold_curves": 16,
+  "baseline_exact": true,
+  "winner": "joint",
+  "gain": 265
+}

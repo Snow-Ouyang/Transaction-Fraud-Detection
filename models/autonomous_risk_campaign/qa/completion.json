@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "completed_candidate_audits": 113,
+  "new_fits": 495,
+  "elapsed_minutes": 101.83119865,
+  "source_hashes": true,
+  "best_score": 261650,
+  "gain": 455,
+  "no_official_test": true
+}

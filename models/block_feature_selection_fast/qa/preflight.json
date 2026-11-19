@@ -1,0 +1,17 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "fraud": 10593,
+  "blocks": 6,
+  "fast_baseline_scores": {
+    "catboost": 464850,
+    "xgboost": 477360
+  },
+  "drop_configurations": 80,
+  "drop_fits": 480,
+  "reused_fast_baseline_fits": 12,
+  "reused_high_baseline_fits": 12,
+  "candidates_sources_unchanged": true,
+  "original_depth10_campaign_remains_paused": true,
+  "checks": "Cached fast/high6fold IDs/labels/threshold/utility exactly reproduced; fixed40 lists; new configuration-only change; original frozen data/candidate hashes."
+}

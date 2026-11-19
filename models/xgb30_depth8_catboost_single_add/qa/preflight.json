@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "baseline_inputs": 30,
+  "candidates": 44,
+  "new_candidates": 39,
+  "new_fits": 195,
+  "prior_audited_candidates": 5,
+  "prior_nonwinner_probabilities_cleaned": true,
+  "no_test": true
+}

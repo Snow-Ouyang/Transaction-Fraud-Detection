@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "inputs": 30,
+  "candidates": 13,
+  "new_fits": 60,
+  "baseline5_fits_reused": true,
+  "baseline_exact_score": 260755,
+  "baseline_folds_exact": true,
+  "fixed_features": true,
+  "prior_only_thresholds": true,
+  "no_official_test": true
+}

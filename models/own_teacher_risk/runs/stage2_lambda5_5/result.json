@@ -1,0 +1,33 @@
+{
+  "stage": "stage2",
+  "name": "lambda5",
+  "k": 5,
+  "fit_n": 1161367,
+  "fit_seconds": 82.23265919999903,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "698c7ae4238ed3b6cfed9dd3973da8b65ca698e40ea805879e846b328f102aa9",
+  "schema_sha256": "7fcd808a7159881a6560c19b29bf21e31e4884c1e9dc148086841735c2f65905",
+  "native_sha256": "c13a2312a2ac1ebd465593f173c26cc23dac173adf5b2f135f62680cd371e629"
+}

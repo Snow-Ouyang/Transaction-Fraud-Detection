@@ -1,0 +1,5 @@
+{
+  "reason": "Inherited original config lambda10 was assigned to lambda5 baseline metadata; corrected baseline only, existing candidate jobs retain their explicitly recorded configs",
+  "successful_fits_preserved": true,
+  "no_successful_fit_retrained": true
+}

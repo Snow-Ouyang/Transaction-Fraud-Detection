@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "controller_session": 14340,
+  "phase": "single-drop training",
+  "first_six_worker_block_directories_verified": true,
+  "workers": 6,
+  "completed_scores_not_inspected": true,
+  "process_visibility_note": "Separate exec sandboxes expose only their own processes; PID enumeration outside training session is not a liveness test. Runtime session remains active."
+}

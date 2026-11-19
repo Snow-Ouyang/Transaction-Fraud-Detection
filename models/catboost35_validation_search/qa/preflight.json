@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "inputs": 35,
+  "baseline_score": 259850,
+  "policies": 5,
+  "policy_jobs": 35,
+  "reused_prefixes": 4,
+  "no_test": true
+}

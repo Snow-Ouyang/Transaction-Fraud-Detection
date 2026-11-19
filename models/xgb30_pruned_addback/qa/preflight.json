@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "baseline_exact": 260755,
+  "inputs": 30,
+  "add_inputs": 31,
+  "new_fits": 35,
+  "reused_baseline": 5,
+  "workers": 1,
+  "threads": 4,
+  "former_joint_prune_candidates": 7,
+  "prior_only": true,
+  "no_test": true
+}

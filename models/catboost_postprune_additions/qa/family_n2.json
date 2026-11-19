@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "family": "n2",
+  "hashes": {
+    "n2_person_merchant_weekend_shrunk_z": "d1191a1a58a2ead19c39f41e73cd86d78b2b2281f5bdef6e45a711230b074767",
+    "n2_sequence_merchant_repeat_run": "c646496069f30277fbdb52c7377e3914f4fc42bc213c27995227c2f01d9d2569"
+  },
+  "historical_NPY_exact": true,
+  "real_reference_IDs": [
+    0,
+    1,
+    11458,
+    11459,
+    16456,
+    16457,
+    205965,
+    237065,
+    583210,
+    730619,
+    1119810,
+    1402995
+  ],
+  "mature_prefix_rows": [
+    1087035,
+    1315218
+  ]
+}

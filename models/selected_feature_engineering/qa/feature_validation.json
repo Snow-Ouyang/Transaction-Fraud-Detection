@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "exact_whitelist_and_label_rejection": true,
+    "independent_literal_history": true,
+    "prefix_invariance": true,
+    "no_infinities": true,
+    "category_support_reconstructs_integer": true,
+    "cold_support_zero": true,
+    "cold_deviations_missing": true,
+    "circular_unit_norm": true
+  },
+  "independent_spots": 49,
+  "prefix_rows": 682991,
+  "prefix_checks": {
+    "amount_excess_personal": true,
+    "amount_excess_recent7d": true,
+    "amount_excess_category": true,
+    "hour_activity_acceleration": true,
+    "gap_recent_activity_scale": true,
+    "category_mean_to_personal_mean": true,
+    "category_mean_to_recent_mean": true,
+    "category_history_count": true,
+    "supported_category_amount_deviation": true,
+    "hour_sin": true,
+    "hour_cos": true
+  },
+  "inputs": [
+    "amt",
+    "hour",
+    "past_mean_amt",
+    "amount_to_past_mean",
+    "amount_to_mean_7d",
+    "amount_to_shrunk_category_mean",
+    "past_count",
+    "category_past_share",
+    "count_1h",
+    "count_24h",
+    "gap_seconds"
+  ],
+  "new_features": [
+    "amount_excess_personal",
+    "amount_excess_recent7d",
+    "amount_excess_category",
+    "hour_activity_acceleration",
+    "gap_recent_activity_scale",
+    "category_mean_to_personal_mean",
+    "category_mean_to_recent_mean",
+    "category_history_count",
+    "supported_category_amount_deviation",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "fit_statistics_used": false,
+  "smoothing": {
+    "activity_half_count": 0.5,
+    "category_support_weight": 5
+  }
+}

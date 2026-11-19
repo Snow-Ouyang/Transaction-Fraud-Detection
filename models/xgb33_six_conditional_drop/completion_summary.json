@@ -1,0 +1,57 @@
+{
+  "all_passed": true,
+  "candidates": 6,
+  "new_fits": 30,
+  "baseline_inputs": 33,
+  "baseline_local_score": 260415,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday"
+  ],
+  "ranked": [
+    {
+      "removed": "count_1h",
+      "loss": 0,
+      "gain": 0,
+      "score": 260415
+    },
+    {
+      "removed": "personal_amt_z",
+      "loss": 95,
+      "gain": -95,
+      "score": 260320
+    },
+    {
+      "removed": "gap_recent_activity_scale",
+      "loss": 140,
+      "gain": -140,
+      "score": 260275
+    },
+    {
+      "removed": "hour_sin",
+      "loss": 195,
+      "gain": -195,
+      "score": 260220
+    },
+    {
+      "removed": "home_merchant_km",
+      "loss": 500,
+      "gain": -500,
+      "score": 259915
+    },
+    {
+      "removed": "global_state_share_1d",
+      "loss": 710,
+      "gain": -710,
+      "score": 259705
+    }
+  ],
+  "strictly_positive_deletions": [],
+  "equal_score_deletions": [
+    "count_1h"
+  ],
+  "equal_score_candidate_inputs": 32,
+  "three_outer_probabilities_exactly_equal": true,
+  "public_champion_unchanged": 150005,
+  "new_public_score": null
+}

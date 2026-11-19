@@ -1,0 +1,699 @@
+{
+  "declared": [
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category"
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category"
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_merchant_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_merchant_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_band_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_band_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_transition_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_transition_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_context_delta",
+      "op": "context_delta",
+      "signal": "nf_last5_mean_regime",
+      "context": "category"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "category"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_merchant_context_delta",
+      "op": "context_delta",
+      "signal": "nf_last5_mean_regime",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_merchant_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_band_context_delta",
+      "op": "context_delta",
+      "signal": "nf_last5_mean_regime",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_band_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_transition_context_delta",
+      "op": "context_delta",
+      "signal": "nf_last5_mean_regime",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_transition_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "category"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "category"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_merchant_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_merchant_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_band_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_band_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_transition_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_transition_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_previous_amount_z",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_context_delta",
+      "op": "context_delta",
+      "signal": "amount_to_mean_7d",
+      "context": "category"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "category"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_merchant_context_delta",
+      "op": "context_delta",
+      "signal": "amount_to_mean_7d",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_merchant_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_band_context_delta",
+      "op": "context_delta",
+      "signal": "amount_to_mean_7d",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_band_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_transition_context_delta",
+      "op": "context_delta",
+      "signal": "amount_to_mean_7d",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_transition_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_category_past_share_category_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "category"
+    },
+    {
+      "name": "bc3_category_past_share_category_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "category"
+    },
+    {
+      "name": "bc3_category_past_share_merchant_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_category_past_share_merchant_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "merchant"
+    },
+    {
+      "name": "bc3_category_past_share_category_band_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_category_past_share_category_band_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "category_band"
+    },
+    {
+      "name": "bc3_category_past_share_transition_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "transition"
+    },
+    {
+      "name": "bc3_category_past_share_transition_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "transition"
+    }
+  ],
+  "retained": [
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_category_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_category_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_merchant_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "merchant",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_merchant_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_merchant_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "merchant",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_merchant_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_band_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category_band",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_category_band_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_category_band_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "category_band",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_category_band_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_transition_context_delta",
+      "op": "context_delta",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "transition",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_transition_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_seq_last5_category_diversity_transition_context_z",
+      "op": "context_z",
+      "signal": "nf_seq_last5_category_diversity",
+      "context": "transition",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_seq_last5_category_diversity_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_context_delta",
+      "op": "context_delta",
+      "signal": "nf_last5_mean_regime",
+      "context": "category",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_last5_mean_regime_category_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "category",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_last5_mean_regime_category_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_merchant_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "merchant",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_last5_mean_regime_merchant_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_band_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "category_band",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_last5_mean_regime_category_band_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_transition_context_delta",
+      "op": "context_delta",
+      "signal": "nf_last5_mean_regime",
+      "context": "transition",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_last5_mean_regime_transition_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_transition_context_z",
+      "op": "context_z",
+      "signal": "nf_last5_mean_regime",
+      "context": "transition",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_nf_last5_mean_regime_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "category",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_amount_to_mean_7d_category_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0017034973727651397
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_merchant_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "merchant",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_amount_to_mean_7d_merchant_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0017034973727651397
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_band_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "category_band",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_amount_to_mean_7d_category_band_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0017034973727651397
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_transition_context_z",
+      "op": "context_z",
+      "signal": "amount_to_mean_7d",
+      "context": "transition",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_amount_to_mean_7d_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0017034973727651397
+    },
+    {
+      "name": "bc3_category_past_share_category_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "category",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_category_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_category_past_share_category_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "category",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_category_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_category_past_share_merchant_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "merchant",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_merchant_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_category_past_share_merchant_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "merchant",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_merchant_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_category_past_share_category_band_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "category_band",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_category_band_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_category_past_share_category_band_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "category_band",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_category_band_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_category_past_share_transition_context_delta",
+      "op": "context_delta",
+      "signal": "category_past_share",
+      "context": "transition",
+      "definition": "Current signal minus same-person contextual past30d mean, shrunk by20 all-person-history pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_transition_context_delta.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    },
+    {
+      "name": "bc3_category_past_share_transition_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "transition",
+      "definition": "As context_delta standardized by shrunk contextual second moment.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0015666473746183168
+    }
+  ],
+  "excluded": [
+    {
+      "name": "bc3_nf_last5_mean_regime_merchant_context_delta",
+      "reasons": [
+        {
+          "existing": "nf_last5_mean_regime",
+          "method": "Pearson",
+          "value": 0.9762729946558831
+        },
+        {
+          "existing": "nf_last5_mean_regime",
+          "method": "Spearman",
+          "value": 0.9601329232968792
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_last5_mean_regime_category_band_context_delta",
+      "reasons": [
+        {
+          "existing": "nf_last5_mean_regime",
+          "method": "Pearson",
+          "value": 0.9560110210477357
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_context_delta",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Pearson",
+          "value": 0.9993998238502255
+        },
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9966342185137226
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_context_z",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9731200504146733
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_merchant_context_delta",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Pearson",
+          "value": 0.9984100979718532
+        },
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9903223371641346
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_merchant_context_z",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9719303631827927
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_band_context_delta",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Pearson",
+          "value": 0.9981049287187665
+        },
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9805632427162188
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_category_band_context_z",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9637300537893052
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_transition_context_delta",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Pearson",
+          "value": 0.9993310156145273
+        },
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9972986494697864
+        }
+      ]
+    },
+    {
+      "name": "bc3_nf_seq_previous_amount_z_transition_context_z",
+      "reasons": [
+        {
+          "existing": "nf_seq_previous_amount_z",
+          "method": "Spearman",
+          "value": 0.9739198291075759
+        }
+      ]
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_context_delta",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Pearson",
+          "value": 0.9799766725568008
+        }
+      ]
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_merchant_context_delta",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Pearson",
+          "value": 0.9828860176676907
+        }
+      ]
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_category_band_context_delta",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Pearson",
+          "value": 0.9792166953875926
+        }
+      ]
+    },
+    {
+      "name": "bc3_amount_to_mean_7d_transition_context_delta",
+      "reasons": [
+        {
+          "existing": "amount_to_mean_7d",
+          "method": "Pearson",
+          "value": 0.9816297168727063
+        }
+      ]
+    }
+  ]
+}

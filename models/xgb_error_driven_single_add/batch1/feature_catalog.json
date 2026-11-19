@@ -1,0 +1,375 @@
+{
+  "declared": [
+    {
+      "name": "ef_small30_6h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 30,
+      "hours": 6
+    },
+    {
+      "name": "ef_small30_6h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 30,
+      "hours": 6
+    },
+    {
+      "name": "ef_small30_6h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 30,
+      "hours": 6
+    },
+    {
+      "name": "ef_small30_24h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 30,
+      "hours": 24
+    },
+    {
+      "name": "ef_small30_24h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 30,
+      "hours": 24
+    },
+    {
+      "name": "ef_small30_24h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 30,
+      "hours": 24
+    },
+    {
+      "name": "ef_small50_6h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 50,
+      "hours": 6
+    },
+    {
+      "name": "ef_small50_6h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 50,
+      "hours": 6
+    },
+    {
+      "name": "ef_small50_6h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 50,
+      "hours": 6
+    },
+    {
+      "name": "ef_small50_24h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 50,
+      "hours": 24
+    },
+    {
+      "name": "ef_small50_24h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 50,
+      "hours": 24
+    },
+    {
+      "name": "ef_small50_24h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 50,
+      "hours": 24
+    },
+    {
+      "name": "ef_near50_6h_near_amount_logcount",
+      "op": "near_amount_logcount",
+      "hours": 6
+    },
+    {
+      "name": "ef_near50_6h_near_amount_merchant_diversity",
+      "op": "near_amount_merchant_diversity",
+      "hours": 6
+    },
+    {
+      "name": "ef_near50_24h_near_amount_logcount",
+      "op": "near_amount_logcount",
+      "hours": 24
+    },
+    {
+      "name": "ef_near50_24h_near_amount_merchant_diversity",
+      "op": "near_amount_merchant_diversity",
+      "hours": 24
+    },
+    {
+      "name": "ef_shift_recent_above_old75_fraction",
+      "op": "recent_above_old75_fraction"
+    },
+    {
+      "name": "ef_shift_plateau_run_above_old75",
+      "op": "plateau_run_above_old75"
+    },
+    {
+      "name": "ef_shift_rise_x_return_to_old75",
+      "op": "rise_x_return_to_old75"
+    },
+    {
+      "name": "ef_shift_rise_x_new_level_distance",
+      "op": "rise_x_new_level_distance"
+    },
+    {
+      "name": "ef_shift_rise_x_plateau_stability",
+      "op": "rise_x_plateau_stability"
+    },
+    {
+      "name": "ef_shift_rise_x_new_category_share",
+      "op": "rise_x_new_category_share"
+    },
+    {
+      "name": "ef_shift_stable_shift_current_new_category",
+      "op": "stable_shift_current_new_category"
+    },
+    {
+      "name": "ef_shift_rise_x_oldmerchant_retention",
+      "op": "rise_x_oldmerchant_retention"
+    }
+  ],
+  "retained": [
+    {
+      "name": "ef_small30_6h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 30,
+      "hours": 6,
+      "definition": "If current amount<=ceiling,log1p number of prior-window amounts<=ceiling;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small30_6h_small_logcount.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small30_6h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 30,
+      "hours": 6,
+      "definition": "If current small,(same-category prior small count+.5)/(all prior small count+7);otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small30_6h_small_samecategory_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small30_6h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 30,
+      "hours": 6,
+      "definition": "If current small,distinct merchants/prior small count,min2 historical small transactions;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small30_6h_small_merchant_diversity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.33259467596486375
+    },
+    {
+      "name": "ef_small30_24h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 30,
+      "hours": 24,
+      "definition": "If current amount<=ceiling,log1p number of prior-window amounts<=ceiling;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small30_24h_small_logcount.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small30_24h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 30,
+      "hours": 24,
+      "definition": "If current small,(same-category prior small count+.5)/(all prior small count+7);otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small30_24h_small_samecategory_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small30_24h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 30,
+      "hours": 24,
+      "definition": "If current small,distinct merchants/prior small count,min2 historical small transactions;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small30_24h_small_merchant_diversity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.2118772968704116
+    },
+    {
+      "name": "ef_small50_6h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 50,
+      "hours": 6,
+      "definition": "If current amount<=ceiling,log1p number of prior-window amounts<=ceiling;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small50_6h_small_logcount.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small50_6h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 50,
+      "hours": 6,
+      "definition": "If current small,(same-category prior small count+.5)/(all prior small count+7);otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small50_6h_small_samecategory_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small50_6h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 50,
+      "hours": 6,
+      "definition": "If current small,distinct merchants/prior small count,min2 historical small transactions;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small50_6h_small_merchant_diversity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.4111308941721858
+    },
+    {
+      "name": "ef_small50_24h_small_logcount",
+      "op": "small_logcount",
+      "ceiling": 50,
+      "hours": 24,
+      "definition": "If current amount<=ceiling,log1p number of prior-window amounts<=ceiling;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small50_24h_small_logcount.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small50_24h_small_samecategory_share",
+      "op": "small_samecategory_share",
+      "ceiling": 50,
+      "hours": 24,
+      "definition": "If current small,(same-category prior small count+.5)/(all prior small count+7);otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small50_24h_small_samecategory_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_small50_24h_small_merchant_diversity",
+      "op": "small_merchant_diversity",
+      "ceiling": 50,
+      "hours": 24,
+      "definition": "If current small,distinct merchants/prior small count,min2 historical small transactions;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_small50_24h_small_merchant_diversity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.2337212650641912
+    },
+    {
+      "name": "ef_near50_6h_near_amount_logcount",
+      "op": "near_amount_logcount",
+      "hours": 6,
+      "definition": "If current<=50,log1p prior-window count within max(2,15%current amount) of current amount;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_near50_6h_near_amount_logcount.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_near50_6h_near_amount_merchant_diversity",
+      "op": "near_amount_merchant_diversity",
+      "hours": 6,
+      "definition": "If current<=50,distinct merchants/number of similar amounts in window,min2;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_near50_6h_near_amount_merchant_diversity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.5249116889855708
+    },
+    {
+      "name": "ef_near50_24h_near_amount_logcount",
+      "op": "near_amount_logcount",
+      "hours": 24,
+      "definition": "If current<=50,log1p prior-window count within max(2,15%current amount) of current amount;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_near50_24h_near_amount_logcount.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "ef_near50_24h_near_amount_merchant_diversity",
+      "op": "near_amount_merchant_diversity",
+      "hours": 24,
+      "definition": "If current<=50,distinct merchants/number of similar amounts in window,min2;otherwise0.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_near50_24h_near_amount_merchant_diversity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.49121665350435784
+    },
+    {
+      "name": "ef_shift_recent_above_old75_fraction",
+      "op": "recent_above_old75_fraction",
+      "definition": "Fraction last5 amounts above preceding disjoint20 q75;require5recent/10older.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_recent_above_old75_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "ef_shift_plateau_run_above_old75",
+      "op": "plateau_run_above_old75",
+      "definition": "Number of consecutive ending prior amounts above disjoint preceding20 q75,capped5.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_plateau_run_above_old75.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "ef_shift_rise_x_return_to_old75",
+      "op": "rise_x_return_to_old75",
+      "definition": "Positive log(mean recent5+1)-log(mean old20+1) times current amount<=old20 q75.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_rise_x_return_to_old75.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "ef_shift_rise_x_new_level_distance",
+      "op": "rise_x_new_level_distance",
+      "definition": "Positive rise times abs(log(current+1)-median(log recent5))/(median absolute log deviation+.1).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_rise_x_new_level_distance.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "ef_shift_rise_x_plateau_stability",
+      "op": "rise_x_plateau_stability",
+      "definition": "Positive rise/(population std(log recent5)+.1).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_rise_x_plateau_stability.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "ef_shift_rise_x_new_category_share",
+      "op": "rise_x_new_category_share",
+      "definition": "Positive rise times fraction recent5 categories absent from old20 categories.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_rise_x_new_category_share.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "ef_shift_stable_shift_current_new_category",
+      "op": "stable_shift_current_new_category",
+      "definition": "rise/(std(log recent5)+.1) times current category present recent5 but absent old20.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_stable_shift_current_new_category.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    },
+    {
+      "name": "ef_shift_rise_x_oldmerchant_retention",
+      "op": "rise_x_oldmerchant_retention",
+      "definition": "Positive rise times fraction recent5 merchants present among old20 merchants.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_error_driven_single_add\\batch1\\columns\\ef_shift_rise_x_oldmerchant_retention.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.011179646984025614
+    }
+  ],
+  "excluded": []
+}

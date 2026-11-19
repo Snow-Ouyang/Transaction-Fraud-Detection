@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "initial_inputs": 40,
+  "drop_candidates": 40,
+  "new_drop_fits": 204,
+  "reused_baseline_prefix5": 1,
+  "max_add_candidates": 11,
+  "no_test": true
+}

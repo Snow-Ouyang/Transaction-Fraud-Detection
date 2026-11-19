@@ -1,0 +1,13 @@
+{
+  "stage": "complete; independent audit passed; campaign closed",
+  "batch": 6,
+  "round": 7,
+  "completed_fits": 1045,
+  "current_inputs": 30,
+  "selected_additions": [
+    "bc3_category_past_share_transition_context_z"
+  ],
+  "last_complete_score": 260755,
+  "updated_utc": "2026-10-26T10:24:18.947412+00:00",
+  "stop_reason": "ALL_DECLARED_BATCHES_EXHAUSTED"
+}

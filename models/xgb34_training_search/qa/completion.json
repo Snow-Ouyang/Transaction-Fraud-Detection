@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "inputs": 34,
+  "policy_comparisons": 15,
+  "parameter_configs": 8,
+  "phase1_new_fits": 34,
+  "parameter_new_fits": 40,
+  "total_new_fits": 74,
+  "no_outer_target_labels_in_fit_or_calibration": true,
+  "native_parameters_verified": true,
+  "no_official_test_access": true,
+  "timings_sha256": "2f7918b8c13abc144a664b00e2d9321adfda11097ea1cafbaa516ba40575235c"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "paused_by_user; completed folds preserved",
+  "session_id": 89011,
+  "expected_fits": 306,
+  "workers": 1,
+  "model_threads": -1,
+  "check_interval_minutes": 40,
+  "preparation_passed": true,
+  "prepared_columns": 50,
+  "source_hash_exact": true,
+  "initial_pre_fit_failures": [
+    "catboost dependency path",
+    "thread_count=-1 omitted by get_params"
+  ],
+  "initial_successful_fits": 0,
+  "completed_candidates": 27,
+  "partial": [
+    {
+      "feature": "rel_hour_7d",
+      "completed_folds": 3
+    }
+  ],
+  "baseline": 492070,
+  "paused_controller_pid": 30116
+}

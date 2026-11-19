@@ -1,0 +1,1 @@
+Before any fit:toy past-tie permutations changed compensated sums by5.3e-15. Preserve historical time/ID canonical input ordering in selected wrappers before original primitives,restore requested row order. No tolerance relaxation or training rerun;canonical historical values unchanged and exact original NPYSHA remains mandatory.

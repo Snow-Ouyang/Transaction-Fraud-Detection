@@ -1,0 +1,16 @@
+{
+  "fixed_removed": "personal_amt_rank",
+  "new_fits": 30,
+  "baseline_inputs": 33,
+  "candidate_inputs": 32,
+  "baseline_local_score": 255555,
+  "do_not_duplicate": true,
+  "workers": 6,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb33_conditional_drop/run_conditional.py",
+  "no_kaggle_or_push": true,
+  "threads_per_model": 4,
+  "status": "complete; all QA passed",
+  "candidates": 6,
+  "session_id": 99151,
+  "completed_utc": "2026-10-25T06:07:40.534029+00:00"
+}

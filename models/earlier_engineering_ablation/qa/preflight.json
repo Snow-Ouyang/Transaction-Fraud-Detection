@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "configurations": 38,
+  "fits": 114,
+  "workers": 6,
+  "logical_cpus": 24,
+  "available_gb": 11.869708288,
+  "checks": "Frozen hashes, exact baseline parameters, deletion sets, latest context unchanged; no fitting during preflight."
+}

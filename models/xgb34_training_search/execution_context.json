@@ -1,0 +1,19 @@
+{
+  "status": "complete; all QA passed",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb34_training_search/run_search.py",
+  "fixed_inputs": 34,
+  "public_baseline": 145080,
+  "workers": 6,
+  "threads_per_fit": 4,
+  "policy_phase_new_fits": 34,
+  "policy_phase_reused_fits": 1,
+  "max_total_new_fits": 202,
+  "parameter_candidates": 8,
+  "log": "models/xgb34_training_search/execution.log",
+  "progress": "models/xgb34_training_search/progress.json",
+  "final_qa": "models/xgb34_training_search/qa/completion.json",
+  "do_not_duplicate": true,
+  "no_kaggle_or_push": true,
+  "session_id": 69555,
+  "completed_utc": "2026-10-25T02:41:12.439576+00:00"
+}

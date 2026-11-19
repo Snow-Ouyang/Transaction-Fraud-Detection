@@ -1,0 +1,8 @@
+{
+  "all_passed": true,
+  "new_fits_checked": 14,
+  "new_prediction_rows_checked": 1632280,
+  "policy_folds_checked": 24,
+  "old_policy_exactly_reproduced": true,
+  "checks": "Declared params, ordered features, IDs, sample counts, score hashes, past-only OOF source intervals and earlier threshold windows; original baseline thresholds and utilities exactly reproduced."
+}

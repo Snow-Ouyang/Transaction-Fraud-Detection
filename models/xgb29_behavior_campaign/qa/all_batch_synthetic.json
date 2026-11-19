@@ -1,0 +1,35 @@
+{
+  "all_passed": true,
+  "batches": [
+    {
+      "batch": 1,
+      "candidates": 32,
+      "all_passed": true
+    },
+    {
+      "batch": 2,
+      "candidates": 36,
+      "all_passed": true
+    },
+    {
+      "batch": 3,
+      "candidates": 40,
+      "all_passed": true
+    },
+    {
+      "batch": 4,
+      "candidates": 32,
+      "all_passed": true
+    },
+    {
+      "batch": 5,
+      "candidates": 36,
+      "all_passed": true
+    },
+    {
+      "batch": 6,
+      "candidates": 32,
+      "all_passed": true
+    }
+  ]
+}

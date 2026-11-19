@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "sentinel_fits": 2,
+  "main_fits": 40,
+  "main_subsample": 0.9,
+  "source_hashes": true,
+  "independent_threshold_curves": 32,
+  "first_stage_frozen": true
+}

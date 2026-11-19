@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "new_successful_fits": 495,
+  "unique_complete_candidates": 99,
+  "baseline_public_score_user_reported": 151190,
+  "baseline_local_score": 261195,
+  "best_local_score": 261650,
+  "gain_local": 455,
+  "gain_vs_original30_local": 895,
+  "best_inputs": 33,
+  "first_stage": "Original ownXGB30 and peerCatBoost46 historical forward probabilities, independently calibrated from earlier blocks",
+  "second_stage": {
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "learning_rate": 0.05
+  },
+  "removed_second_stage_feature": "logamt_vs_global_category_7d",
+  "period_gains": [
+    15,
+    435,
+    5
+  ],
+  "earlier_stress_gain": -315,
+  "best_public_score": null,
+  "public_upload": false,
+  "official_test_prediction_generated": false,
+  "all_audits_passed": true
+}

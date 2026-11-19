@@ -1,0 +1,165 @@
+{
+  "Test": {
+    "decisions": {
+      "episode": 10688,
+      "36": 10686,
+      "36_long": 10690
+    },
+    "long_vs_36": [
+      14,
+      10
+    ],
+    "dense5": {
+      "added_vs_cd": 20,
+      "removed_vs_cd": 7173,
+      "unflagged_outside": 40,
+      "flagged_removed": 7072
+    },
+    "dense10": {
+      "added_vs_cd": 324,
+      "removed_vs_cd": 4197,
+      "unflagged_outside": 384,
+      "flagged_removed": 4180
+    },
+    "dense20": {
+      "added_vs_cd": 954,
+      "removed_vs_cd": 480,
+      "unflagged_outside": 821,
+      "flagged_removed": 480
+    }
+  },
+  "Train": {
+    "normal_label_range": {
+      "outside": [
+        8896,
+        0
+      ],
+      "inside": [
+        1697,
+        1392403
+      ],
+      "inside_near": [
+        1695,
+        9291
+      ]
+    },
+    "cd24": {
+      "outside": [
+        9018,
+        1541
+      ],
+      "inside": [
+        1575,
+        1390862
+      ],
+      "inside_near": [
+        1575,
+        10333
+      ]
+    },
+    "dense5": {
+      "outside": [
+        2087,
+        233
+      ],
+      "inside": [
+        8506,
+        1392170
+      ],
+      "inside_near": [
+        5517,
+        5376
+      ]
+    },
+    "dense10": {
+      "outside": [
+        6474,
+        1819
+      ],
+      "inside": [
+        4119,
+        1390584
+      ],
+      "inside_near": [
+        4073,
+        10049
+      ]
+    },
+    "dense20": {
+      "outside": [
+        9109,
+        3074
+      ],
+      "inside": [
+        1484,
+        1389329
+      ],
+      "inside_near": [
+        1484,
+        14530
+      ]
+    },
+    "new_vs_cd_by_quarter": {
+      "2024Q1": {
+        "added": [
+          3,
+          11
+        ],
+        "removed": [
+          179,
+          0
+        ]
+      },
+      "2024Q2": {
+        "added": [
+          4,
+          43
+        ],
+        "removed": [
+          479,
+          3
+        ]
+      },
+      "2024Q3": {
+        "added": [
+          2,
+          83
+        ],
+        "removed": [
+          541,
+          83
+        ]
+      },
+      "2024Q4": {
+        "added": [
+          7,
+          206
+        ],
+        "removed": [
+          742,
+          33
+        ]
+      },
+      "2025Q1": {
+        "added": [
+          0,
+          17
+        ],
+        "removed": [
+          420,
+          0
+        ]
+      },
+      "2025Q2": {
+        "added": [
+          3,
+          37
+        ],
+        "removed": [
+          202,
+          0
+        ]
+      }
+    }
+  }
+}

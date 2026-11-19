@@ -1,0 +1,32 @@
+{
+  "branch": "risk",
+  "k": 1,
+  "fit_n": 182306,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 10,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 15.849243299999216,
+  "score_sha256": "c8c93b8859b3c6bccb91948f43ce05d7460ebc9ce4f9164c78128d2505f8ab18",
+  "schema_sha256": "49e2d3b3f497d49dce1930faa5a1f913823941897cec89ab2a458db044d8c70f",
+  "native_sha256": "13b05b41ad96e80669cc7501ae70aa9854caab0e2393676d34f97c4d0ad7b233"
+}

@@ -1,0 +1,32 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "fraud": 10593,
+  "blocks": 6,
+  "drop_configurations": 80,
+  "new_drop_fits": 480,
+  "cached_baseline_fits": 12,
+  "teammate_columns_reviewed": 50,
+  "historical_neutral": {
+    "catboost": [
+      "global_category_logcount_7d"
+    ],
+    "xgboost": [
+      "category_history_count",
+      "global_hour_logcount_1d",
+      "global_hour_logcount_7d",
+      "global_hour_share_1d",
+      "global_job_logcount_1d",
+      "global_merchant_share_1d",
+      "global_merchant_share_7d",
+      "global_state_share_1d",
+      "global_state_share_7d",
+      "has_customer_history",
+      "personal_amt_rank",
+      "personal_amt_z",
+      "personal_std_prior",
+      "previous_merchant_km"
+    ]
+  },
+  "checks": "Exact ID/order/labels/times; own and teammate frozen cache provenance;6block baseline reproduction; preserved parameter constructor; duplicate values and categorical role audited."
+}

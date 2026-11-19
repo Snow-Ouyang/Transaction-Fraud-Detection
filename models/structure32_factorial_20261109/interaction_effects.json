@@ -1,0 +1,7 @@
+{
+  "difference_in_differences": {
+    "forward": -5260,
+    "coverage": 1815
+  },
+  "interpretation": "Conditional interaction within this finite design, not independent statistical significance."
+}

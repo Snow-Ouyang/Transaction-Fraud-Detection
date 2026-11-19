@@ -1,0 +1,19 @@
+{
+  "all_passed": true,
+  "scope": "prediction differences only",
+  "hashes": {
+    "prediction_differences.py": "4a3942bdf6111fe353b678a12d3cdd42e8efb773219e3fd61f395d7a6b823ea9",
+    "describe_cases.py": "cad15e1747b417967868225ed66a10ccc03ebd323824da8f888c3514699b63c1",
+    "compare_saved_submissions.py": "cd55ee9b96410e9728d3c78bbfc5ed391dde7a1187d3296c02c3102715402b01",
+    "prediction_differences.json": "f91559bed96c5056ebb9d6b26f011620093725b7d36811956e3ec55b1c494c69",
+    "PREDICTION_DIFFERENCES.md": "7a571ef48eb92f1228e5f53360923632eb47b7565771724f1d319b93fe8d9fe6",
+    "disagreements.csv": "6515af621410dfadbd1c9179a4c1f3696a3e4f605f2d359bf881ac34ea8c99e4",
+    "case_profiles.json": "1cd8defe6f3285bdbe7bd88283d0b7ad8b36d49adadec181a956910ebe706059",
+    "saved_submission_differences.json": "30937bf325486dbe11c2874b1035599b8305d368f00b68dc6ad26395a1f7cf55",
+    "saved_submission_disagreements.csv": "829a646c1d1cd1a22d1bab3e2be64690964cdce51d4239775c16dd3cd0bf7cce",
+    "qa/differences_audit.json": "581d263775b80391cf416a4c0a41e15617e777b9ecbd9718da82ba633c891b18",
+    "qa/case_profiles.json": "6026d4733a910d1a76bced709db6c37c7cee0fffc653f75948edb08ebd3a77e6"
+  },
+  "no_blend_result": true,
+  "lock_released": true
+}

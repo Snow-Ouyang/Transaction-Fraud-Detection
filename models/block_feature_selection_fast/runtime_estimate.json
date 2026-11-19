@@ -1,0 +1,34 @@
+{
+  "source": "Measured previous6concurrent folds/4threads with exact selected fast models.",
+  "families": {
+    "catboost": {
+      "training_seconds_per_fold": 174.27518963333569,
+      "drop_configs": 40,
+      "estimated_add_configs": 49,
+      "estimated_drop_wall_seconds": 6971.007585333427,
+      "estimated_add_wall_seconds": 8539.484292033449
+    },
+    "xgboost": {
+      "training_seconds_per_fold": 121.11110996666442,
+      "drop_configs": 40,
+      "estimated_add_configs": 56,
+      "estimated_drop_wall_seconds": 4844.4443986665765,
+      "estimated_add_wall_seconds": 6782.222158133207
+    }
+  },
+  "pure_fit_ideal_total_hours": 7.538099565046295,
+  "practical_total_hours": [
+    8,
+    11
+  ],
+  "practical_drop_hours": [
+    3.5,
+    4.5
+  ],
+  "practical_add_hours": [
+    4.5,
+    6
+  ],
+  "confirmation_max_new_fits": 12,
+  "caveats": "Adds/schema/probability saving/QA and unequal fold duration add overhead. Candidate count freezes only after drops. Higher-score confirmation may add30-60minutes. Memory pressure/external load can delay further."
+}

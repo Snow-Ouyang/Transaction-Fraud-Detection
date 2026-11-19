@@ -1,0 +1,19 @@
+{
+  "status": "complete; independent audit passed; campaign closed",
+  "do_not_duplicate": true,
+  "source_session39586_confirmed_exit0": true,
+  "source_lock_absent": true,
+  "source_final_audit_passed": true,
+  "original_budget_unchanged": true,
+  "automation_id": "xgb29-8",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb_transition_continuation/run_pipeline.py",
+  "controller_session": 72721,
+  "no_duplicate": true,
+  "stop_reason": "ALL_DECLARED_BATCHES_EXHAUSTED",
+  "completed_utc": "2026-10-26T11:40:19.401616+00:00",
+  "post_run_audit_passed": true,
+  "last_complete_round": 1,
+  "campaign_closed_utc": "2026-10-26T13:47:34.460958+00:00",
+  "automation_deleted": true,
+  "no_further_dispatch": true
+}

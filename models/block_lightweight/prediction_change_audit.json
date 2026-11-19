@@ -1,0 +1,63 @@
+{
+  "source": "OOF only; own chosen pooled thresholds per configuration; official test not generated",
+  "models": {
+    "catboost": {
+      "run": "catboost__d8__n800",
+      "old_score": 460220,
+      "new_score": 467730,
+      "gain": 7510,
+      "gain_percent": 1.6318282560514537,
+      "old": {
+        "TP": 10288,
+        "FP": 4736,
+        "FN": 305,
+        "precision": 0.6847710330138446,
+        "recall": 0.9712074011139432,
+        "average_precision": 0.9625118523135138
+      },
+      "new": {
+        "TP": 10334,
+        "FP": 4614,
+        "FN": 259,
+        "precision": 0.6913299438051913,
+        "recall": 0.975549891437742,
+        "average_precision": 0.9702167244095534
+      },
+      "decision_changes": 1910,
+      "decision_change_rate": 0.0013613723773980824,
+      "corrected": 1039,
+      "new_errors": 871,
+      "training_mean_seconds": 269.5444846499983,
+      "positive_blocks": 6
+    },
+    "xgboost": {
+      "run": "xgboost__d6__n1200",
+      "old_score": 471080,
+      "new_score": 477635,
+      "gain": 6555,
+      "gain_percent": 1.3914833998471596,
+      "old": {
+        "TP": 10324,
+        "FP": 3644,
+        "FN": 269,
+        "precision": 0.7391179839633448,
+        "recall": 0.9746058718021335,
+        "average_precision": 0.970737286272036
+      },
+      "new": {
+        "TP": 10372,
+        "FP": 3773,
+        "FN": 221,
+        "precision": 0.7332626369741958,
+        "recall": 0.9791371660530539,
+        "average_precision": 0.9659140275871123
+      },
+      "decision_changes": 1285,
+      "decision_change_rate": 0.0009158971230138932,
+      "corrected": 602,
+      "new_errors": 683,
+      "training_mean_seconds": 170.5619629833333,
+      "positive_blocks": 5
+    }
+  }
+}

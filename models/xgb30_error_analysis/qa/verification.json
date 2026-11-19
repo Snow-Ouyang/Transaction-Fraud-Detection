@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "rows": 720005,
+  "groups": {
+    "TN": 714497,
+    "TP": 5259,
+    "FP": 239,
+    "FN": 10
+  },
+  "score_reproduced_exactly": 260755,
+  "features": 30,
+  "numeric_features": 28,
+  "categorical_features": 2,
+  "outer_prediction_IDs_and_hashes_verified": true,
+  "all_errors_matched": true,
+  "matched_same_truth_and_outerblock": true,
+  "matched_same_customer_excluded": true,
+  "maximum50_controls": true,
+  "no_training": true,
+  "no_threshold_changes": true,
+  "no_official_test": true,
+  "raw_ID_label_category_time_independent_alignment_passed": true,
+  "format_only_missing_denominator_repair": true,
+  "initial_log_retained": true
+}

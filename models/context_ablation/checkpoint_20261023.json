@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-10-23T00:37:56.626731-04:00",
+  "timezone": "America/New_York",
+  "observed_completed_fits": 148,
+  "planned_fits": 234,
+  "observed_completed_configurations": 48,
+  "planned_configurations": 78,
+  "observed_elapsed_hours": 5.24,
+  "rough_remaining_hours": 3.04,
+  "parallel_processes": 4,
+  "threads_per_model": 4,
+  "approx_max_training_threads": 16,
+  "reported_logical_cpu": 24,
+  "cpu_utilization_single_2s_sample_percent": 67.3,
+  "ram_total_gb": 33.75,
+  "ram_available_gb_at_check": 6.82,
+  "ram_used_percent": 79.8,
+  "scores_read": false,
+  "training_restarted": false,
+  "model_or_worker_parameters_changed": false,
+  "remaining_fits_at_snapshot": 86,
+  "decision": "Keep existing4-process executor running. It is already multiprocessing. No scaling benchmark performed;6 processes have idealized1.5x aggregate throughput ceiling versus4 at fixed per-model4 threads, not a measured speedup. Each worker loads its own frame; memory headroom and thread contention can reduce/reverse gains. Existing executor cannot hot-resize; restarting could lose in-progress folds, while completed fold records remain resumable."
+}

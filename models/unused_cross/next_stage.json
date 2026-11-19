@@ -1,0 +1,5 @@
+{
+  "eligible_families": [],
+  "condition": "Winner gain>5/10000 and at least2/3 windows improve.",
+  "action": "Conditional natural added-group ablation, max6 groups per family, max36 fits; if no eligible families finish with NO_STABLE_INCREMENT, no blind expansion."
+}

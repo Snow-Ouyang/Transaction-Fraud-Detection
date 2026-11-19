@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "initial_inputs": 30,
+  "baseline_exact_score": 260755,
+  "baseline5_fits_reused": true,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h",
+    "category_mean_to_recent_mean",
+    "past_mean_amt",
+    "personal_amt_z"
+  ],
+  "minimum_acceptance_gain": 200,
+  "declared_batches": 1,
+  "declared_candidates": 24,
+  "workers": 6,
+  "threads": 4,
+  "no_official_test": true
+}

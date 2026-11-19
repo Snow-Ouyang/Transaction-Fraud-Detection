@@ -1,0 +1,147 @@
+{
+  "all_passed": true,
+  "same_second_24h": true,
+  "candidates": {
+    "baseline": {
+      "literal_histories": 3297,
+      "thresholds": {
+        "2": {
+          "threshold": 0.00966167962178588,
+          "threshold_window_utility": 75030,
+          "flags": 2845,
+          "delta_vs_always_normal": 255630,
+          "candidate_groups": 238176
+        },
+        "3": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 164435,
+          "flags": 4455,
+          "delta_vs_always_normal": 532935,
+          "candidate_groups": 483747
+        },
+        "4": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 257930,
+          "flags": 6499,
+          "delta_vs_always_normal": 816130,
+          "candidate_groups": 751249
+        },
+        "5": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 347840,
+          "flags": 8356,
+          "delta_vs_always_normal": 1087240,
+          "candidate_groups": 909681
+        }
+      },
+      "baseline_exact": true
+    },
+    "recent3": {
+      "literal_histories": 3297,
+      "thresholds": {
+        "2": {
+          "threshold": 0.00966167962178588,
+          "threshold_window_utility": 75030,
+          "flags": 2845,
+          "delta_vs_always_normal": 255630,
+          "candidate_groups": 238176
+        },
+        "3": {
+          "threshold": 0.020601289346814156,
+          "threshold_window_utility": 164530,
+          "flags": 4498,
+          "delta_vs_always_normal": 533030,
+          "candidate_groups": 483712
+        },
+        "4": {
+          "threshold": 0.020601289346814156,
+          "threshold_window_utility": 257525,
+          "flags": 6549,
+          "delta_vs_always_normal": 815725,
+          "candidate_groups": 746992
+        },
+        "5": {
+          "threshold": 0.02003637421876192,
+          "threshold_window_utility": 346750,
+          "flags": 8481,
+          "delta_vs_always_normal": 1086150,
+          "candidate_groups": 901944
+        }
+      },
+      "baseline_exact": false
+    },
+    "recent9": {
+      "literal_histories": 3297,
+      "thresholds": {
+        "2": {
+          "threshold": 0.00966167962178588,
+          "threshold_window_utility": 75030,
+          "flags": 2845,
+          "delta_vs_always_normal": 255630,
+          "candidate_groups": 238176
+        },
+        "3": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 164435,
+          "flags": 4455,
+          "delta_vs_always_normal": 532935,
+          "candidate_groups": 483747
+        },
+        "4": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 257930,
+          "flags": 6499,
+          "delta_vs_always_normal": 816130,
+          "candidate_groups": 751249
+        },
+        "5": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 347720,
+          "flags": 8349,
+          "delta_vs_always_normal": 1087120,
+          "candidate_groups": 911788
+        }
+      },
+      "baseline_exact": false
+    },
+    "recent12": {
+      "literal_histories": 3297,
+      "thresholds": {
+        "2": {
+          "threshold": 0.00966167962178588,
+          "threshold_window_utility": 75030,
+          "flags": 2845,
+          "delta_vs_always_normal": 255630,
+          "candidate_groups": 238176
+        },
+        "3": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 164435,
+          "flags": 4455,
+          "delta_vs_always_normal": 532935,
+          "candidate_groups": 483747
+        },
+        "4": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 257930,
+          "flags": 6499,
+          "delta_vs_always_normal": 816130,
+          "candidate_groups": 751249
+        },
+        "5": {
+          "threshold": 0.020733166486024857,
+          "threshold_window_utility": 347840,
+          "flags": 8356,
+          "delta_vs_always_normal": 1087240,
+          "candidate_groups": 909681
+        }
+      },
+      "baseline_exact": false
+    }
+  },
+  "hashes": {
+    "recent3": "8c7fdc13a2899da7b334dae151531b052dbec8d16b96257e521600034be8588f",
+    "recent9": "5edd4330824aa72c022a6639f87cc33c44ac29b56cf186e8cab74f0f1675594b",
+    "recent12": "f9665e60b8e12c9046751f2a21321f52662431802f27308254028ea1156d9953"
+  }
+}

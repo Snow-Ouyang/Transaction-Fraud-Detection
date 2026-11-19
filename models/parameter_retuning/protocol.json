@@ -1,0 +1,921 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "weekday",
+    "merchant",
+    "job",
+    "city",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "folds": [
+    {
+      "name": "D1",
+      "fit_end": "2024-10-01",
+      "threshold_end": "2024-11-01",
+      "dev_start": "2024-11-01",
+      "dev_end": "2025-01-01"
+    },
+    {
+      "name": "D2",
+      "fit_end": "2025-01-01",
+      "threshold_end": "2025-02-01",
+      "dev_start": "2025-02-01",
+      "dev_end": "2025-04-01"
+    },
+    {
+      "name": "D3",
+      "fit_end": "2025-04-01",
+      "threshold_end": "2025-05-01",
+      "dev_start": "2025-05-01",
+      "dev_end": "2025-06-01"
+    }
+  ],
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "experiment": "v7_fixed_input_parameter_retuning",
+  "workers": 4,
+  "primary": "Maximum equal-window mean absolute official score/10000. Also lock/report pooled-score leader.",
+  "tie": "Worst-window score/10000, smaller depth, fewer trees, stronger L2, run id.",
+  "stability": "Report paired mean and positive-window count; no auxiliary-metric veto.",
+  "hypothesis": "More inputs need not require more complexity. Mostly equal/higher tree budgets and depth; two shallower controls per family. Larger L2/min_child_weight mean stronger constraints.",
+  "fixed": "Exactly CB16/XGB15 ordered inputs, seed7406, previous fit/cal/dev windows, natural prevalence, weights/sampling/encoding unchanged.",
+  "thresholds": "Exact tied-score maximum only on preceding calibration window; equal optimum fewer flags. No dev/June threshold search.",
+  "scope": "Finite 12 CatBoost and 16 XGBoost configurations including two reused baselines. 26 new candidates, 78 fits. No adaptive grid, feature changes, or additional candidates.",
+  "june": "Previously observed diagnostic. Only locked equal-window/pooled winners and baselines evaluated after both families locked. No reselection.",
+  "official_test": "Never loaded or scored. No submission, upload or git push.",
+  "output": "Markdown, JSON, necessary local model/prediction logs only.",
+  "baselines": {
+    "catboost": {
+      "folder": "models/behavior_context/runs/CB__combined",
+      "run_id": "CB__combined",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "CB5",
+        "iterations": 500,
+        "depth": 10,
+        "l2_leaf_reg": 30
+      }
+    },
+    "xgboost": {
+      "folder": "models/leave_one_out/runs/XGB__joint__mean_positive",
+      "run_id": "XGB__joint__mean_positive",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "X5",
+        "n_estimators": 500,
+        "max_depth": 10,
+        "reg_lambda": 30,
+        "min_child_weight": 5
+      }
+    }
+  },
+  "jobs": [
+    {
+      "run_id": "CBT01",
+      "family": "catboost",
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "more trees"
+    },
+    {
+      "run_id": "CBT02",
+      "family": "catboost",
+      "config": {
+        "id": "CBT02",
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "slower learning, more trees"
+    },
+    {
+      "run_id": "CBT03",
+      "family": "catboost",
+      "config": {
+        "id": "CBT03",
+        "depth": 12,
+        "iterations": 500,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "deeper trees"
+    },
+    {
+      "run_id": "CBT04",
+      "family": "catboost",
+      "config": {
+        "id": "CBT04",
+        "depth": 12,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "deeper and more trees"
+    },
+    {
+      "run_id": "CBT05",
+      "family": "catboost",
+      "config": {
+        "id": "CBT05",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 60,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "more trees, stronger L2"
+    },
+    {
+      "run_id": "CBT06",
+      "family": "catboost",
+      "config": {
+        "id": "CBT06",
+        "depth": 12,
+        "iterations": 500,
+        "l2_leaf_reg": 60,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "deeper, stronger L2"
+    },
+    {
+      "run_id": "CBT07",
+      "family": "catboost",
+      "config": {
+        "id": "CBT07",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 10,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "more trees, weaker L2"
+    },
+    {
+      "run_id": "CBT08",
+      "family": "catboost",
+      "config": {
+        "id": "CBT08",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.08
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "larger learning rate and budget"
+    },
+    {
+      "run_id": "CBT09",
+      "family": "catboost",
+      "config": {
+        "id": "CBT09",
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 60,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "slower learning, stronger L2"
+    },
+    {
+      "run_id": "CBT10",
+      "family": "catboost",
+      "config": {
+        "id": "CBT10",
+        "depth": 8,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "shallower control"
+    },
+    {
+      "run_id": "CBT11",
+      "family": "catboost",
+      "config": {
+        "id": "CBT11",
+        "depth": 8,
+        "iterations": 800,
+        "l2_leaf_reg": 60,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "shallower regularized control"
+    },
+    {
+      "run_id": "XGT01",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT01",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "more trees"
+    },
+    {
+      "run_id": "XGT02",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "slower learning, more trees"
+    },
+    {
+      "run_id": "XGT03",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT03",
+        "max_depth": 12,
+        "n_estimators": 500,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "deeper trees"
+    },
+    {
+      "run_id": "XGT04",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT04",
+        "max_depth": 12,
+        "n_estimators": 800,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "deeper and more trees"
+    },
+    {
+      "run_id": "XGT05",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT05",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 60,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "more trees, stronger L2"
+    },
+    {
+      "run_id": "XGT06",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT06",
+        "max_depth": 12,
+        "n_estimators": 500,
+        "reg_lambda": 60,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "deeper, stronger L2"
+    },
+    {
+      "run_id": "XGT07",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT07",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 10,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "more trees, weaker L2"
+    },
+    {
+      "run_id": "XGT08",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT08",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 30,
+        "min_child_weight": 1,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "less constrained leaves"
+    },
+    {
+      "run_id": "XGT09",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT09",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 30,
+        "min_child_weight": 10,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "more constrained leaves"
+    },
+    {
+      "run_id": "XGT10",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT10",
+        "max_depth": 12,
+        "n_estimators": 800,
+        "reg_lambda": 60,
+        "min_child_weight": 10,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "deeper regularized trees"
+    },
+    {
+      "run_id": "XGT11",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT11",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.08
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "larger learning rate and budget"
+    },
+    {
+      "run_id": "XGT12",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT12",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 60,
+        "min_child_weight": 10,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "slower learning, stronger constraints"
+    },
+    {
+      "run_id": "XGT13",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT13",
+        "max_depth": 8,
+        "n_estimators": 800,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "shallower control"
+    },
+    {
+      "run_id": "XGT14",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT14",
+        "max_depth": 8,
+        "n_estimators": 800,
+        "reg_lambda": 60,
+        "min_child_weight": 10,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "shallower regularized control"
+    },
+    {
+      "run_id": "XGT15",
+      "family": "xgboost",
+      "config": {
+        "id": "XGT15",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 30,
+        "min_child_weight": 20,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "role": "strong leaf constraint"
+    }
+  ]
+}

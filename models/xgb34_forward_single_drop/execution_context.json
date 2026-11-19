@@ -1,0 +1,15 @@
+{
+  "baseline_local_score": 255225,
+  "fixed_inputs": 34,
+  "threads_per_model": 4,
+  "no_kaggle_or_push": true,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb34_forward_single_drop/run_drop.py",
+  "do_not_duplicate": true,
+  "new_fits": 170,
+  "status": "complete; all QA passed",
+  "candidates": 34,
+  "workers": 6,
+  "single_drop_inputs": 33,
+  "session_id": 51636,
+  "completed_utc": "2026-10-25T05:58:21.804945+00:00"
+}

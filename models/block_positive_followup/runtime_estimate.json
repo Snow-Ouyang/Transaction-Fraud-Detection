@@ -1,0 +1,26 @@
+{
+  "previous_campaign_mean_fit_seconds": {
+    "catboost": 236.26422559456995,
+    "xgboost": 127.77006966250013
+  },
+  "ideal_purefit_hours": 4.009333816838973,
+  "practical_core_hours": [
+    4.5,
+    6
+  ],
+  "confirmation_extra_minutes": [
+    15,
+    30
+  ],
+  "counts": {
+    "catboost": {
+      "drop": 1,
+      "add": 39
+    },
+    "xgboost": {
+      "drop": 14,
+      "add": 25
+    }
+  },
+  "caveat": "Mean from previous full campaign6fold concurrency; different current feature mixtures/load may change duration."
+}

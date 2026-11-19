@@ -1,0 +1,92 @@
+{
+  "job": {
+    "run_id": "drop28__prefix1",
+    "candidate_id": "drop28",
+    "removed": "nf_seq_previous_amount_z",
+    "features": [
+      "amt",
+      "hour",
+      "past_count",
+      "gap_seconds",
+      "count_24h",
+      "merchant",
+      "amount_to_mean_7d",
+      "mean_7d_to_past_mean",
+      "category_past_share",
+      "amount_excess_recent7d",
+      "hour_activity_acceleration",
+      "gap_recent_activity_scale",
+      "category_history_count",
+      "hour_sin",
+      "hour_cos",
+      "logamt_vs_global_category_7d",
+      "personal_sum_24h",
+      "amt_over_personal_max",
+      "personal_std_prior",
+      "personal_ncat_24h",
+      "personal_night_share",
+      "home_merchant_km",
+      "previous_merchant_km",
+      "merchant_speed_kmh",
+      "global_state_share_1d",
+      "peer__rel_category_1d",
+      "nf_seq_last5_category_diversity",
+      "nf_last5_mean_regime",
+      "bc3_category_past_share_transition_context_z"
+    ],
+    "config": {
+      "id": "LIGHT_D8_N800",
+      "depth": 8,
+      "iterations": 800,
+      "l2_leaf_reg": 30,
+      "learning_rate": 0.05
+    },
+    "spec": {
+      "kind": "prefix",
+      "k": 1
+    },
+    "split_sha256": "ea5e30890780e4b484dbf805118ea231a51b4dfbb22ae24e61a2b069c8eb7ccb"
+  },
+  "parameters": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "depth": 8,
+    "iterations": 800,
+    "l2_leaf_reg": 30,
+    "random_seed": 7406
+  },
+  "actual_constructor": {
+    "iterations": 800,
+    "learning_rate": 0.05,
+    "depth": 8,
+    "l2_leaf_reg": 30,
+    "loss_function": "Logloss",
+    "counter_calc_method": "SkipTest",
+    "thread_count": 4,
+    "random_seed": 7406,
+    "verbose": false,
+    "has_time": true,
+    "allow_writing_files": false,
+    "boosting_type": "Plain",
+    "task_type": "CPU",
+    "cat_features": [
+      "hour",
+      "merchant"
+    ]
+  },
+  "tree_count": 800,
+  "fit_n": 182306,
+  "score_n": 242250,
+  "score_sha256": "f327b64bcf1bcfeeb296ab53013ae2322617ff6bccfa93de25382e13435f05a4",
+  "schema_sha256": "98becf13c74280b871f1b62d50f5eefe58f1e528f4a583f5543d624a010d874b",
+  "native_sha256": "ed55d5cdeb00ceee4dfae45177315dc2a2ce5cd8bee02e5c424f3620620ef543",
+  "training_seconds": 72.38262780000514,
+  "inference_seconds": 0.23300999999628402,
+  "wall_seconds": 73.68225869999878
+}

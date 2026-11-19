@@ -1,0 +1,822 @@
+[
+  {
+    "name": "baseline",
+    "primary": {
+      "TP": 5259,
+      "FP": 151,
+      "FN": 10,
+      "utility": 261195
+    },
+    "gain": 0,
+    "folds": [
+      {
+        "k": 2,
+        "choice": {
+          "threshold": 0.015460439957678318,
+          "threshold_window_utility": 73785,
+          "flags": 2536,
+          "delta_vs_always_normal": 254385,
+          "candidate_groups": 238189
+        },
+        "metrics": {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.015460439957678318,
+          "TP": 1861,
+          "FP": 356,
+          "FN": 18,
+          "TN": 256200,
+          "flags": 2217,
+          "utility": 89470,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 277370,
+          "utility_per_10000": 3461.992377193492,
+          "delta_per_10000": 10732.67939714048,
+          "precision": 0.8394226432115471,
+          "recall": 0.9904204364023417,
+          "false_positive_rate": 0.0013876112817474548,
+          "false_positives_per_10000_normal": 13.876112817474548,
+          "accuracy": 0.9985528275968812,
+          "f1": 0.90869140625,
+          "average_precision": 0.9929963630328685,
+          "roc_auc": 0.9997208924924986,
+          "logloss": 0.0013374902986302676,
+          "brier_score": 0.00030816381259463267,
+          "true_positive_gain": 93050,
+          "false_negative_cost": -1800,
+          "false_positive_cost": -1780
+        }
+      },
+      {
+        "k": 3,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 163410,
+          "flags": 4598,
+          "delta_vs_always_normal": 531910,
+          "candidate_groups": 483556
+        },
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.018142972141504288,
+          "TP": 1893,
+          "FP": 88,
+          "FN": 4,
+          "TN": 294590,
+          "flags": 1981,
+          "utility": 93810,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 283510,
+          "utility_per_10000": 3163.112197589143,
+          "delta_per_10000": 9559.470622945291,
+          "precision": 0.95557799091368,
+          "recall": 0.9978914074855034,
+          "false_positive_rate": 0.00029863104812710825,
+          "false_positives_per_10000_normal": 2.9863104812710826,
+          "accuracy": 0.9996897917895979,
+          "f1": 0.9762764311500773,
+          "average_precision": 0.9983008773572718,
+          "roc_auc": 0.9999576926229921,
+          "logloss": 0.00043873704569930927,
+          "brier_score": 0.00010986571798084373,
+          "true_positive_gain": 94650,
+          "false_negative_cost": -400,
+          "false_positive_cost": -440
+        }
+      },
+      {
+        "k": 4,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 257220,
+          "flags": 6579,
+          "delta_vs_always_normal": 815420,
+          "candidate_groups": 750266
+        },
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.018142972141504288,
+          "TP": 1808,
+          "FP": 38,
+          "FN": 4,
+          "TN": 179951,
+          "flags": 1846,
+          "utility": 89810,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 271010,
+          "utility_per_10000": 4940.016831590585,
+          "delta_per_10000": 14906.958707597869,
+          "precision": 0.9794149512459371,
+          "recall": 0.9977924944812362,
+          "false_positive_rate": 0.00021112401313413598,
+          "false_positives_per_10000_normal": 2.11124013134136,
+          "accuracy": 0.9997689781684369,
+          "f1": 0.9885183160196829,
+          "average_precision": 0.999291977219317,
+          "roc_auc": 0.9998040381839867,
+          "logloss": 0.0005251620507904071,
+          "brier_score": 0.0001346781258289505,
+          "true_positive_gain": 90400,
+          "false_negative_cost": -400,
+          "false_positive_cost": -190
+        }
+      },
+      {
+        "k": 5,
+        "choice": {
+          "threshold": 0.015460439957678318,
+          "threshold_window_utility": 347100,
+          "flags": 8597,
+          "delta_vs_always_normal": 1086500,
+          "candidate_groups": 906866
+        },
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.015460439957678318,
+          "TP": 1558,
+          "FP": 25,
+          "FN": 2,
+          "TN": 240044,
+          "flags": 1583,
+          "utility": 77575,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 233575,
+          "utility_per_10000": 3210.5003952340157,
+          "delta_per_10000": 9666.67908239491,
+          "precision": 0.9842072015161086,
+          "recall": 0.9987179487179487,
+          "false_positive_rate": 0.00010413672735755137,
+          "false_positives_per_10000_normal": 1.0413672735755137,
+          "accuracy": 0.9998882584457991,
+          "f1": 0.9914094813872096,
+          "average_precision": 0.9998216209096669,
+          "roc_auc": 0.9999986889453043,
+          "logloss": 0.0001586232281087705,
+          "brier_score": 3.716006927004162e-05,
+          "true_positive_gain": 77900,
+          "false_negative_cost": -200,
+          "false_positive_cost": -125
+        }
+      }
+    ],
+    "months": {
+      "9": 33525,
+      "10": 32185,
+      "11": 28100,
+      "12": 35065,
+      "13": 24610,
+      "14": 30135,
+      "15": 22905,
+      "16": 31000,
+      "17": 23670
+    },
+    "category_support": {
+      "history_lt5": 48200,
+      "history_ge5": 212995
+    },
+    "period_gains": [
+      0,
+      0,
+      0
+    ],
+    "month_gains": {
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0
+    },
+    "error_changes": {
+      "fraud_recovered": 0,
+      "new_misses": 0,
+      "false_alarms_removed": 0,
+      "new_false_alarms": 0
+    }
+  },
+  {
+    "name": "lambda5",
+    "primary": {
+      "TP": 5258,
+      "FP": 157,
+      "FN": 11,
+      "utility": 261015
+    },
+    "gain": -180,
+    "folds": [
+      {
+        "k": 2,
+        "choice": {
+          "threshold": 0.015460439957678318,
+          "threshold_window_utility": 73785,
+          "flags": 2536,
+          "delta_vs_always_normal": 254385,
+          "candidate_groups": 238189
+        },
+        "metrics": {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.015460439957678318,
+          "TP": 1861,
+          "FP": 356,
+          "FN": 18,
+          "TN": 256200,
+          "flags": 2217,
+          "utility": 89470,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 277370,
+          "utility_per_10000": 3461.992377193492,
+          "delta_per_10000": 10732.67939714048,
+          "precision": 0.8394226432115471,
+          "recall": 0.9904204364023417,
+          "false_positive_rate": 0.0013876112817474548,
+          "false_positives_per_10000_normal": 13.876112817474548,
+          "accuracy": 0.9985528275968812,
+          "f1": 0.90869140625,
+          "average_precision": 0.9929963630328685,
+          "roc_auc": 0.9997208924924986,
+          "logloss": 0.0013374902986302676,
+          "brier_score": 0.00030816381259463267,
+          "true_positive_gain": 93050,
+          "false_negative_cost": -1800,
+          "false_positive_cost": -1780
+        }
+      },
+      {
+        "k": 3,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 163410,
+          "flags": 4598,
+          "delta_vs_always_normal": 531910,
+          "candidate_groups": 483556
+        },
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.018142972141504288,
+          "TP": 1892,
+          "FP": 86,
+          "FN": 5,
+          "TN": 294592,
+          "flags": 1978,
+          "utility": 93670,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 283370,
+          "utility_per_10000": 3158.391637865632,
+          "delta_per_10000": 9554.750063221782,
+          "precision": 0.9565217391304348,
+          "recall": 0.9973642593568793,
+          "false_positive_rate": 0.0002918439788514921,
+          "false_positives_per_10000_normal": 2.918439788514921,
+          "accuracy": 0.9996931636179719,
+          "f1": 0.976516129032258,
+          "average_precision": 0.9983650668836744,
+          "roc_auc": 0.9999668231452858,
+          "logloss": 0.0004371974308505325,
+          "brier_score": 0.00011060412744884759,
+          "true_positive_gain": 94600,
+          "false_negative_cost": -500,
+          "false_positive_cost": -430
+        }
+      },
+      {
+        "k": 4,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 257080,
+          "flags": 6576,
+          "delta_vs_always_normal": 815280,
+          "candidate_groups": 750579
+        },
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.018142972141504288,
+          "TP": 1808,
+          "FP": 39,
+          "FN": 4,
+          "TN": 179950,
+          "flags": 1847,
+          "utility": 89805,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 271005,
+          "utility_per_10000": 4939.741805600629,
+          "delta_per_10000": 14906.683681607912,
+          "precision": 0.9788846778559827,
+          "recall": 0.9977924944812362,
+          "false_positive_rate": 0.00021667990821661325,
+          "false_positives_per_10000_normal": 2.1667990821661323,
+          "accuracy": 0.9997634776486378,
+          "f1": 0.9882481552336704,
+          "average_precision": 0.9992678773574395,
+          "roc_auc": 0.9998663549674613,
+          "logloss": 0.0005407615263799929,
+          "brier_score": 0.0001383785427255509,
+          "true_positive_gain": 90400,
+          "false_negative_cost": -400,
+          "false_positive_cost": -195
+        }
+      },
+      {
+        "k": 5,
+        "choice": {
+          "threshold": 0.011951035354286432,
+          "threshold_window_utility": 346915,
+          "flags": 8882,
+          "delta_vs_always_normal": 1086315,
+          "candidate_groups": 907457
+        },
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.011951035354286432,
+          "TP": 1558,
+          "FP": 32,
+          "FN": 2,
+          "TN": 240037,
+          "flags": 1590,
+          "utility": 77540,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 233540,
+          "utility_per_10000": 3209.0518936054864,
+          "delta_per_10000": 9665.230580766382,
+          "precision": 0.979874213836478,
+          "recall": 0.9987179487179487,
+          "false_positive_rate": 0.00013329501101766575,
+          "false_positives_per_10000_normal": 1.3329501101766574,
+          "accuracy": 0.9998592884132286,
+          "f1": 0.9892063492063492,
+          "average_precision": 0.9998356464281202,
+          "roc_auc": 0.9999987717206518,
+          "logloss": 0.0001523602236813889,
+          "brier_score": 3.60907590510779e-05,
+          "true_positive_gain": 77900,
+          "false_negative_cost": -200,
+          "false_positive_cost": -160
+        }
+      }
+    ],
+    "months": {
+      "9": 33375,
+      "10": 32185,
+      "11": 28110,
+      "12": 35055,
+      "13": 24625,
+      "14": 30125,
+      "15": 22895,
+      "16": 30985,
+      "17": 23660
+    },
+    "category_support": {
+      "history_lt5": 48065,
+      "history_ge5": 212950
+    },
+    "period_gains": [
+      -140,
+      -5,
+      -35
+    ],
+    "month_gains": {
+      "9": -150,
+      "10": 0,
+      "11": 10,
+      "12": -10,
+      "13": 15,
+      "14": -10,
+      "15": -10,
+      "16": -15,
+      "17": -10
+    },
+    "error_changes": {
+      "fraud_recovered": 0,
+      "new_misses": 1,
+      "false_alarms_removed": 13,
+      "new_false_alarms": 19
+    }
+  },
+  {
+    "name": "lambda20",
+    "primary": {
+      "TP": 5257,
+      "FP": 157,
+      "FN": 12,
+      "utility": 260865
+    },
+    "gain": -330,
+    "folds": [
+      {
+        "k": 2,
+        "choice": {
+          "threshold": 0.015460439957678318,
+          "threshold_window_utility": 73785,
+          "flags": 2536,
+          "delta_vs_always_normal": 254385,
+          "candidate_groups": 238189
+        },
+        "metrics": {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.015460439957678318,
+          "TP": 1861,
+          "FP": 356,
+          "FN": 18,
+          "TN": 256200,
+          "flags": 2217,
+          "utility": 89470,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 277370,
+          "utility_per_10000": 3461.992377193492,
+          "delta_per_10000": 10732.67939714048,
+          "precision": 0.8394226432115471,
+          "recall": 0.9904204364023417,
+          "false_positive_rate": 0.0013876112817474548,
+          "false_positives_per_10000_normal": 13.876112817474548,
+          "accuracy": 0.9985528275968812,
+          "f1": 0.90869140625,
+          "average_precision": 0.9929963630328685,
+          "roc_auc": 0.9997208924924986,
+          "logloss": 0.0013374902986302676,
+          "brier_score": 0.00030816381259463267,
+          "true_positive_gain": 93050,
+          "false_negative_cost": -1800,
+          "false_positive_cost": -1780
+        }
+      },
+      {
+        "k": 3,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 163410,
+          "flags": 4598,
+          "delta_vs_always_normal": 531910,
+          "candidate_groups": 483556
+        },
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.018142972141504288,
+          "TP": 1892,
+          "FP": 93,
+          "FN": 5,
+          "TN": 294585,
+          "flags": 1985,
+          "utility": 93635,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 283335,
+          "utility_per_10000": 3157.211497934755,
+          "delta_per_10000": 9553.569923290905,
+          "precision": 0.9531486146095718,
+          "recall": 0.9973642593568793,
+          "false_positive_rate": 0.00031559872131614846,
+          "false_positives_per_10000_normal": 3.1559872131614846,
+          "accuracy": 0.9996695608193543,
+          "f1": 0.9747552807831015,
+          "average_precision": 0.9981687854152389,
+          "roc_auc": 0.9999490200579293,
+          "logloss": 0.0004549481354307089,
+          "brier_score": 0.00011161359623128021,
+          "true_positive_gain": 94600,
+          "false_negative_cost": -500,
+          "false_positive_cost": -465
+        }
+      },
+      {
+        "k": 4,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 257045,
+          "flags": 6583,
+          "delta_vs_always_normal": 815245,
+          "candidate_groups": 750510
+        },
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.018142972141504288,
+          "TP": 1809,
+          "FP": 35,
+          "FN": 3,
+          "TN": 179954,
+          "flags": 1844,
+          "utility": 89975,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 271175,
+          "utility_per_10000": 4949.092689259135,
+          "delta_per_10000": 14916.034565266418,
+          "precision": 0.9810195227765727,
+          "recall": 0.9983443708609272,
+          "false_positive_rate": 0.0001944563278867042,
+          "false_positives_per_10000_normal": 1.944563278867042,
+          "accuracy": 0.9997909802476334,
+          "f1": 0.9896061269146609,
+          "average_precision": 0.9992972453666892,
+          "roc_auc": 0.9997741031929877,
+          "logloss": 0.0005226794089775999,
+          "brier_score": 0.00013072141152658027,
+          "true_positive_gain": 90450,
+          "false_negative_cost": -300,
+          "false_positive_cost": -175
+        }
+      },
+      {
+        "k": 5,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 347020,
+          "flags": 8427,
+          "delta_vs_always_normal": 1086420,
+          "candidate_groups": 907042
+        },
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.018142972141504288,
+          "TP": 1556,
+          "FP": 29,
+          "FN": 4,
+          "TN": 240040,
+          "flags": 1585,
+          "utility": 77255,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 233255,
+          "utility_per_10000": 3197.256951773173,
+          "delta_per_10000": 9653.435638934068,
+          "precision": 0.9817034700315458,
+          "recall": 0.9974358974358974,
+          "false_positive_rate": 0.00012079860373475959,
+          "false_positives_per_10000_normal": 1.207986037347596,
+          "accuracy": 0.9998634269893101,
+          "f1": 0.9895071542130366,
+          "average_precision": 0.9997426539997587,
+          "roc_auc": 0.9999979653285578,
+          "logloss": 0.00017050757490108084,
+          "brier_score": 3.6778838231670773e-05,
+          "true_positive_gain": 77800,
+          "false_negative_cost": -400,
+          "false_positive_cost": -145
+        }
+      }
+    ],
+    "months": {
+      "9": 33520,
+      "10": 32020,
+      "11": 28095,
+      "12": 35055,
+      "13": 24620,
+      "14": 30300,
+      "15": 22900,
+      "16": 30695,
+      "17": 23660
+    },
+    "category_support": {
+      "history_lt5": 48200,
+      "history_ge5": 212665
+    },
+    "period_gains": [
+      -175,
+      165,
+      -320
+    ],
+    "month_gains": {
+      "9": -5,
+      "10": -165,
+      "11": -5,
+      "12": -10,
+      "13": 10,
+      "14": 165,
+      "15": -5,
+      "16": -305,
+      "17": -10
+    },
+    "error_changes": {
+      "fraud_recovered": 1,
+      "new_misses": 3,
+      "false_alarms_removed": 20,
+      "new_false_alarms": 26
+    }
+  },
+  {
+    "name": "recent6",
+    "primary": {
+      "TP": 5260,
+      "FP": 151,
+      "FN": 9,
+      "utility": 261345
+    },
+    "gain": 150,
+    "folds": [
+      {
+        "k": 2,
+        "choice": {
+          "threshold": 0.015460439957678318,
+          "threshold_window_utility": 73785,
+          "flags": 2536,
+          "delta_vs_always_normal": 254385,
+          "candidate_groups": 238189
+        },
+        "metrics": {
+          "n": 258435,
+          "fraud": 1879,
+          "normal": 256556,
+          "threshold": 0.015460439957678318,
+          "TP": 1861,
+          "FP": 356,
+          "FN": 18,
+          "TN": 256200,
+          "flags": 2217,
+          "utility": 89470,
+          "always_normal_utility": -187900,
+          "delta_vs_always_normal": 277370,
+          "utility_per_10000": 3461.992377193492,
+          "delta_per_10000": 10732.67939714048,
+          "precision": 0.8394226432115471,
+          "recall": 0.9904204364023417,
+          "false_positive_rate": 0.0013876112817474548,
+          "false_positives_per_10000_normal": 13.876112817474548,
+          "accuracy": 0.9985528275968812,
+          "f1": 0.90869140625,
+          "average_precision": 0.9929963630328685,
+          "roc_auc": 0.9997208924924986,
+          "logloss": 0.0013374902986302676,
+          "brier_score": 0.00030816381259463267,
+          "true_positive_gain": 93050,
+          "false_negative_cost": -1800,
+          "false_positive_cost": -1780
+        }
+      },
+      {
+        "k": 3,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 163410,
+          "flags": 4598,
+          "delta_vs_always_normal": 531910,
+          "candidate_groups": 483556
+        },
+        "metrics": {
+          "n": 296575,
+          "fraud": 1897,
+          "normal": 294678,
+          "threshold": 0.018142972141504288,
+          "TP": 1893,
+          "FP": 89,
+          "FN": 4,
+          "TN": 294589,
+          "flags": 1982,
+          "utility": 93805,
+          "always_normal_utility": -189700,
+          "delta_vs_always_normal": 283505,
+          "utility_per_10000": 3162.943606170446,
+          "delta_per_10000": 9559.302031526595,
+          "precision": 0.955095862764884,
+          "recall": 0.9978914074855034,
+          "false_positive_rate": 0.00030202458276491626,
+          "false_positives_per_10000_normal": 3.0202458276491626,
+          "accuracy": 0.999686419961224,
+          "f1": 0.9760247486465584,
+          "average_precision": 0.998294464508425,
+          "roc_auc": 0.9999573044326829,
+          "logloss": 0.00043835412971907035,
+          "brier_score": 0.00010970403489650102,
+          "true_positive_gain": 94650,
+          "false_negative_cost": -400,
+          "false_positive_cost": -445
+        }
+      },
+      {
+        "k": 4,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 257215,
+          "flags": 6580,
+          "delta_vs_always_normal": 815415,
+          "candidate_groups": 750422
+        },
+        "metrics": {
+          "n": 181801,
+          "fraud": 1812,
+          "normal": 179989,
+          "threshold": 0.018142972141504288,
+          "TP": 1809,
+          "FP": 37,
+          "FN": 3,
+          "TN": 179952,
+          "flags": 1846,
+          "utility": 89965,
+          "always_normal_utility": -181200,
+          "delta_vs_always_normal": 271165,
+          "utility_per_10000": 4948.542637279223,
+          "delta_per_10000": 14915.484513286505,
+          "precision": 0.9799566630552546,
+          "recall": 0.9983443708609272,
+          "false_positive_rate": 0.00020556811805165872,
+          "false_positives_per_10000_normal": 2.0556811805165873,
+          "accuracy": 0.9997799792080352,
+          "f1": 0.9890650628758885,
+          "average_precision": 0.9992980171863263,
+          "roc_auc": 0.9998110566408541,
+          "logloss": 0.0005319395271583477,
+          "brier_score": 0.00013653636826081107,
+          "true_positive_gain": 90450,
+          "false_negative_cost": -300,
+          "false_positive_cost": -185
+        }
+      },
+      {
+        "k": 5,
+        "choice": {
+          "threshold": 0.018142972141504288,
+          "threshold_window_utility": 347180,
+          "flags": 8426,
+          "delta_vs_always_normal": 1086580,
+          "candidate_groups": 907143
+        },
+        "metrics": {
+          "n": 241629,
+          "fraud": 1560,
+          "normal": 240069,
+          "threshold": 0.018142972141504288,
+          "TP": 1558,
+          "FP": 25,
+          "FN": 2,
+          "TN": 240044,
+          "flags": 1583,
+          "utility": 77575,
+          "always_normal_utility": -156000,
+          "delta_vs_always_normal": 233575,
+          "utility_per_10000": 3210.5003952340157,
+          "delta_per_10000": 9666.67908239491,
+          "precision": 0.9842072015161086,
+          "recall": 0.9987179487179487,
+          "false_positive_rate": 0.00010413672735755137,
+          "false_positives_per_10000_normal": 1.0413672735755137,
+          "accuracy": 0.9998882584457991,
+          "f1": 0.9914094813872096,
+          "average_precision": 0.9998279573066939,
+          "roc_auc": 0.9999987289978918,
+          "logloss": 0.00014941778038062473,
+          "brier_score": 3.579159071544262e-05,
+          "true_positive_gain": 77900,
+          "false_negative_cost": -200,
+          "false_positive_cost": -125
+        }
+      }
+    ],
+    "months": {
+      "9": 33525,
+      "10": 32185,
+      "11": 28095,
+      "12": 35060,
+      "13": 24610,
+      "14": 30295,
+      "15": 22895,
+      "16": 31010,
+      "17": 23670
+    },
+    "category_support": {
+      "history_lt5": 48200,
+      "history_ge5": 213145
+    },
+    "period_gains": [
+      -5,
+      155,
+      0
+    ],
+    "month_gains": {
+      "9": 0,
+      "10": 0,
+      "11": -5,
+      "12": -5,
+      "13": 0,
+      "14": 160,
+      "15": -10,
+      "16": 10,
+      "17": 0
+    },
+    "error_changes": {
+      "fraud_recovered": 1,
+      "new_misses": 0,
+      "false_alarms_removed": 12,
+      "new_false_alarms": 12
+    }
+  }
+]

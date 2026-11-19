@@ -1,0 +1,23 @@
+{
+  "authorization": "User8-9h continuous new low-correlation batches;after conditional transition continuation no gains, explore cyclic timing distributions.Original budget unchanged.",
+  "initial_features": 30,
+  "initial_local_score": 260755,
+  "minimum_gain": 200,
+  "correlation_threshold": 0.95,
+  "workers": 6,
+  "threads": 4,
+  "budget_start_utc": "2026-10-26T06:31:28Z",
+  "dispatch_deadline_utc": "2026-10-26T14:46:28Z",
+  "hard_training_deadline_utc": "2026-10-26T15:26:28Z",
+  "budget_note": "8h15dispatch cutoff;active fits drain;8h55 hard training ceiling;final audit/report may finish afterward;never reset clock",
+  "batches": 1,
+  "candidate_counts": [
+    48
+  ],
+  "selection": ">=200 highest gain only;all remaining eligible candidates retested;incomplete round no promotion",
+  "no_official_test": true,
+  "no_submission": true,
+  "no_hyperparameters": true,
+  "source_campaign": "models/xgb29_behavior_campaign",
+  "preceding_completed_campaign": "models/xgb_transition_continuation"
+}

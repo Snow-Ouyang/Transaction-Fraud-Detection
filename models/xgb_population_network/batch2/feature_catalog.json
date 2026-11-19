@@ -1,0 +1,277 @@
+{
+  "declared": [
+    {
+      "name": "pn2_7d_mean_jaccard",
+      "days": 7,
+      "op": "mean_jaccard"
+    },
+    {
+      "name": "pn2_7d_max_jaccard",
+      "days": 7,
+      "op": "max_jaccard"
+    },
+    {
+      "name": "pn2_7d_mean_cosine",
+      "days": 7,
+      "op": "mean_cosine"
+    },
+    {
+      "name": "pn2_7d_neighbor_coverage",
+      "days": 7,
+      "op": "neighbor_coverage"
+    },
+    {
+      "name": "pn2_7d_log_common_customers",
+      "days": 7,
+      "op": "log_common_customers"
+    },
+    {
+      "name": "pn2_7d_degree_ratio",
+      "days": 7,
+      "op": "degree_ratio"
+    },
+    {
+      "name": "pn2_7d_supported_neighbor_fraction",
+      "days": 7,
+      "op": "supported_neighbor_fraction"
+    },
+    {
+      "name": "pn2_7d_weighted_affinity",
+      "days": 7,
+      "op": "weighted_affinity"
+    },
+    {
+      "name": "pn2_7d_edge_strength_x_coverage",
+      "days": 7,
+      "op": "edge_strength_x_coverage"
+    },
+    {
+      "name": "pn2_30d_mean_jaccard",
+      "days": 30,
+      "op": "mean_jaccard"
+    },
+    {
+      "name": "pn2_30d_max_jaccard",
+      "days": 30,
+      "op": "max_jaccard"
+    },
+    {
+      "name": "pn2_30d_mean_cosine",
+      "days": 30,
+      "op": "mean_cosine"
+    },
+    {
+      "name": "pn2_30d_neighbor_coverage",
+      "days": 30,
+      "op": "neighbor_coverage"
+    },
+    {
+      "name": "pn2_30d_log_common_customers",
+      "days": 30,
+      "op": "log_common_customers"
+    },
+    {
+      "name": "pn2_30d_degree_ratio",
+      "days": 30,
+      "op": "degree_ratio"
+    },
+    {
+      "name": "pn2_30d_supported_neighbor_fraction",
+      "days": 30,
+      "op": "supported_neighbor_fraction"
+    },
+    {
+      "name": "pn2_30d_weighted_affinity",
+      "days": 30,
+      "op": "weighted_affinity"
+    },
+    {
+      "name": "pn2_30d_edge_strength_x_coverage",
+      "days": 30,
+      "op": "edge_strength_x_coverage"
+    }
+  ],
+  "retained": [
+    {
+      "name": "pn2_7d_mean_jaccard",
+      "days": 7,
+      "op": "mean_jaccard",
+      "definition": "Mean Jaccard overlap between current merchant other-customer set and customer last5 distinct other merchants customer sets.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_mean_jaccard.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_max_jaccard",
+      "days": 7,
+      "op": "max_jaccard",
+      "definition": "Maximum such Jaccard.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_max_jaccard.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_mean_cosine",
+      "days": 7,
+      "op": "mean_cosine",
+      "definition": "Mean normalized intersection/sqrt(degree products).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_mean_cosine.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_neighbor_coverage",
+      "days": 7,
+      "op": "neighbor_coverage",
+      "definition": "Fraction of current merchant other customers reached through union of customer last5 other merchants.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_neighbor_coverage.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_log_common_customers",
+      "days": 7,
+      "op": "log_common_customers",
+      "definition": "log1p number of such reachable current-merchant customers.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_log_common_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_degree_ratio",
+      "days": 7,
+      "op": "degree_ratio",
+      "definition": "log((current merchant other-customer degree+.5)/(mean preferred merchant other-customer degree+.5)).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_degree_ratio.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_supported_neighbor_fraction",
+      "days": 7,
+      "op": "supported_neighbor_fraction",
+      "definition": "Fraction of preferred merchants having at least one other customer shared with current merchant.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_supported_neighbor_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_weighted_affinity",
+      "days": 7,
+      "op": "weighted_affinity",
+      "definition": "Mean Jaccard weighted by current customer window transaction counts at preferred merchants.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_weighted_affinity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_7d_edge_strength_x_coverage",
+      "days": 7,
+      "op": "edge_strength_x_coverage",
+      "definition": "Current customer transaction fraction at current merchant times neighbor coverage.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_7d_edge_strength_x_coverage.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008168234264388494
+    },
+    {
+      "name": "pn2_30d_mean_jaccard",
+      "days": 30,
+      "op": "mean_jaccard",
+      "definition": "Mean Jaccard overlap between current merchant other-customer set and customer last5 distinct other merchants customer sets.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_mean_jaccard.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_max_jaccard",
+      "days": 30,
+      "op": "max_jaccard",
+      "definition": "Maximum such Jaccard.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_max_jaccard.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_mean_cosine",
+      "days": 30,
+      "op": "mean_cosine",
+      "definition": "Mean normalized intersection/sqrt(degree products).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_mean_cosine.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_neighbor_coverage",
+      "days": 30,
+      "op": "neighbor_coverage",
+      "definition": "Fraction of current merchant other customers reached through union of customer last5 other merchants.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_neighbor_coverage.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_log_common_customers",
+      "days": 30,
+      "op": "log_common_customers",
+      "definition": "log1p number of such reachable current-merchant customers.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_log_common_customers.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_degree_ratio",
+      "days": 30,
+      "op": "degree_ratio",
+      "definition": "log((current merchant other-customer degree+.5)/(mean preferred merchant other-customer degree+.5)).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_degree_ratio.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_supported_neighbor_fraction",
+      "days": 30,
+      "op": "supported_neighbor_fraction",
+      "definition": "Fraction of preferred merchants having at least one other customer shared with current merchant.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_supported_neighbor_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_weighted_affinity",
+      "days": 30,
+      "op": "weighted_affinity",
+      "definition": "Mean Jaccard weighted by current customer window transaction counts at preferred merchants.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_weighted_affinity.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    },
+    {
+      "name": "pn2_30d_edge_strength_x_coverage",
+      "days": 30,
+      "op": "edge_strength_x_coverage",
+      "definition": "Current customer transaction fraction at current merchant times neighbor coverage.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_population_network\\batch2\\columns\\pn2_30d_edge_strength_x_coverage.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00470136764466898
+    }
+  ],
+  "excluded": []
+}

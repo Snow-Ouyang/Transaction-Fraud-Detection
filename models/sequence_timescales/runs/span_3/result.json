@@ -1,0 +1,32 @@
+{
+  "name": "span",
+  "k": 3,
+  "fit_n": 682991,
+  "fit_seconds": 36.230063599999994,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "b4ec6315ca0f6d75f51a664d90542378ae87879c97961289b6633281839b86f6",
+  "schema_sha256": "4bad7142d46e5060c89f541bc11345c7b2d3668a00759b547e1802d13236499f",
+  "native_sha256": "80b0a0fef7157837b738d785085fa535152c9256b6ef55d4616de97651e18497"
+}

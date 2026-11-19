@@ -1,0 +1,38 @@
+{
+  "source_protocol_sha256": "d6f9e8ed9bdffdc3c1591d905142de2f6cf47da3f17ce66f2c3f2707cd0bcdd1",
+  "cells": {
+    "f30_l10": [
+      30,
+      10
+    ],
+    "f30_l5": [
+      30,
+      5
+    ],
+    "f32_l10": [
+      32,
+      10
+    ],
+    "f32_l5": [
+      32,
+      5
+    ]
+  },
+  "second_stage_seeds": [
+    7407,
+    7408
+  ],
+  "first_stage_seed": 7406,
+  "main_subsample": 0.9,
+  "colsample_bytree": 1.0,
+  "sentinel_new_fits": 2,
+  "main_fit_records": 40,
+  "total_new_fits": 42,
+  "calibration": "Own earlier-only forward probabilities for each cell/seed",
+  "legacy_parent_metadata_ignored": [
+    "new_fits",
+    "configs",
+    "baseline_score"
+  ],
+  "note": "The raw protocol retains inherited parent experiment metadata. This effective view and per-job result parameters define the actual four-cell execution."
+}

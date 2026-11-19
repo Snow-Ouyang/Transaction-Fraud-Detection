@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "candidates": 31,
+  "restored_weak_features": 17,
+  "all_historical_NPY_exact": true,
+  "selected_only_outputs_stored": true,
+  "real_points": 12,
+  "mature_prefix_rows": [
+    1087035,
+    1315218
+  ],
+  "toy_same_second_label_qa": true,
+  "no_test": true
+}

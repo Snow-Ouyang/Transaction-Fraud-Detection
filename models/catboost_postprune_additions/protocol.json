@@ -1,0 +1,814 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "city",
+    "hour",
+    "job",
+    "merchant",
+    "peer__category",
+    "weekday",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "config": {
+    "id": "FINE_D7_N600",
+    "depth": 7,
+    "iterations": 600,
+    "l2_leaf_reg": 30,
+    "learning_rate": 0.05
+  },
+  "features": [
+    "hour",
+    "amount_to_past_mean",
+    "has_customer_history",
+    "past_mean_amt",
+    "gap_seconds",
+    "count_24h",
+    "new_merchant",
+    "mean_7d_to_past_mean",
+    "amount_to_shrunk_category_mean",
+    "amount_excess_recent7d",
+    "amount_excess_category",
+    "gap_recent_activity_scale",
+    "category_mean_to_personal_mean",
+    "category_mean_to_recent_mean",
+    "category_history_count",
+    "supported_category_amount_deviation",
+    "hour_cos",
+    "global_category_logmean_7d",
+    "logamt_vs_global_category_7d",
+    "personal_max_prior",
+    "amt_over_personal_max",
+    "personal_std_prior",
+    "personal_amt_z",
+    "personal_nmerch_24h",
+    "personal_ncat_24h",
+    "seconds_same_category",
+    "personal_amt_rank",
+    "personal_night_share",
+    "home_merchant_km",
+    "previous_merchant_km",
+    "merchant_speed_kmh",
+    "peer__lcnt_merchant_1d"
+  ],
+  "columns": {
+    "hour": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_029.npy",
+      "categorical": true,
+      "dtype": "<U2",
+      "source_path": "columns/feature_029.npy"
+    },
+    "amount_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_004.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_004.npy"
+    },
+    "has_customer_history": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\has_customer_history.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_027.npy"
+    },
+    "past_mean_amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_040.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_040.npy"
+    },
+    "gap_seconds": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_016.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_016.npy"
+    },
+    "count_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_013.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_013.npy"
+    },
+    "new_merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\new_merchant.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_038.npy"
+    },
+    "mean_7d_to_past_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_035.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_035.npy"
+    },
+    "amount_to_shrunk_category_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_005.npy"
+    },
+    "amount_excess_recent7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_002.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_002.npy"
+    },
+    "amount_excess_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_excess_category.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_000.npy"
+    },
+    "gap_recent_activity_scale": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_015.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_015.npy"
+    },
+    "category_mean_to_personal_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\category_mean_to_personal_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_009.npy"
+    },
+    "category_mean_to_recent_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_010.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_010.npy"
+    },
+    "category_history_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_008.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_008.npy"
+    },
+    "supported_category_amount_deviation": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\supported_category_amount_deviation.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_101.npy"
+    },
+    "hour_cos": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_031.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_031.npy"
+    },
+    "global_category_logmean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\global_category_logmean_7d.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_018.npy"
+    },
+    "logamt_vs_global_category_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_034.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_034.npy"
+    },
+    "personal_max_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_max_prior.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_093.npy"
+    },
+    "amt_over_personal_max": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_007.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_007.npy"
+    },
+    "personal_std_prior": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_097.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_097.npy"
+    },
+    "personal_amt_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_092.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_092.npy"
+    },
+    "personal_nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_096.npy"
+    },
+    "personal_ncat_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_094.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_094.npy"
+    },
+    "seconds_same_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\seconds_same_category.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_100.npy"
+    },
+    "personal_amt_rank": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_091.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_091.npy"
+    },
+    "personal_night_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_095.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_095.npy"
+    },
+    "home_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_028.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_028.npy"
+    },
+    "previous_merchant_km": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_099.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_099.npy"
+    },
+    "merchant_speed_kmh": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_037.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_037.npy"
+    },
+    "peer__lcnt_merchant_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\peer__lcnt_merchant_1d.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_064.npy"
+    },
+    "amt": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_006.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_006.npy"
+    },
+    "past_count": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_039.npy",
+      "categorical": false,
+      "dtype": "int64",
+      "source_path": "columns/feature_039.npy"
+    },
+    "merchant": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_036.npy",
+      "categorical": true,
+      "dtype": "<U43",
+      "source_path": "columns/feature_036.npy"
+    },
+    "amount_to_mean_7d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_003.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_003.npy"
+    },
+    "category_past_share": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_011.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_011.npy"
+    },
+    "hour_activity_acceleration": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_030.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_030.npy"
+    },
+    "hour_sin": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_032.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_032.npy"
+    },
+    "personal_sum_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_098.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_098.npy"
+    },
+    "global_state_share_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_025.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_025.npy"
+    },
+    "peer__rel_category_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\block_feature_selection\\columns\\feature_076.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_076.npy"
+    },
+    "nf_seq_last5_category_diversity": {
+      "name": "nf_seq_last5_category_diversity",
+      "family": "sequence",
+      "metric": "last5_category_diversity",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_last5_category_diversity.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_last5_mean_regime": {
+      "name": "nf_last5_mean_regime",
+      "family": "last",
+      "k": 5,
+      "metric": "mean_regime",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_last5_mean_regime.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "nf_seq_previous_amount_z": {
+      "name": "nf_seq_previous_amount_z",
+      "family": "sequence",
+      "metric": "previous_amount_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\columns\\nf_seq_previous_amount_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    "bc3_category_past_share_transition_context_z": {
+      "name": "bc3_category_past_share_transition_context_z",
+      "op": "context_z",
+      "signal": "category_past_share",
+      "context": "transition",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch3\\columns\\bc3_category_past_share_transition_context_z.npy",
+      "categorical": false,
+      "dtype": "float32"
+    },
+    "bc1_peer__rel_category_1d_z10": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc1_peer__rel_category_1d_z10.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "bc2_personal_night_share_stress_current_x5": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\bc2_personal_night_share_stress_current_x5.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_person_merchant_weekend_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_person_merchant_weekend_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "n2_sequence_merchant_repeat_run": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\n2_sequence_merchant_repeat_run.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_global_merchant_band_rate7_vs23": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_global_merchant_band_rate7_vs23.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_max_ratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_max_ratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_last20_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_last20_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cat_band_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cat_band_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_cell_shrunk_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_cell_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_merchant_logcount": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_merchant_logcount.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_person_weekday_logcount7": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_person_weekday_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_30d_sum_daily_relative": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_30d_sum_daily_relative.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_3d_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_3d_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "nf_window_6h_mean_logratio": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\nf_window_6h_mean_logratio.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_demographic_category_diversity5_z": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_demographic_category_diversity5_z.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "pb_occupation_short_amount_regime_delta": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\pb_occupation_short_amount_regime_delta.npy",
+      "dtype": "float32",
+      "categorical": false
+    },
+    "sq_category_js5_vs20": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_postprune_additions\\columns\\sq_category_js5_vs20.npy",
+      "dtype": "float32",
+      "categorical": false
+    }
+  },
+  "reused": {},
+  "external_runs": {
+    "r007_drop00__prefix1": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_backward\\runs\\r007_drop00__prefix1",
+    "r007_drop00__prefix2": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_backward\\runs\\r007_drop00__prefix2",
+    "r007_drop00__prefix3": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_backward\\runs\\r007_drop00__prefix3",
+    "r007_drop00__prefix4": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_backward\\runs\\r007_drop00__prefix4",
+    "r007_drop00__prefix5": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_backward\\runs\\r007_drop00__prefix5"
+  },
+  "workers": 6,
+  "threads": 4,
+  "candidates": [
+    "amt",
+    "past_count",
+    "merchant",
+    "amount_to_mean_7d",
+    "category_past_share",
+    "hour_activity_acceleration",
+    "hour_sin",
+    "personal_sum_24h",
+    "global_state_share_1d",
+    "peer__rel_category_1d",
+    "nf_seq_last5_category_diversity",
+    "nf_last5_mean_regime",
+    "nf_seq_previous_amount_z",
+    "bc3_category_past_share_transition_context_z",
+    "bc1_peer__rel_category_1d_z10",
+    "bc2_personal_night_share_stress_current_x5",
+    "n2_person_merchant_weekend_shrunk_z",
+    "n2_sequence_merchant_repeat_run",
+    "nf_global_merchant_band_rate7_vs23",
+    "nf_last20_max_ratio",
+    "nf_last20_mean_logratio",
+    "nf_person_cat_band_logcount7",
+    "nf_person_cell_shrunk_z",
+    "nf_person_merchant_logcount",
+    "nf_person_weekday_logcount7",
+    "nf_window_30d_sum_daily_relative",
+    "nf_window_3d_mean_logratio",
+    "nf_window_6h_mean_logratio",
+    "pb_demographic_category_diversity5_z",
+    "pb_occupation_short_amount_regime_delta",
+    "sq_category_js5_vs20"
+  ],
+  "initial_baseline_candidate": {
+    "id": "r007_drop00",
+    "removed": "amt",
+    "features": [
+      "hour",
+      "amount_to_past_mean",
+      "has_customer_history",
+      "past_mean_amt",
+      "gap_seconds",
+      "count_24h",
+      "new_merchant",
+      "mean_7d_to_past_mean",
+      "amount_to_shrunk_category_mean",
+      "amount_excess_recent7d",
+      "amount_excess_category",
+      "gap_recent_activity_scale",
+      "category_mean_to_personal_mean",
+      "category_mean_to_recent_mean",
+      "category_history_count",
+      "supported_category_amount_deviation",
+      "hour_cos",
+      "global_category_logmean_7d",
+      "logamt_vs_global_category_7d",
+      "personal_max_prior",
+      "amt_over_personal_max",
+      "personal_std_prior",
+      "personal_amt_z",
+      "personal_nmerch_24h",
+      "personal_ncat_24h",
+      "seconds_same_category",
+      "personal_amt_rank",
+      "personal_night_share",
+      "home_merchant_km",
+      "previous_merchant_km",
+      "merchant_speed_kmh",
+      "peer__lcnt_merchant_1d"
+    ],
+    "jobs": [
+      {
+        "run_id": "r007_drop00__prefix1",
+        "candidate_id": "r007_drop00",
+        "removed": "amt",
+        "added": null,
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 1
+        },
+        "split_sha256": "ea5e30890780e4b484dbf805118ea231a51b4dfbb22ae24e61a2b069c8eb7ccb"
+      },
+      {
+        "run_id": "r007_drop00__prefix2",
+        "candidate_id": "r007_drop00",
+        "removed": "amt",
+        "added": null,
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 2
+        },
+        "split_sha256": "f880be0e58f1b8e1796cd18522eaf9e8c80e55217b57d1304ee73cb30fc07031"
+      },
+      {
+        "run_id": "r007_drop00__prefix3",
+        "candidate_id": "r007_drop00",
+        "removed": "amt",
+        "added": null,
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 3
+        },
+        "split_sha256": "9c6b05aee7ce2b8d995e8176a74d918c76f5a629d1160735d11274904d2ed19d"
+      },
+      {
+        "run_id": "r007_drop00__prefix4",
+        "candidate_id": "r007_drop00",
+        "removed": "amt",
+        "added": null,
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 4
+        },
+        "split_sha256": "e4c7672ceb2693f827dff7e19719bd1bdac10fbd87e628a303da7ac74a61338d"
+      },
+      {
+        "run_id": "r007_drop00__prefix5",
+        "candidate_id": "r007_drop00",
+        "removed": "amt",
+        "added": null,
+        "features": [
+          "hour",
+          "amount_to_past_mean",
+          "has_customer_history",
+          "past_mean_amt",
+          "gap_seconds",
+          "count_24h",
+          "new_merchant",
+          "mean_7d_to_past_mean",
+          "amount_to_shrunk_category_mean",
+          "amount_excess_recent7d",
+          "amount_excess_category",
+          "gap_recent_activity_scale",
+          "category_mean_to_personal_mean",
+          "category_mean_to_recent_mean",
+          "category_history_count",
+          "supported_category_amount_deviation",
+          "hour_cos",
+          "global_category_logmean_7d",
+          "logamt_vs_global_category_7d",
+          "personal_max_prior",
+          "amt_over_personal_max",
+          "personal_std_prior",
+          "personal_amt_z",
+          "personal_nmerch_24h",
+          "personal_ncat_24h",
+          "seconds_same_category",
+          "personal_amt_rank",
+          "personal_night_share",
+          "home_merchant_km",
+          "previous_merchant_km",
+          "merchant_speed_kmh",
+          "peer__lcnt_merchant_1d"
+        ],
+        "config": {
+          "id": "FINE_D7_N600",
+          "depth": 7,
+          "iterations": 600,
+          "l2_leaf_reg": 30,
+          "learning_rate": 0.05
+        },
+        "spec": {
+          "kind": "prefix",
+          "k": 5
+        },
+        "split_sha256": "77c3740609e23bff9aaa984de877b4bb1de2e09d1a59d4c0d17ae0b2bd02de78"
+      }
+    ],
+    "aliases": {
+      "{\"k\": 1, \"kind\": \"prefix\"}": "r007_drop00__prefix1",
+      "{\"k\": 2, \"kind\": \"prefix\"}": "r007_drop00__prefix2",
+      "{\"k\": 3, \"kind\": \"prefix\"}": "r007_drop00__prefix3",
+      "{\"k\": 4, \"kind\": \"prefix\"}": "r007_drop00__prefix4",
+      "{\"k\": 5, \"kind\": \"prefix\"}": "r007_drop00__prefix5"
+    }
+  }
+}

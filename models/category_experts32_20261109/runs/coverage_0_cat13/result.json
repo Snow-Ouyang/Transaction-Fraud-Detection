@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "coverage",
+    "k": 0,
+    "category": "travel",
+    "category_index": 13,
+    "n0": 25020,
+    "n1": 100,
+    "target_n": 17730,
+    "expert": true,
+    "alpha": 0.5,
+    "run_id": "coverage_0_cat13"
+  },
+  "fit_n": 25120,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 1.3790187999984482,
+  "fit_ID_sha256": "7f27cdabd07fa0fe8adffb3e4669d3b40c88922f4c4b82de3ab42edc5919a89d",
+  "score_sha256": "0b04d33297f1805de097be2bb3b3219cec3abb5a1d73571f29f6dadd2d81021d",
+  "schema_sha256": "d46d0e2f5561cd657e86157e3b3fb3d7507c65f5f024ca7aa55448f685e8d4f8",
+  "native_sha256": "52dc4ac228a090b88f3f9b12fbfb5bb7052dbd52c15cfed41c1b1de922fe1d6b"
+}

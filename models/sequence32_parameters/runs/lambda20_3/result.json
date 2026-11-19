@@ -1,0 +1,32 @@
+{
+  "name": "lambda20",
+  "k": 3,
+  "fit_n": 682991,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 20,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 51.187857600001735,
+  "score_sha256": "fac8f3d6d3f2654e2e6a51c4fc7c3b976eb05456b5c6cb4107511ac459d4d6e3",
+  "schema_sha256": "1eee270058efc19febcc005926d6fb108a01b5de702ca4404e88fa064fef4dce",
+  "native_sha256": "469bedf988a6600141c78c53871dfc952062cefd4ad7b30d3ddbb49f22acfe76"
+}

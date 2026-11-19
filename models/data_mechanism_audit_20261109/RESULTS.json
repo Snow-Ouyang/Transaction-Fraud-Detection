@@ -1,0 +1,94 @@
+{
+  "all_passed": true,
+  "no_model_fit": true,
+  "no_new_submission_prediction": true,
+  "no_Kaggle_submission_or_score_query": true,
+  "original_source_hashes_unchanged": true,
+  "train_rows": 1402996,
+  "test_rows": 469843,
+  "support": {
+    "category_month_cells": 252,
+    "normal_nonempty_cells": 50,
+    "fraud_nonempty_cells": 252,
+    "fraud_in_zero_normal_cells": 8486,
+    "fraud_total": 10593,
+    "normal_daily_active_categories_median": 2.0,
+    "early_normal": 511837,
+    "early_normal_in_six": 511837,
+    "late_normal_in_six": 0,
+    "late_fraud_in_six": 3803,
+    "late_fraud": 5269
+  },
+  "shift": {
+    "mean_relative_progress_JS": 0.09051496839930101,
+    "mean_same_calendar_month_JS": 0.4036132271838622,
+    "category_progress_rank_correlation": 1.0,
+    "max_abs_category_median_progress_difference": 0.1133382002908192,
+    "limitation": "Unlabeled test mixture compared with labeled train normal. Alignment is descriptive evidence, not proof of a generation mechanism or test labels."
+  },
+  "entities": {
+    "train_customers": 1099,
+    "test_customers": 1097,
+    "test_known_customer_rows": 469292,
+    "test_new_customer_rows": 551,
+    "train_card_unique": 1099,
+    "test_card_unique": 1071,
+    "test_raw_card_matches_training_rows": 2962,
+    "test_scientific_card_rows": 466881,
+    "test_card_groups_with_multiple_static_customers": 22,
+    "test_rows_in_mixed_customer_card_groups": 18922,
+    "test_unseen_merchant_rows": 0,
+    "test_merchant_unique": 693,
+    "train_text_time_second_mismatch": 0,
+    "train_text_time_minute_mismatch": 0,
+    "train_raw_order_time_reversals": 159,
+    "test_text_time_second_mismatch": 461957,
+    "test_text_time_minute_mismatch": 0,
+    "test_raw_order_time_reversals": 0
+  },
+  "risk_identity": {
+    "training_static_vs_card_risk_exact": true,
+    "old_test_risk_reproduced_exact": true,
+    "test_rows": 469843,
+    "test_rows_any_risk_feature_changed": 9180,
+    "test_rows_strength_changed": 9179,
+    "test_rows_age_changed": 476,
+    "test_changed_rows_in_ambiguous_card_groups": 8627,
+    "test_prior_flag_raw_card": 17098,
+    "test_prior_flag_static_key": 16646,
+    "prior_flag_added_by_static": 9,
+    "prior_flag_removed_by_static": 461,
+    "literal_reference_checks": 130,
+    "limitation": "Feature-construction audit only. No changed fraud predictions, model fits, thresholds or submissions; performance effect unknown. Existing static-key equivalence checked on all train rows."
+  },
+  "submission_files": [
+    {
+      "file": "outputs\\submission_xgb30_context_forward_20261026\\xgboost\\submission_xgboost30_context_forward_ready.csv",
+      "rows": 469843,
+      "sha256": "a1b561e11cdcf0567e7b5699c9b4c154fd6ebb722b7a24de4f4c52f4ff359858",
+      "binary": true,
+      "Dummy_ID_order_exact": true,
+      "raw_test_ID_set_exact": true,
+      "raw_test_order_same": false
+    },
+    {
+      "file": "outputs\\submission_sequence32_lambda5_20261107\\submission_xgboost32_sequence_lambda5_ready.csv",
+      "rows": 469843,
+      "sha256": "ec193282d751c6ec3be9f45f8d7d69fd1c60c8607f7d1a1116ea7fefb0349bf5",
+      "binary": true,
+      "Dummy_ID_order_exact": true,
+      "raw_test_ID_set_exact": true,
+      "raw_test_order_same": false
+    },
+    {
+      "file": "outputs\\submission_risk33_20261107\\submission_xgboost33_dual_risk_ready.csv",
+      "rows": 469843,
+      "sha256": "90e4f4c58fee26b725d9ca5457460ba6136bc34cd61ce555a3e81bcc36d8ecca",
+      "binary": true,
+      "Dummy_ID_order_exact": true,
+      "raw_test_ID_set_exact": true,
+      "raw_test_order_same": false
+    }
+  ],
+  "seconds": 47.54979839999942
+}

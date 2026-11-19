@@ -1,0 +1,7 @@
+{
+  "mean_relative_progress_JS": 0.09051496839930101,
+  "mean_same_calendar_month_JS": 0.4036132271838622,
+  "category_progress_rank_correlation": 1.0,
+  "max_abs_category_median_progress_difference": 0.1133382002908192,
+  "limitation": "Unlabeled test mixture compared with labeled train normal. Alignment is descriptive evidence, not proof of a generation mechanism or test labels."
+}

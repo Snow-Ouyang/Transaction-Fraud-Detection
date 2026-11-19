@@ -1,0 +1,256 @@
+{
+  "halves": {
+    "2024H1": {
+      "eligible": 13,
+      "routine_match": 12,
+      "anchor_veto": 1,
+      "removed": 11,
+      "changed_days": 3,
+      "baseline": {
+        "score": 171840,
+        "fn": 0,
+        "fp": 82,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 171895,
+        "fn": 0,
+        "fp": 71,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 11,
+        "new_fn": 0,
+        "delta": 55
+      }
+    },
+    "2024H2": {
+      "eligible": 3,
+      "routine_match": 3,
+      "anchor_veto": 0,
+      "removed": 3,
+      "changed_days": 2,
+      "baseline": {
+        "score": 188575,
+        "fn": 0,
+        "fp": 45,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 188590,
+        "fn": 0,
+        "fp": 42,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 3,
+        "new_fn": 0,
+        "delta": 15
+      }
+    },
+    "2025H1": {
+      "eligible": 5,
+      "routine_match": 5,
+      "anchor_veto": 0,
+      "removed": 5,
+      "changed_days": 5,
+      "baseline": {
+        "score": 168405,
+        "fn": 0,
+        "fp": 39,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 168430,
+        "fn": 0,
+        "fp": 34,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 5,
+        "new_fn": 0,
+        "delta": 25
+      }
+    }
+  },
+  "quarters": {
+    "2024Q1": {
+      "eligible": 0,
+      "routine_match": 0,
+      "anchor_veto": 0,
+      "removed": 0,
+      "changed_days": 0,
+      "baseline": {
+        "score": 81895,
+        "fn": 0,
+        "fp": 11,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 81895,
+        "fn": 0,
+        "fp": 11,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      }
+    },
+    "2024Q2": {
+      "eligible": 13,
+      "routine_match": 6,
+      "anchor_veto": 0,
+      "removed": 6,
+      "changed_days": 1,
+      "baseline": {
+        "score": 89945,
+        "fn": 0,
+        "fp": 71,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 89975,
+        "fn": 0,
+        "fp": 65,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 6,
+        "new_fn": 0,
+        "delta": 30
+      }
+    },
+    "2024Q3": {
+      "eligible": 3,
+      "routine_match": 3,
+      "anchor_veto": 0,
+      "removed": 3,
+      "changed_days": 2,
+      "baseline": {
+        "score": 93805,
+        "fn": 0,
+        "fp": 29,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 93820,
+        "fn": 0,
+        "fp": 26,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 3,
+        "new_fn": 0,
+        "delta": 15
+      }
+    },
+    "2024Q4": {
+      "eligible": 0,
+      "routine_match": 0,
+      "anchor_veto": 0,
+      "removed": 0,
+      "changed_days": 0,
+      "baseline": {
+        "score": 94770,
+        "fn": 0,
+        "fp": 16,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 94770,
+        "fn": 0,
+        "fp": 16,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      }
+    },
+    "2025Q1": {
+      "eligible": 3,
+      "routine_match": 3,
+      "anchor_veto": 0,
+      "removed": 3,
+      "changed_days": 3,
+      "baseline": {
+        "score": 90450,
+        "fn": 0,
+        "fp": 30,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 90465,
+        "fn": 0,
+        "fp": 27,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 3,
+        "new_fn": 0,
+        "delta": 15
+      }
+    },
+    "2025Q2": {
+      "eligible": 2,
+      "routine_match": 2,
+      "anchor_veto": 0,
+      "removed": 2,
+      "changed_days": 2,
+      "baseline": {
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "candidate": {
+        "score": 77965,
+        "fn": 0,
+        "fp": 7,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10
+      }
+    }
+  },
+  "test": {
+    "eligible": 19,
+    "routine_match": 0,
+    "anchor_veto": 0,
+    "removed": 0,
+    "changed_days": 0
+  }
+}

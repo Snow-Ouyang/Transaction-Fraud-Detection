@@ -1,0 +1,270 @@
+{
+  "status": "complete",
+  "scope": "prediction differences only; no blend evaluated",
+  "outer_rows": 720005,
+  "xgb": {
+    "n": 720005,
+    "TP": 5259,
+    "FP": 239,
+    "FN": 10,
+    "TN": 714497,
+    "score": 260755
+  },
+  "peer46": {
+    "n": 720005,
+    "TP": 5240,
+    "FP": 601,
+    "FN": 29,
+    "TN": 714135,
+    "score": 256095
+  },
+  "folds": [
+    {
+      "block": 3,
+      "xgb_threshold": {
+        "threshold": 0.020733166486024857,
+        "calibration_score": 164435,
+        "flags": 4455
+      },
+      "peer_threshold": {
+        "threshold": 0.03152458481719014,
+        "calibration_score": 155695,
+        "flags": 6110
+      },
+      "xgb": {
+        "n": 296575,
+        "TP": 1893,
+        "FP": 151,
+        "FN": 4,
+        "TN": 294527,
+        "score": 93495
+      },
+      "peer": {
+        "n": 296575,
+        "TP": 1885,
+        "FP": 364,
+        "FN": 12,
+        "TN": 294314,
+        "score": 91230
+      }
+    },
+    {
+      "block": 4,
+      "xgb_threshold": {
+        "threshold": 0.020733166486024857,
+        "calibration_score": 257930,
+        "flags": 6499
+      },
+      "peer_threshold": {
+        "threshold": 0.03152458481719014,
+        "calibration_score": 246925,
+        "flags": 8359
+      },
+      "xgb": {
+        "n": 181801,
+        "TP": 1809,
+        "FP": 48,
+        "FN": 3,
+        "TN": 179941,
+        "score": 89910
+      },
+      "peer": {
+        "n": 181801,
+        "TP": 1799,
+        "FP": 173,
+        "FN": 13,
+        "TN": 179816,
+        "score": 87785
+      }
+    },
+    {
+      "block": 5,
+      "xgb_threshold": {
+        "threshold": 0.020733166486024857,
+        "calibration_score": 347840,
+        "flags": 8356
+      },
+      "peer_threshold": {
+        "threshold": 0.03152458481719014,
+        "calibration_score": 334710,
+        "flags": 10331
+      },
+      "xgb": {
+        "n": 241629,
+        "TP": 1557,
+        "FP": 40,
+        "FN": 3,
+        "TN": 240029,
+        "score": 77350
+      },
+      "peer": {
+        "n": 241629,
+        "TP": 1556,
+        "FP": 64,
+        "FN": 4,
+        "TN": 240005,
+        "score": 77080
+      }
+    }
+  ],
+  "overlap": {
+    "n": 720005,
+    "disagree": 607,
+    "both_FN": 9,
+    "xgb_FN_only": 1,
+    "peer_FN_only": 20,
+    "both_FP": 127,
+    "xgb_FP_only": 112,
+    "peer_FP_only": 474
+  },
+  "overlap_by_block": {
+    "3": {
+      "n": 296575,
+      "disagree": 359,
+      "both_FN": 4,
+      "xgb_FN_only": 0,
+      "peer_FN_only": 8,
+      "both_FP": 82,
+      "xgb_FP_only": 69,
+      "peer_FP_only": 282
+    },
+    "4": {
+      "n": 181801,
+      "disagree": 171,
+      "both_FN": 2,
+      "xgb_FN_only": 1,
+      "peer_FN_only": 11,
+      "both_FP": 31,
+      "xgb_FP_only": 17,
+      "peer_FP_only": 142
+    },
+    "5": {
+      "n": 241629,
+      "disagree": 77,
+      "both_FN": 3,
+      "xgb_FN_only": 0,
+      "peer_FN_only": 1,
+      "both_FP": 14,
+      "xgb_FP_only": 26,
+      "peer_FP_only": 50
+    }
+  },
+  "decision_cells": [
+    {
+      "xgb_flag": false,
+      "peer_flag": false,
+      "n": 714032,
+      "fraud": 9,
+      "normal": 714023
+    },
+    {
+      "xgb_flag": false,
+      "peer_flag": true,
+      "n": 475,
+      "fraud": 1,
+      "normal": 474
+    },
+    {
+      "xgb_flag": true,
+      "peer_flag": false,
+      "n": 132,
+      "fraud": 20,
+      "normal": 112
+    },
+    {
+      "xgb_flag": true,
+      "peer_flag": true,
+      "n": 5366,
+      "fraud": 5239,
+      "normal": 127
+    }
+  ],
+  "paired_score_contributions": {
+    "peer_corrects_xgb": 710,
+    "peer_breaks_xgb": 5370
+  },
+  "correlations": {
+    "all": {
+      "n": 720005,
+      "pearson": 0.9944276502904847,
+      "spearman": 0.5279477820912294
+    },
+    "fraud": {
+      "n": 5269,
+      "pearson": 0.7300159151935327,
+      "spearman": 0.5200715852169607
+    },
+    "normal": {
+      "n": 714736,
+      "pearson": 0.5416386926694714,
+      "spearman": 0.517434271311529
+    },
+    "decision_disagreement": {
+      "n": 607,
+      "pearson": -0.19191088111976148,
+      "spearman": -0.45704942253524744
+    }
+  },
+  "jointly_missed_fraud": [
+    {
+      "ID": 735243,
+      "block": 3,
+      "xgb_probability": 0.00023653623065911233,
+      "peer_probability": 1.4872096478860258e-05
+    },
+    {
+      "ID": 882001,
+      "block": 3,
+      "xgb_probability": 8.465485007036477e-05,
+      "peer_probability": 0.0032168827360961583
+    },
+    {
+      "ID": 882313,
+      "block": 3,
+      "xgb_probability": 0.00018257643387187272,
+      "peer_probability": 0.013015775845326188
+    },
+    {
+      "ID": 945500,
+      "block": 3,
+      "xgb_probability": 0.001233797986060381,
+      "peer_probability": 0.004518622448675666
+    },
+    {
+      "ID": 1055641,
+      "block": 4,
+      "xgb_probability": 7.70558131080179e-07,
+      "peer_probability": 1.7925898478945746e-05
+    },
+    {
+      "ID": 1124428,
+      "block": 4,
+      "xgb_probability": 0.0018641079077497125,
+      "peer_probability": 0.01388820623710591
+    },
+    {
+      "ID": 1272521,
+      "block": 5,
+      "xgb_probability": 0.0003113549901172519,
+      "peer_probability": 0.0044762150967994655
+    },
+    {
+      "ID": 1298959,
+      "block": 5,
+      "xgb_probability": 0.004760964307934046,
+      "peer_probability": 0.0016315225506739139
+    },
+    {
+      "ID": 1299334,
+      "block": 5,
+      "xgb_probability": 0.0006969296955503523,
+      "peer_probability": 0.0031145799722402893
+    }
+  ],
+  "limitations": "Historical repeatedly selected development; peer same-second earlier-row histories preserved; not independent holdout. Fixed-weight outer winner descriptive only.",
+  "no_new_public_score": true,
+  "case_files": [
+    "disagreements.csv",
+    "case_profiles.json"
+  ]
+}

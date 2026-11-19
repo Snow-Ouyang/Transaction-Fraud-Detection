@@ -1,0 +1,21 @@
+{
+  "all_passed": true,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h",
+    "category_mean_to_recent_mean",
+    "past_mean_amt",
+    "personal_amt_z"
+  ],
+  "baseline_inputs": 30,
+  "baseline_score_exact": 260755,
+  "candidates": [
+    "merchant_speed_kmh"
+  ],
+  "candidate_inputs": 29,
+  "new_fits": 5,
+  "baseline5_fits_reused": true,
+  "no_other_variables_tested": true,
+  "no_official_test": true
+}

@@ -1,0 +1,4 @@
+{
+  "reason": "Submission files follow the supplied Dummy template, which is a permutation of raw test order. Initial audit incorrectly required raw order.",
+  "action": "Validate exact Dummy order plus identical unique raw-test ID set. Preserve initial failing source/log/manifest. Existing CSVs and scores unchanged."
+}

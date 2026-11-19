@@ -1,0 +1,15 @@
+{
+  "status": "screen passed; thread compatibility benchmark running; pipeline waiting",
+  "screen_session": 96061,
+  "benchmark_session": 55379,
+  "pipeline_session": 67406,
+  "priority_candidates": [
+    "rel_state_1d",
+    "rel_state_7d",
+    "nmerch_24h",
+    "amt_vs_cat_7d"
+  ],
+  "workers": 3,
+  "threads_per_fit": 4,
+  "previous_complete_candidates": 27
+}

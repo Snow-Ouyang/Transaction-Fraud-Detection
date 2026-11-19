@@ -1,0 +1,7 @@
+{
+  "user_authorization": "If a feature batch is exhausted, design another and repeat;autonomous about8-9h",
+  "scope": "New meaningful low-correlation features on locked cumulativewinner;XGBoost only;no HPO/test/submission",
+  "time_budget_not_reset": true,
+  "if_all_six_exhausted_early": "Before final report/delete heartbeat, if >=90min dispatch time remains, inspect complete results and design one fresh audited batch in a new experiment directory,source existing selected_model exactreuse. Run sequentially only after controller exited/audit/lock clear. Do not resume completed six-batch controller or edit frozen files.",
+  "not_authorized": "blind reruns or exhausting time without new information"
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "training current full single-add round",
+  "round": 1,
+  "current_inputs": 35,
+  "accepted_additions": [
+    "nf_person_cell_shrunk_z"
+  ],
+  "completed_own_fits": 266,
+  "reused_source_fits": 150,
+  "updated_utc": "2026-10-27T16:49:19.302980+00:00"
+}

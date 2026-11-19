@@ -1,0 +1,108 @@
+{
+  "completed_utc": "2026-10-22T19:42:25+00:00",
+  "new_fits": 48,
+  "selections": {
+    "catboost": {
+      "score_leader": "CBG02",
+      "pooled_leader": "CBG01",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "CBG02",
+        "depth": 10,
+        "iterations": 1000,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "ranked": [
+        "CBG02",
+        "CBG01",
+        "CBA__drop__hour_activity_acceleration",
+        "CBG06",
+        "CBG03",
+        "CBG09",
+        "CBG04",
+        "CBG08",
+        "CBG07"
+      ]
+    },
+    "xgboost": {
+      "score_leader": "XGA__drop__supported_category_amount_deviation",
+      "pooled_leader": "XGA__drop__supported_category_amount_deviation",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "ranked": [
+        "XGA__drop__supported_category_amount_deviation",
+        "XGG08",
+        "XGG02",
+        "XGG06",
+        "XGG03",
+        "XGG09",
+        "XGG01",
+        "XGG07",
+        "XGG04"
+      ]
+    }
+  },
+  "selection_lock_sha256": "605aefd8a2f58da108c03ecd7ce1660eedc09afed5e0b3749a6c61775d058782",
+  "manifest_sha256": "0f199f61ed86b0a2cc3377d4231ad7e5d17b428d0c8cf42290c9ed90f529301e"
+}

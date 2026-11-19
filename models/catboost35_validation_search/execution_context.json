@@ -1,0 +1,14 @@
+{
+  "status": "complete; independent audit passed and nonwinner probabilities cleaned",
+  "session_id": 84912,
+  "baseline_inputs": 35,
+  "baseline_score": 259850,
+  "policy_jobs": 35,
+  "reused_prefixes": 4,
+  "policy_new_fits": 31,
+  "parameter_configs": 6,
+  "check_interval_minutes": 40,
+  "new_fits": 59,
+  "reused_fits": 6,
+  "post_run_audit_passed": true
+}

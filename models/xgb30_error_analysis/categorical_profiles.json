@@ -1,0 +1,6297 @@
+{
+  "hour": [
+    {
+      "value": "0",
+      "FP": 10,
+      "TN": 4272,
+      "FN": 0,
+      "TP": 454,
+      "FPR": 0.002335357309668379,
+      "FNR": 0.0
+    },
+    {
+      "value": "1",
+      "FP": 4,
+      "TN": 4243,
+      "FN": 0,
+      "TP": 456,
+      "FPR": 0.0009418412997409936,
+      "FNR": 0.0
+    },
+    {
+      "value": "10",
+      "FP": 1,
+      "TN": 4076,
+      "FN": 0,
+      "TP": 37,
+      "FPR": 0.0002452783909737552,
+      "FNR": 0.0
+    },
+    {
+      "value": "11",
+      "FP": 0,
+      "TN": 4259,
+      "FN": 0,
+      "TP": 31,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "12",
+      "FP": 18,
+      "TN": 55401,
+      "FN": 0,
+      "TP": 52,
+      "FPR": 0.0003247983543550046,
+      "FNR": 0.0
+    },
+    {
+      "value": "13",
+      "FP": 8,
+      "TN": 55474,
+      "FN": 0,
+      "TP": 56,
+      "FPR": 0.00014419090876320248,
+      "FNR": 0.0
+    },
+    {
+      "value": "14",
+      "FP": 9,
+      "TN": 55333,
+      "FN": 2,
+      "TP": 43,
+      "FPR": 0.00016262513100357776,
+      "FNR": 0.044444444444444446
+    },
+    {
+      "value": "15",
+      "FP": 10,
+      "TN": 54998,
+      "FN": 1,
+      "TP": 40,
+      "FPR": 0.00018179173938336242,
+      "FNR": 0.024390243902439025
+    },
+    {
+      "value": "16",
+      "FP": 8,
+      "TN": 55327,
+      "FN": 0,
+      "TP": 54,
+      "FPR": 0.00014457395861570434,
+      "FNR": 0.0
+    },
+    {
+      "value": "17",
+      "FP": 5,
+      "TN": 55446,
+      "FN": 1,
+      "TP": 55,
+      "FPR": 9.016969937422228e-05,
+      "FNR": 0.017857142857142856
+    },
+    {
+      "value": "18",
+      "FP": 4,
+      "TN": 55446,
+      "FN": 1,
+      "TP": 50,
+      "FPR": 7.21370604147881e-05,
+      "FNR": 0.0196078431372549
+    },
+    {
+      "value": "19",
+      "FP": 9,
+      "TN": 55262,
+      "FN": 0,
+      "TP": 49,
+      "FPR": 0.00016283403593204393,
+      "FNR": 0.0
+    },
+    {
+      "value": "2",
+      "FP": 2,
+      "TN": 4278,
+      "FN": 0,
+      "TP": 444,
+      "FPR": 0.00046728971962616824,
+      "FNR": 0.0
+    },
+    {
+      "value": "20",
+      "FP": 11,
+      "TN": 55255,
+      "FN": 0,
+      "TP": 48,
+      "FPR": 0.00019903738283935874,
+      "FNR": 0.0
+    },
+    {
+      "value": "21",
+      "FP": 8,
+      "TN": 55394,
+      "FN": 0,
+      "TP": 49,
+      "FPR": 0.0001443991191653731,
+      "FNR": 0.0
+    },
+    {
+      "value": "22",
+      "FP": 70,
+      "TN": 55542,
+      "FN": 3,
+      "TP": 1269,
+      "FPR": 0.0012587211393224483,
+      "FNR": 0.0023584905660377358
+    },
+    {
+      "value": "23",
+      "FP": 60,
+      "TN": 55178,
+      "FN": 2,
+      "TP": 1334,
+      "FPR": 0.0010862087693254644,
+      "FNR": 0.0014970059880239522
+    },
+    {
+      "value": "3",
+      "FP": 0,
+      "TN": 4182,
+      "FN": 0,
+      "TP": 510,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "4",
+      "FP": 0,
+      "TN": 4063,
+      "FN": 0,
+      "TP": 26,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "5",
+      "FP": 1,
+      "TN": 4213,
+      "FN": 0,
+      "TP": 33,
+      "FPR": 0.00023730422401518748,
+      "FNR": 0.0
+    },
+    {
+      "value": "6",
+      "FP": 1,
+      "TN": 4203,
+      "FN": 0,
+      "TP": 49,
+      "FPR": 0.0002378686964795433,
+      "FNR": 0.0
+    },
+    {
+      "value": "7",
+      "FP": 0,
+      "TN": 4155,
+      "FN": 0,
+      "TP": 35,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "8",
+      "FP": 0,
+      "TN": 4291,
+      "FN": 0,
+      "TP": 39,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "9",
+      "FP": 0,
+      "TN": 4206,
+      "FN": 0,
+      "TP": 46,
+      "FPR": 0.0,
+      "FNR": 0.0
+    }
+  ],
+  "merchant": [
+    {
+      "value": "fraud_Abbott-Rogahn",
+      "FP": 1,
+      "TN": 1855,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0005387931034482759,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Abbott-Steuber",
+      "FP": 0,
+      "TN": 1961,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Abernathy and Sons",
+      "FP": 2,
+      "TN": 2094,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0009541984732824427,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Abshire PLC",
+      "FP": 1,
+      "TN": 1785,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005599104143337066,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Adams, Kovacek and Kuhlman",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Adams-Barrows",
+      "FP": 0,
+      "TN": 1681,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Altenwerth, Cartwright and Koss",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 33,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Altenwerth-Kilback",
+      "FP": 1,
+      "TN": 2598,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.00038476337052712584,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ankunding LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 32,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ankunding-Carroll",
+      "FP": 0,
+      "TN": 835,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Armstrong, Walter and Gottlieb",
+      "FP": 0,
+      "TN": 2103,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Auer LLC",
+      "FP": 0,
+      "TN": 2068,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Auer-Mosciski",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Auer-West",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 26,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bahringer Group",
+      "FP": 1,
+      "TN": 1768,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005652911249293386,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bahringer, Bergnaum and Quitzon",
+      "FP": 0,
+      "TN": 2555,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bahringer, Osinski and Block",
+      "FP": 2,
+      "TN": 2148,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0009302325581395349,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bahringer, Schoen and Corkery",
+      "FP": 1,
+      "TN": 623,
+      "FN": 0,
+      "TP": 11,
+      "FPR": 0.0016025641025641025,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bahringer-Streich",
+      "FP": 0,
+      "TN": 2040,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bailey-Morar",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Balistreri-Nader",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Barrows PLC",
+      "FP": 0,
+      "TN": 687,
+      "FN": 0,
+      "TP": 16,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bartoletti and Sons",
+      "FP": 1,
+      "TN": 1983,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0005040322580645161,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bartoletti-Wunsch",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Barton Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Barton LLC",
+      "FP": 0,
+      "TN": 2465,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bashirian Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 26,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bauch-Blanda",
+      "FP": 2,
+      "TN": 1851,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0010793308148947653,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bauch-Raynor",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Baumbach Ltd",
+      "FP": 0,
+      "TN": 2074,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Baumbach, Feeney and Morar",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 17,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Baumbach, Hodkiewicz and Walsh",
+      "FP": 1,
+      "TN": 651,
+      "FN": 0,
+      "TP": 21,
+      "FPR": 0.0015337423312883436,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Baumbach, Strosin and Nicolas",
+      "FP": 1,
+      "TN": 647,
+      "FN": 0,
+      "TP": 15,
+      "FPR": 0.0015432098765432098,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bechtelar-Rippin",
+      "FP": 0,
+      "TN": 2154,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Becker, Harris and Harvey",
+      "FP": 0,
+      "TN": 1988,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bednar Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bednar Inc",
+      "FP": 0,
+      "TN": 918,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bednar PLC",
+      "FP": 0,
+      "TN": 2370,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Beer-Jast",
+      "FP": 0,
+      "TN": 2401,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Beier LLC",
+      "FP": 0,
+      "TN": 1909,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Beier and Sons",
+      "FP": 0,
+      "TN": 2616,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Beier-Hyatt",
+      "FP": 2,
+      "TN": 660,
+      "FN": 0,
+      "TP": 12,
+      "FPR": 0.0030211480362537764,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Berge LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Berge, Kautzer and Harris",
+      "FP": 0,
+      "TN": 1994,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Berge-Hills",
+      "FP": 0,
+      "TN": 2385,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Berge-Ullrich",
+      "FP": 0,
+      "TN": 2607,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bernhard Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bernhard, Grant and Langworth",
+      "FP": 0,
+      "TN": 649,
+      "FN": 0,
+      "TP": 8,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bernhard-Lesch",
+      "FP": 0,
+      "TN": 2044,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bernier and Sons",
+      "FP": 2,
+      "TN": 2388,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0008368200836820083,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bernier, Streich and Jewess",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bernier, Volkman and Hoeger",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 20,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bins, Balistreri and Beatty",
+      "FP": 0,
+      "TN": 650,
+      "FN": 0,
+      "TP": 17,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bins-Howell",
+      "FP": 2,
+      "TN": 1966,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0010162601626016261,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bins-Rice",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bins-Tillman",
+      "FP": 1,
+      "TN": 1887,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0005296610169491525,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Block Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Block-Hauck",
+      "FP": 0,
+      "TN": 901,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Block-Parisian",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bode-Rempel",
+      "FP": 1,
+      "TN": 2447,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0004084967320261438,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bode-Schuster",
+      "FP": 0,
+      "TN": 2467,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Boehm, Block and Jakubowski",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Boehm, Predovic and Reinger",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bogisich Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bogisich-Homenick",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bogisich-Weimann",
+      "FP": 1,
+      "TN": 2528,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.00039541320680110717,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Botsford Ltd",
+      "FP": 1,
+      "TN": 647,
+      "FN": 0,
+      "TP": 13,
+      "FPR": 0.0015432098765432098,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Botsford PLC",
+      "FP": 1,
+      "TN": 2585,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0003866976024748647,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Botsford and Sons",
+      "FP": 0,
+      "TN": 2591,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Boyer PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 35,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Boyer-Haley",
+      "FP": 0,
+      "TN": 888,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Boyer-Reichert",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bradtke PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 27,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bradtke, Torp and Bahringer",
+      "FP": 1,
+      "TN": 1947,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.000513347022587269,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Breitenberg LLC",
+      "FP": 0,
+      "TN": 886,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Breitenberg-Hermiston",
+      "FP": 3,
+      "TN": 2435,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0012305168170631665,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Brekke and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Brown Inc",
+      "FP": 0,
+      "TN": 2361,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Brown PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Brown, Homenick and Lesch",
+      "FP": 2,
+      "TN": 1755,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0011383039271485487,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Brown-Greenholt",
+      "FP": 3,
+      "TN": 1841,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0016268980477223427,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Bruen-Yost",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Buckridge PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Carroll PLC",
+      "FP": 3,
+      "TN": 1676,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.001786777843954735,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Cartwright PLC",
+      "FP": 0,
+      "TN": 2502,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cartwright-Harris",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 34,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Casper, Hand and Zulauf",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 28,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cassin-Harvey",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Champlin and Sons",
+      "FP": 2,
+      "TN": 2675,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0007471049682480389,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Champlin, Rolfson and Connelly",
+      "FP": 0,
+      "TN": 926,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Champlin-Casper",
+      "FP": 2,
+      "TN": 2719,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.000735023888276369,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Christiansen, Goyette and Schamberger",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cole PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cole, Hills and Jewess",
+      "FP": 0,
+      "TN": 2677,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Collier Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Collier LLC",
+      "FP": 0,
+      "TN": 2617,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Connelly PLC",
+      "FP": 1,
+      "TN": 2043,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0004892367906066536,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Connelly, Reichert and Fritsch",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Connelly-Carter",
+      "FP": 0,
+      "TN": 2665,
+      "FN": 1,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.3333333333333333
+    },
+    {
+      "value": "fraud_Conroy Ltd",
+      "FP": 0,
+      "TN": 628,
+      "FN": 0,
+      "TP": 13,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Conroy, Balistreri and Gorczany",
+      "FP": 0,
+      "TN": 1714,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Conroy-Cruickshank",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Conroy-Emard",
+      "FP": 0,
+      "TN": 2040,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cormier LLC",
+      "FP": 1,
+      "TN": 1790,
+      "FN": 0,
+      "TP": 40,
+      "FPR": 0.0005583472920156337,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cormier, Stracke and Thiel",
+      "FP": 0,
+      "TN": 1920,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Corwin-Collins",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Corwin-Gorczany",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Corwin-Romaguera",
+      "FP": 0,
+      "TN": 955,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cremin, Hamill and Reichel",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Crist, Jakubowski and Littel",
+      "FP": 0,
+      "TN": 2610,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Crona and Sons",
+      "FP": 0,
+      "TN": 2422,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cronin, Kshlerin and Weber",
+      "FP": 2,
+      "TN": 1766,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0011312217194570137,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Crooks and Sons",
+      "FP": 0,
+      "TN": 2042,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Cruickshank-Mills",
+      "FP": 2,
+      "TN": 1785,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.001119194180190263,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cummerata-Hilpert",
+      "FP": 0,
+      "TN": 1840,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cummerata-Jones",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Cummings LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dach-Borer",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dach-Nader",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 6,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dare, Casper and Bartoletti",
+      "FP": 0,
+      "TN": 2557,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dare, Fritsch and Zboncak",
+      "FP": 0,
+      "TN": 1816,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dare-Gibson",
+      "FP": 1,
+      "TN": 1725,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0005793742757821553,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dare-Marvin",
+      "FP": 1,
+      "TN": 1839,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0005434782608695652,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Daugherty LLC",
+      "FP": 1,
+      "TN": 2488,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0004017677782241864,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Daugherty, Pouros and Beahan",
+      "FP": 0,
+      "TN": 699,
+      "FN": 0,
+      "TP": 14,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Daugherty-Thompson",
+      "FP": 2,
+      "TN": 2053,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0009732360097323601,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Deckow-Dare",
+      "FP": 3,
+      "TN": 2089,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0014340344168260039,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Deckow-O'Conner",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 19,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Denesik and Sons",
+      "FP": 1,
+      "TN": 673,
+      "FN": 1,
+      "TP": 15,
+      "FPR": 0.001483679525222552,
+      "FNR": 0.0625
+    },
+    {
+      "value": "fraud_Denesik, Powlowski and Pouros",
+      "FP": 1,
+      "TN": 2612,
+      "FN": 0,
+      "TP": 8,
+      "FPR": 0.0003827018752391887,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dibbert and Sons",
+      "FP": 0,
+      "TN": 1903,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dibbert-Green",
+      "FP": 1,
+      "TN": 1961,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005096839959225281,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dickinson Ltd",
+      "FP": 0,
+      "TN": 2016,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dickinson-Rempel",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dietrich-Fadel",
+      "FP": 0,
+      "TN": 1741,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Donnelly LLC",
+      "FP": 2,
+      "TN": 1890,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0010570824524312897,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Donnelly PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dooley Inc",
+      "FP": 0,
+      "TN": 672,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Dooley-Thompson",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 19,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Douglas, DuBuque and McKenzie",
+      "FP": 0,
+      "TN": 896,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Douglas, Schneider and Turner",
+      "FP": 0,
+      "TN": 629,
+      "FN": 0,
+      "TP": 14,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Douglas-White",
+      "FP": 2,
+      "TN": 1817,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0010995052226498076,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Doyle Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_DuBuque LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 25,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Durgan, Gislason and Spencer",
+      "FP": 1,
+      "TN": 2692,
+      "FN": 1,
+      "TP": 3,
+      "FPR": 0.0003713330857779428,
+      "FNR": 0.25
+    },
+    {
+      "value": "fraud_Durgan-Auer",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ebert-Daugherty",
+      "FP": 0,
+      "TN": 875,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Effertz LLC",
+      "FP": 4,
+      "TN": 1823,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0021893814997263274,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Effertz, Welch and Schowalter",
+      "FP": 0,
+      "TN": 1897,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Eichmann, Bogan and Rodriguez",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Eichmann, Hayes and Treutel",
+      "FP": 0,
+      "TN": 859,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Eichmann-Kilback",
+      "FP": 1,
+      "TN": 2515,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.000397456279809221,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Eichmann-Russel",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Emard Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Emmerich-Luettgen",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Emmerich-Rau",
+      "FP": 0,
+      "TN": 1955,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Erdman-Durgan",
+      "FP": 1,
+      "TN": 1765,
+      "FN": 1,
+      "TP": 1,
+      "FPR": 0.0005662514156285391,
+      "FNR": 0.5
+    },
+    {
+      "value": "fraud_Erdman-Ebert",
+      "FP": 0,
+      "TN": 1935,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Erdman-Kertzmann",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Erdman-Schaden",
+      "FP": 2,
+      "TN": 1972,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0010131712259371835,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ernser-Feest",
+      "FP": 1,
+      "TN": 2644,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0003780718336483932,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ernser-Lynch",
+      "FP": 0,
+      "TN": 2093,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Fadel Inc",
+      "FP": 0,
+      "TN": 1790,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Fadel, Mertz and Rippin",
+      "FP": 0,
+      "TN": 1854,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Fadel-Hilpert",
+      "FP": 1,
+      "TN": 1657,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0006031363088057901,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Fahey Inc",
+      "FP": 1,
+      "TN": 2468,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0004050222762251924,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Feil, Hilpert and Koss",
+      "FP": 1,
+      "TN": 2002,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0004992511233150275,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Feil-Morar",
+      "FP": 1,
+      "TN": 1760,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0005678591709256105,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ferry, Lynch and Kautzer",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ferry, Reichel and DuBuque",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Fisher Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Fisher-Schowalter",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 27,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Flatley Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Flatley-Durgan",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Frami Group",
+      "FP": 1,
+      "TN": 1767,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0005656108597285068,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Friesen Inc",
+      "FP": 1,
+      "TN": 632,
+      "FN": 0,
+      "TP": 11,
+      "FPR": 0.001579778830963665,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Friesen Ltd",
+      "FP": 2,
+      "TN": 1740,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.001148105625717566,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Friesen-D'Amore",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Friesen-Ortiz",
+      "FP": 0,
+      "TN": 2084,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Friesen-Stamm",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Fritsch LLC",
+      "FP": 0,
+      "TN": 870,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Fritsch and Sons",
+      "FP": 1,
+      "TN": 1710,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005844535359438924,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Funk Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gaylord-Powlowski",
+      "FP": 2,
+      "TN": 2636,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.000758150113722517,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gerhold LLC",
+      "FP": 1,
+      "TN": 2665,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.00037509377344336085,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gerlach Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 22,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gibson-Deckow",
+      "FP": 0,
+      "TN": 1830,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gislason Group",
+      "FP": 0,
+      "TN": 881,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gleason and Sons",
+      "FP": 1,
+      "TN": 2549,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.000392156862745098,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gleason-Macejkovic",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Goldner, Kovacek and Abbott",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 20,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Goldner-Lemke",
+      "FP": 0,
+      "TN": 1859,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Goodwin-Nitzsche",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gottlieb Group",
+      "FP": 0,
+      "TN": 2461,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gottlieb, Considine and Schultz",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 33,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gottlieb-Hansen",
+      "FP": 0,
+      "TN": 1971,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Goyette Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 25,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Goyette, Howell and Collier",
+      "FP": 2,
+      "TN": 635,
+      "FN": 0,
+      "TP": 14,
+      "FPR": 0.0031397174254317113,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Goyette-Gerhold",
+      "FP": 1,
+      "TN": 2466,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.00040535062829347385,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Goyette-Herzog",
+      "FP": 0,
+      "TN": 967,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Graham and Sons",
+      "FP": 2,
+      "TN": 1748,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.001142857142857143,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Graham, Hegmann and Hammes",
+      "FP": 0,
+      "TN": 2101,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Greenfelder, Bartoletti and Davis",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Greenholt Ltd",
+      "FP": 1,
+      "TN": 1657,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0006031363088057901,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Greenholt, Jacobi and Gleason",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Greenholt, O'Hara and Balistreri",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 30,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Grimes LLC",
+      "FP": 2,
+      "TN": 1895,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0010542962572482868,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gulgowski LLC",
+      "FP": 0,
+      "TN": 2689,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gutmann Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gutmann, McLaughlin and Wiza",
+      "FP": 1,
+      "TN": 2589,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0003861003861003861,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Gutmann-Upton",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Haag-Blanda",
+      "FP": 1,
+      "TN": 2072,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.000482392667631452,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hackett Group",
+      "FP": 1,
+      "TN": 892,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0011198208286674132,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hackett-Lueilwitz",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hagenes, Hermann and Stroman",
+      "FP": 0,
+      "TN": 833,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hagenes, Kohler and Hoppe",
+      "FP": 0,
+      "TN": 2156,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hahn, Bahringer and McLaughlin",
+      "FP": 0,
+      "TN": 1948,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hahn, Douglas and Schowalter",
+      "FP": 0,
+      "TN": 869,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Haley Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Haley, Batz and Auer",
+      "FP": 2,
+      "TN": 1723,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0011594202898550724,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Haley, Jewess and Bechtelar",
+      "FP": 1,
+      "TN": 668,
+      "FN": 0,
+      "TP": 18,
+      "FPR": 0.0014947683109118087,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Halvorson Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hamill-D'Amore",
+      "FP": 0,
+      "TN": 1775,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hamill-Daugherty",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 18,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hammes-Beatty",
+      "FP": 0,
+      "TN": 2348,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Harber Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Harris Group",
+      "FP": 1,
+      "TN": 2027,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0004930966469428008,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Harris Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 6,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Harris, Gusikowski and Heaney",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hartmann, Rowe and Hermann",
+      "FP": 0,
+      "TN": 886,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hauck, Dietrich and Funk",
+      "FP": 0,
+      "TN": 2417,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hayes, Marquardt and Dibbert",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 15,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Heaney-Marquardt",
+      "FP": 1,
+      "TN": 1832,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0005455537370430987,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Heathcote LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Heathcote, Yost and Kertzmann",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 28,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Heidenreich PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Heller PLC",
+      "FP": 0,
+      "TN": 1703,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Heller, Gutmann and Zieme",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Heller-Langosh",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 6,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Herman Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Herman, Treutel and Dickens",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hermann and Sons",
+      "FP": 0,
+      "TN": 637,
+      "FN": 0,
+      "TP": 16,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hermiston, Pacocha and Smith",
+      "FP": 1,
+      "TN": 1685,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005931198102016608,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hermiston, Russel and Price",
+      "FP": 0,
+      "TN": 2092,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Herzog Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hettinger, McCullough and Fay",
+      "FP": 1,
+      "TN": 2602,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.000384172109104879,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Hickle Group",
+      "FP": 0,
+      "TN": 675,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hills, Hegmann and Schaefer",
+      "FP": 0,
+      "TN": 1724,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hills-Boyer",
+      "FP": 0,
+      "TN": 1977,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hills-Olson",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hills-Witting",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hilpert-Conroy",
+      "FP": 0,
+      "TN": 2431,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hintz, Bauch and Smith",
+      "FP": 0,
+      "TN": 1791,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hintz-Bruen",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hirthe-Beier",
+      "FP": 0,
+      "TN": 1715,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Hodkiewicz, Prohaska and Paucek",
+      "FP": 0,
+      "TN": 887,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Homenick LLC",
+      "FP": 0,
+      "TN": 2032,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hoppe, Harris and Bednar",
+      "FP": 2,
+      "TN": 1936,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0010319917440660474,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hoppe-Parisian",
+      "FP": 0,
+      "TN": 2366,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Howe Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Howe PLC",
+      "FP": 0,
+      "TN": 1915,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hudson-Grady",
+      "FP": 0,
+      "TN": 640,
+      "FN": 0,
+      "TP": 12,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hudson-Ratke",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Huel Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Huel, Hammes and Witting",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Huel-Langworth",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Huels-Hahn",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Huels-Nolan",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Hyatt, Russel and Gleichner",
+      "FP": 2,
+      "TN": 1757,
+      "FN": 1,
+      "TP": 0,
+      "FPR": 0.0011370096645821489,
+      "FNR": 1.0
+    },
+    {
+      "value": "fraud_Hyatt-Blick",
+      "FP": 0,
+      "TN": 913,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jacobi Inc",
+      "FP": 1,
+      "TN": 1730,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005777007510109763,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jacobi and Sons",
+      "FP": 0,
+      "TN": 661,
+      "FN": 0,
+      "TP": 15,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jakubowski Group",
+      "FP": 1,
+      "TN": 2080,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0004805382027871216,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jakubowski Inc",
+      "FP": 2,
+      "TN": 2680,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0007457121551081282,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jaskolski-Dibbert",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jaskolski-Vandervort",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 18,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jast Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 26,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jast and Sons",
+      "FP": 2,
+      "TN": 2095,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0009537434430138292,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jast-McDermott",
+      "FP": 0,
+      "TN": 631,
+      "FN": 0,
+      "TP": 9,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jenkins, Hauck and Friesen",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 7,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jerde-Hermann",
+      "FP": 0,
+      "TN": 909,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jewess LLC",
+      "FP": 1,
+      "TN": 621,
+      "FN": 0,
+      "TP": 17,
+      "FPR": 0.001607717041800643,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Johns Inc",
+      "FP": 1,
+      "TN": 1844,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005420054200542005,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Johns-Hoeger",
+      "FP": 0,
+      "TN": 1892,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Johnson, Runolfsdottir and Mayer",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Johnston, Nikolaus and Maggio",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Johnston-Casper",
+      "FP": 0,
+      "TN": 875,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Jones, Sawayn and Romaguera",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 15,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kassulke Inc",
+      "FP": 1,
+      "TN": 1944,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005141388174807198,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kassulke PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kautzer and Sons",
+      "FP": 0,
+      "TN": 1977,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kemmer-Buckridge",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kemmer-Reinger",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kerluke Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 6,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kerluke PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kerluke, Considine and Macejkovic",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kerluke, Kertzmann and Wiza",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 15,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kerluke-Abshire",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 26,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kertzmann LLC",
+      "FP": 2,
+      "TN": 1747,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0011435105774728416,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Kessler Group",
+      "FP": 0,
+      "TN": 897,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kessler Inc",
+      "FP": 0,
+      "TN": 900,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kiehn Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 25,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kiehn-Emmerich",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kihn Inc",
+      "FP": 0,
+      "TN": 677,
+      "FN": 0,
+      "TP": 10,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kihn, Abernathy and Douglas",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kihn, Brakus and Goyette",
+      "FP": 0,
+      "TN": 2043,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kihn-Fritsch",
+      "FP": 1,
+      "TN": 2097,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.00047664442326024784,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kihn-Schuster",
+      "FP": 1,
+      "TN": 2076,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.00048146364949446316,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Kilback Group",
+      "FP": 2,
+      "TN": 2023,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0009876543209876543,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kilback LLC",
+      "FP": 3,
+      "TN": 2137,
+      "FN": 0,
+      "TP": 32,
+      "FPR": 0.0014018691588785046,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kilback and Sons",
+      "FP": 1,
+      "TN": 1851,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0005399568034557236,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kilback, Nitzsche and Leffler",
+      "FP": 0,
+      "TN": 921,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kirlin and Sons",
+      "FP": 2,
+      "TN": 2038,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.000980392156862745,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Klein Group",
+      "FP": 0,
+      "TN": 1801,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kling Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kling, Howe and Schneider",
+      "FP": 0,
+      "TN": 2681,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kling-Ernser",
+      "FP": 1,
+      "TN": 1934,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0005167958656330749,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kling-Grant",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Klocko LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Klocko, Runolfsdottir and Breitenberg",
+      "FP": 1,
+      "TN": 1746,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0005724098454493417,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Koelpin and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 25,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Koepp-Parker",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 27,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Koepp-Witting",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 27,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kohler, Lindgren and Koelpin",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Konopelski, Schneider and Hartmann",
+      "FP": 4,
+      "TN": 2057,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0019408054342552159,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Koss and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Koss, Hansen and Lueilwitz",
+      "FP": 0,
+      "TN": 2676,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Koss, McLaughlin and Mayer",
+      "FP": 0,
+      "TN": 2076,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kovacek Ltd",
+      "FP": 0,
+      "TN": 927,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kovacek, Dibbert and Ondricka",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 23,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kozey-Boehm",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kozey-Kuhlman",
+      "FP": 0,
+      "TN": 1956,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Kozey-McDermott",
+      "FP": 0,
+      "TN": 867,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Kris-Kertzmann",
+      "FP": 1,
+      "TN": 860,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0011614401858304297,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kris-Padberg",
+      "FP": 1,
+      "TN": 654,
+      "FN": 0,
+      "TP": 8,
+      "FPR": 0.0015267175572519084,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kris-Weimann",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kub PLC",
+      "FP": 0,
+      "TN": 1947,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kub-Heaney",
+      "FP": 0,
+      "TN": 1728,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Kuhic Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuhic LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuhic, Bins and Pfeffer",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 27,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuhn Group",
+      "FP": 1,
+      "TN": 2119,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0004716981132075472,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuhn LLC",
+      "FP": 0,
+      "TN": 620,
+      "FN": 0,
+      "TP": 28,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kulas Group",
+      "FP": 1,
+      "TN": 1759,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0005681818181818182,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Kunde-Sanford",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 19,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kunze Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 27,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kunze, Larkin and Mayert",
+      "FP": 0,
+      "TN": 919,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuphal-Bartoletti",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuphal-Predovic",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuphal-Toy",
+      "FP": 0,
+      "TN": 2127,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kutch LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kutch and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kutch, Hermiston and Farrell",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kutch, Steuber and Gerhold",
+      "FP": 1,
+      "TN": 2136,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0004679457182966776,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kutch-Ferry",
+      "FP": 2,
+      "TN": 2648,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0007547169811320754,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kutch-Hegmann",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kutch-Wilderman",
+      "FP": 0,
+      "TN": 2699,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Kuvalis Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Labadie LLC",
+      "FP": 0,
+      "TN": 2069,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Labadie, Treutel and Bode",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 20,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lakin, Ferry and Beatty",
+      "FP": 1,
+      "TN": 2011,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0004970178926441351,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lang, Towne and Schuppe",
+      "FP": 0,
+      "TN": 2419,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Langosh, Wintheiser and Hyatt",
+      "FP": 0,
+      "TN": 2134,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Langworth LLC",
+      "FP": 0,
+      "TN": 2048,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Langworth, Boehm and Gulgowski",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 22,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Larkin Ltd",
+      "FP": 0,
+      "TN": 2410,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Larkin, Stracke and Greenfelder",
+      "FP": 1,
+      "TN": 1921,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0005202913631633715,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Larson, Quitzon and Spencer",
+      "FP": 0,
+      "TN": 858,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Larson-Moen",
+      "FP": 0,
+      "TN": 1855,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Leannon-Nikolaus",
+      "FP": 0,
+      "TN": 894,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Leannon-Ward",
+      "FP": 3,
+      "TN": 2200,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0013617793917385383,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lebsack and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ledner, Hartmann and Feest",
+      "FP": 0,
+      "TN": 1718,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ledner-Pfannerstill",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Leffler-Goldner",
+      "FP": 0,
+      "TN": 2020,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lehner, Mosciski and King",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lehner, Reichert and Mills",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lemke and Sons",
+      "FP": 0,
+      "TN": 875,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lemke-Gutmann",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lesch Ltd",
+      "FP": 0,
+      "TN": 638,
+      "FN": 0,
+      "TP": 9,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lesch, D'Amore and Brown",
+      "FP": 1,
+      "TN": 2078,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.000481000481000481,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Lind, Huel and McClure",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lind-Buckridge",
+      "FP": 0,
+      "TN": 1859,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Little Ltd",
+      "FP": 1,
+      "TN": 2532,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.00039478878799842083,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Little, Gutmann and Lynch",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 26,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Little-Gleichner",
+      "FP": 0,
+      "TN": 899,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lockman Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lockman, West and Runte",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lowe, Dietrich and Erdman",
+      "FP": 0,
+      "TN": 2431,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lubowitz, Terry and Stracke",
+      "FP": 1,
+      "TN": 2033,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.0004916420845624386,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lubowitz-Walter",
+      "FP": 1,
+      "TN": 2465,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.00040551500405515005,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Luettgen PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lynch Ltd",
+      "FP": 0,
+      "TN": 651,
+      "FN": 0,
+      "TP": 14,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lynch-Mohr",
+      "FP": 0,
+      "TN": 885,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Lynch-Wisozk",
+      "FP": 0,
+      "TN": 2544,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Macejkovic-Lesch",
+      "FP": 1,
+      "TN": 574,
+      "FN": 0,
+      "TP": 14,
+      "FPR": 0.0017391304347826088,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Maggio-Fahey",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mante Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 20,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mante, Luettgen and Hackett",
+      "FP": 1,
+      "TN": 1703,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005868544600938967,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Marks Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Marvin-Lind",
+      "FP": 0,
+      "TN": 1973,
+      "FN": 1,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.2
+    },
+    {
+      "value": "fraud_Mayert Group",
+      "FP": 0,
+      "TN": 624,
+      "FN": 0,
+      "TP": 12,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McCullough LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McCullough, Hudson and Schuster",
+      "FP": 2,
+      "TN": 2109,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0009474182851729038,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McDermott, Osinski and Morar",
+      "FP": 0,
+      "TN": 2690,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McDermott-Rice",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 6,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McDermott-Weimann",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McGlynn-Heathcote",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McGlynn-Jaskolski",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McKenzie-Huels",
+      "FP": 1,
+      "TN": 2118,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.00047192071731949034,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_McLaughlin, Armstrong and Koepp",
+      "FP": 0,
+      "TN": 858,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Medhurst Inc",
+      "FP": 2,
+      "TN": 2716,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0007358351729212656,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Medhurst PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Medhurst, Cartwright and Ebert",
+      "FP": 0,
+      "TN": 1917,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Medhurst, Labadie and Gottlieb",
+      "FP": 0,
+      "TN": 904,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Metz, Russel and Metz",
+      "FP": 0,
+      "TN": 2479,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Metz-Boehm",
+      "FP": 0,
+      "TN": 673,
+      "FN": 0,
+      "TP": 13,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Miller-Harris",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 17,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Miller-Hauck",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 28,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Moen, Reinger and Murphy",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 20,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mohr Inc",
+      "FP": 0,
+      "TN": 657,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mohr-Bayer",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Monahan, Bogisich and Ledner",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Monahan, Hermann and Johns",
+      "FP": 0,
+      "TN": 887,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Monahan-Morar",
+      "FP": 0,
+      "TN": 1979,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Moore, Dibbert and Koepp",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Moore, Williamson and Emmerich",
+      "FP": 1,
+      "TN": 2628,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0003803727653100038,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Morar Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Morissette LLC",
+      "FP": 1,
+      "TN": 1846,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0005414185165132648,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Morissette PLC",
+      "FP": 1,
+      "TN": 676,
+      "FN": 0,
+      "TP": 10,
+      "FPR": 0.0014771048744460858,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Morissette, Weber and Wiegand",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Morissette-Schaefer",
+      "FP": 0,
+      "TN": 1917,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mosciski Group",
+      "FP": 0,
+      "TN": 880,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mosciski, Gislason and Mertz",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mosciski, Ziemann and Farrell",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 19,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mraz-Herzog",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Mueller, Gerhold and Mueller",
+      "FP": 0,
+      "TN": 1699,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Murray Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Murray-Smitham",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 14,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Nader-Heller",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Nader-Maggio",
+      "FP": 0,
+      "TN": 1944,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Nicolas, Hills and McGlynn",
+      "FP": 0,
+      "TN": 1848,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Nienow PLC",
+      "FP": 2,
+      "TN": 1961,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0010188487009679063,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Nienow, Barrows and Romaguera",
+      "FP": 0,
+      "TN": 2007,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Nitzsche, Kessler and Wolff",
+      "FP": 0,
+      "TN": 635,
+      "FN": 0,
+      "TP": 14,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Nolan-Williamson",
+      "FP": 2,
+      "TN": 2418,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0008264462809917355,
+      "FNR": null
+    },
+    {
+      "value": "fraud_O'Connell, Botsford and Hand",
+      "FP": 0,
+      "TN": 2589,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_O'Connell-Ullrich",
+      "FP": 1,
+      "TN": 2528,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.00039541320680110717,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_O'Hara-Wilderman",
+      "FP": 0,
+      "TN": 2082,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_O'Keefe-Hudson",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 26,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_O'Keefe-Wisoky",
+      "FP": 0,
+      "TN": 2093,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_O'Reilly, Mohr and Purdy",
+      "FP": 0,
+      "TN": 2626,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Okuneva, Schneider and Rau",
+      "FP": 0,
+      "TN": 601,
+      "FN": 0,
+      "TP": 15,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Olson, Becker and Koch",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ortiz Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Osinski Inc",
+      "FP": 1,
+      "TN": 1936,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0005162622612287042,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Osinski, Ledner and Leuschke",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pacocha-Bauch",
+      "FP": 2,
+      "TN": 662,
+      "FN": 0,
+      "TP": 15,
+      "FPR": 0.0030120481927710845,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pacocha-O'Reilly",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pacocha-Weissnat",
+      "FP": 0,
+      "TN": 2403,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Padberg-Rogahn",
+      "FP": 0,
+      "TN": 1804,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Padberg-Sauer",
+      "FP": 2,
+      "TN": 2676,
+      "FN": 1,
+      "TP": 4,
+      "FPR": 0.0007468259895444362,
+      "FNR": 0.2
+    },
+    {
+      "value": "fraud_Padberg-Welch",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 22,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pagac LLC",
+      "FP": 1,
+      "TN": 619,
+      "FN": 0,
+      "TP": 8,
+      "FPR": 0.0016129032258064516,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Parisian and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Parisian, Schiller and Altenwerth",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Parker, Nolan and Trantow",
+      "FP": 2,
+      "TN": 1849,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0010804970286331713,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Parker-Kunde",
+      "FP": 1,
+      "TN": 2037,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.0004906771344455348,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Paucek-Wiza",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pfeffer LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pfeffer and Sons",
+      "FP": 0,
+      "TN": 602,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pollich LLC",
+      "FP": 0,
+      "TN": 2678,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pouros, Walker and Spencer",
+      "FP": 0,
+      "TN": 2467,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pouros-Conroy",
+      "FP": 0,
+      "TN": 665,
+      "FN": 0,
+      "TP": 17,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Pouros-Haag",
+      "FP": 0,
+      "TN": 674,
+      "FN": 0,
+      "TP": 12,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Powlowski-Weimann",
+      "FP": 1,
+      "TN": 2106,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.00047460844803037496,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Predovic Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 19,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Price Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 27,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Prohaska-Murray",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 18,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Prosacco LLC",
+      "FP": 1,
+      "TN": 2022,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0004943153732081067,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Prosacco, Kreiger and Kovacek",
+      "FP": 0,
+      "TN": 2645,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Quitzon, Green and Bashirian",
+      "FP": 0,
+      "TN": 621,
+      "FN": 0,
+      "TP": 14,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Quitzon-Goyette",
+      "FP": 0,
+      "TN": 2701,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ratke and Sons",
+      "FP": 1,
+      "TN": 1721,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005807200929152149,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rau and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rau-Grant",
+      "FP": 0,
+      "TN": 2400,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rau-Robel",
+      "FP": 1,
+      "TN": 2433,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0004108463434675431,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Raynor, Feest and Miller",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Raynor, Reinger and Hagenes",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reichel Inc",
+      "FP": 0,
+      "TN": 1880,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reichel LLC",
+      "FP": 0,
+      "TN": 2067,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Reichel, Bradtke and Blanda",
+      "FP": 0,
+      "TN": 848,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reichert, Huels and Hoppe",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reichert, Rowe and Mraz",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reichert, Shanahan and Hayes",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reichert-Weissnat",
+      "FP": 0,
+      "TN": 902,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reilly LLC",
+      "FP": 1,
+      "TN": 2657,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0003762227238525207,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reilly and Sons",
+      "FP": 1,
+      "TN": 1730,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0005777007510109763,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Reilly, Heaney and Cole",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 6,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reinger, Weissnat and Strosin",
+      "FP": 2,
+      "TN": 2063,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0009685230024213075,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rempel Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rempel PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Renner Ltd",
+      "FP": 1,
+      "TN": 2588,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0003862495171881035,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Reynolds-Schinner",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rippin, Kub and Mann",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rippin-VonRueden",
+      "FP": 1,
+      "TN": 1747,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005720823798627002,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ritchie, Bradtke and Stiedemann",
+      "FP": 0,
+      "TN": 877,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ritchie, Oberbrunner and Cremin",
+      "FP": 0,
+      "TN": 896,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Robel, Cummerata and Prosacco",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Roberts, Daniel and Macejkovic",
+      "FP": 0,
+      "TN": 2488,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Roberts, Ryan and Smith",
+      "FP": 0,
+      "TN": 1959,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Roberts-Beahan",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rodriguez Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rodriguez, Yost and Jenkins",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rohan, White and Aufderhar",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 15,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rolfson-Kunde",
+      "FP": 0,
+      "TN": 1914,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Romaguera Ltd",
+      "FP": 1,
+      "TN": 1770,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.000564652738565782,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Romaguera and Sons",
+      "FP": 1,
+      "TN": 905,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0011037527593818985,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Romaguera, Cruickshank and Greenholt",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 34,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Romaguera, Wehner and Tromp",
+      "FP": 1,
+      "TN": 2419,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.00041322314049586776,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Roob, Conn and Tremblay",
+      "FP": 3,
+      "TN": 631,
+      "FN": 0,
+      "TP": 11,
+      "FPR": 0.00473186119873817,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Roob-Okuneva",
+      "FP": 2,
+      "TN": 1687,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0011841326228537595,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rowe, Batz and Goodwin",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rowe-Vandervort",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ruecker Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ruecker, Beer and Collier",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ruecker-Mayert",
+      "FP": 0,
+      "TN": 2428,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Runolfsdottir, Mueller and Hand",
+      "FP": 0,
+      "TN": 1773,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Runolfsson and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Runte, Green and Emard",
+      "FP": 1,
+      "TN": 1717,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0005820721769499418,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Runte-Mohr",
+      "FP": 0,
+      "TN": 2085,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Rutherford-Mertz",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 33,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Satterfield-Lowe",
+      "FP": 1,
+      "TN": 836,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0011947431302270011,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Sawayn PLC",
+      "FP": 0,
+      "TN": 683,
+      "FN": 0,
+      "TP": 13,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schaefer Ltd",
+      "FP": 2,
+      "TN": 2399,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0008329862557267805,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schaefer, Fay and Hilll",
+      "FP": 0,
+      "TN": 1869,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schaefer, Maggio and Daugherty",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 10,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schaefer, McGlynn and Bosco",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 8,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schamberger-O'Keefe",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 24,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schiller Ltd",
+      "FP": 0,
+      "TN": 1988,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schiller, Blanda and Johnson",
+      "FP": 1,
+      "TN": 2621,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.00038138825324180017,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schimmel-Olson",
+      "FP": 0,
+      "TN": 2440,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schmeler Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schmeler, Bashirian and Price",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schmeler-Howe",
+      "FP": 0,
+      "TN": 1906,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schmidt and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 26,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schmidt-Larkin",
+      "FP": 0,
+      "TN": 2637,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schmitt Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schmitt Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schneider, Hayes and Nikolaus",
+      "FP": 2,
+      "TN": 2158,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.000925925925925926,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schoen Ltd",
+      "FP": 0,
+      "TN": 2326,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schoen, Kuphal and Nitzsche",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schoen, Nienow and Bauch",
+      "FP": 0,
+      "TN": 1924,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schoen-Quigley",
+      "FP": 0,
+      "TN": 2419,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schroeder Group",
+      "FP": 1,
+      "TN": 1717,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005820721769499418,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schroeder, Hauck and Treutel",
+      "FP": 2,
+      "TN": 1831,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0010911074740861974,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schroeder, Wolff and Hermiston",
+      "FP": 0,
+      "TN": 910,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schulist Ltd",
+      "FP": 0,
+      "TN": 2102,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schultz, Simonis and Little",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 16,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schumm PLC",
+      "FP": 0,
+      "TN": 1728,
+      "FN": 1,
+      "TP": 24,
+      "FPR": 0.0,
+      "FNR": 0.04
+    },
+    {
+      "value": "fraud_Schumm, Bauch and Ondricka",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 18,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schumm, McLaughlin and Carter",
+      "FP": 1,
+      "TN": 2198,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.00045475216007276033,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schuppe LLC",
+      "FP": 1,
+      "TN": 1877,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0005324813631522897,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schuppe, Nolan and Hoeger",
+      "FP": 0,
+      "TN": 651,
+      "FN": 0,
+      "TP": 15,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Schuppe-Schuppe",
+      "FP": 1,
+      "TN": 2131,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.00046904315196998124,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Shanahan-Lehner",
+      "FP": 0,
+      "TN": 1979,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Shields-Wunsch",
+      "FP": 1,
+      "TN": 1683,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0005938242280285036,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Simonis-Prohaska",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Skiles LLC",
+      "FP": 0,
+      "TN": 2623,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Skiles-Ankunding",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Smith-Stokes",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Smitham-Boehm",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Spencer PLC",
+      "FP": 1,
+      "TN": 1870,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0005344735435595938,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Spencer-Runolfsson",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Spinka Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Spinka-Welch",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Sporer Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 11,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Sporer-Keebler",
+      "FP": 0,
+      "TN": 1938,
+      "FN": 2,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.3333333333333333
+    },
+    {
+      "value": "fraud_Stamm-Witting",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 20,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stanton, Jakubowski and Baumbach",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 23,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stark-Batz",
+      "FP": 0,
+      "TN": 1929,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stark-Koss",
+      "FP": 0,
+      "TN": 2645,
+      "FN": 0,
+      "TP": 7,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stehr, Jewess and Schimmel",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stiedemann Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stiedemann Ltd",
+      "FP": 2,
+      "TN": 2122,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0009416195856873823,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stokes, Christiansen and Sipes",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stoltenberg-Beatty",
+      "FP": 0,
+      "TN": 674,
+      "FN": 0,
+      "TP": 15,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stracke-Lemke",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 22,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Streich Ltd",
+      "FP": 0,
+      "TN": 2636,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Streich, Dietrich and Barton",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 15,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Streich, Hansen and Veum",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 6,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Streich, Rolfson and Wilderman",
+      "FP": 0,
+      "TN": 2383,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Stroman, Hudson and Erdman",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 12,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Strosin-Cruickshank",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 28,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Swaniawski, Bahringer and Ledner",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Swaniawski, Lowe and Robel",
+      "FP": 0,
+      "TN": 661,
+      "FN": 0,
+      "TP": 11,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Swaniawski, Nitzsche and Welch",
+      "FP": 1,
+      "TN": 1751,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0005707762557077625,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Swift PLC",
+      "FP": 0,
+      "TN": 2497,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Swift, Bradtke and Marquardt",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Terry Ltd",
+      "FP": 0,
+      "TN": 2554,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Terry-Huel",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 29,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Thiel Ltd",
+      "FP": 0,
+      "TN": 877,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Thiel PLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Thiel-Thiel",
+      "FP": 0,
+      "TN": 1929,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Thompson-Gleason",
+      "FP": 1,
+      "TN": 1745,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.000572737686139748,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Tillman LLC",
+      "FP": 0,
+      "TN": 898,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Tillman, Dickinson and Labadie",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 9,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Tillman, Fritsch and Schmitt",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Torp, Muller and Borer",
+      "FP": 1,
+      "TN": 1736,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0005757052389176742,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Torp-Labadie",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Torp-Lemke",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Torphy-Goyette",
+      "FP": 1,
+      "TN": 669,
+      "FN": 0,
+      "TP": 11,
+      "FPR": 0.0014925373134328358,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Torphy-Kertzmann",
+      "FP": 2,
+      "TN": 1798,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0011111111111111111,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Towne LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Towne, Greenholt and Koepp",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 34,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Treutel-King",
+      "FP": 0,
+      "TN": 903,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Tromp Group",
+      "FP": 0,
+      "TN": 852,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Tromp, Kerluke and Glover",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Turcotte, Batz and Buckridge",
+      "FP": 1,
+      "TN": 1640,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0006093845216331506,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Turcotte, McKenzie and Koss",
+      "FP": 0,
+      "TN": 1892,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Turcotte-Halvorson",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 3,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Turner LLC",
+      "FP": 0,
+      "TN": 895,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Turner and Sons",
+      "FP": 1,
+      "TN": 647,
+      "FN": 0,
+      "TP": 10,
+      "FPR": 0.0015432098765432098,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Turner, Ruecker and Parisian",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Turner, Ziemann and Lehner",
+      "FP": 1,
+      "TN": 2017,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0004955401387512388,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Ullrich Ltd",
+      "FP": 1,
+      "TN": 2422,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0004127115146512588,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Upton PLC",
+      "FP": 1,
+      "TN": 1845,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0005417118093174431,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Vandervort-Funk",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 25,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Veum-Koelpin",
+      "FP": 1,
+      "TN": 869,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0011494252873563218,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Volkman Ltd",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Volkman PLC",
+      "FP": 0,
+      "TN": 2163,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Volkman-Predovic",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 31,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_VonRueden Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Waelchi Inc",
+      "FP": 1,
+      "TN": 2446,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0004086636697997548,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Waelchi-Wolf",
+      "FP": 1,
+      "TN": 2450,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0004079967360261118,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Walter, Hettinger and Kessler",
+      "FP": 0,
+      "TN": 1954,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Waters-Cruickshank",
+      "FP": 0,
+      "TN": 1710,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Watsica LLC",
+      "FP": 1,
+      "TN": 1942,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.000514668039114771,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Watsica, Haag and Considine",
+      "FP": 0,
+      "TN": 676,
+      "FN": 0,
+      "TP": 10,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Weber and Sons",
+      "FP": 2,
+      "TN": 2085,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0009583133684714902,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Weber, Thiel and Hammes",
+      "FP": 0,
+      "TN": 2555,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Weimann, Kuhic and Beahan",
+      "FP": 0,
+      "TN": 649,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Weimann-Lockman",
+      "FP": 0,
+      "TN": 2439,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Welch Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 13,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Welch, Rath and Koepp",
+      "FP": 0,
+      "TN": 1897,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_White and Sons",
+      "FP": 2,
+      "TN": 2576,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0007757951900698216,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wiegand-Lowe",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 1,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wilkinson LLC",
+      "FP": 0,
+      "TN": 1991,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Wilkinson Ltd",
+      "FP": 0,
+      "TN": 1797,
+      "FN": 0,
+      "TP": 5,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wilkinson PLC",
+      "FP": 1,
+      "TN": 2486,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0004020908725371934,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Will Ltd",
+      "FP": 2,
+      "TN": 2125,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0009402914903620122,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Williamson LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Willms, Kris and Bergnaum",
+      "FP": 0,
+      "TN": 679,
+      "FN": 0,
+      "TP": 13,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Windler LLC",
+      "FP": 0,
+      "TN": 2416,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Windler, Goodwin and Kovacek",
+      "FP": 1,
+      "TN": 2714,
+      "FN": 0,
+      "TP": 1,
+      "FPR": 0.00036832412523020257,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wintheiser, Dietrich and Schimmel",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wisozk and Sons",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Witting, Beer and Ernser",
+      "FP": 1,
+      "TN": 2580,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0003874467260751647,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wiza LLC",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 4,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wiza, Schaden and Stark",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wolf Inc",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 19,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wuckert, Wintheiser and Friesen",
+      "FP": 1,
+      "TN": 2526,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0003957261574990107,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wuckert-Goldner",
+      "FP": 0,
+      "TN": 2635,
+      "FN": 0,
+      "TP": 2,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Wuckert-Walter",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 2,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Yost, Block and Koepp",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 5,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Yost, Schamberger and Windler",
+      "FP": 0,
+      "TN": 2405,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Yost-Rogahn",
+      "FP": 0,
+      "TN": 2001,
+      "FN": 0,
+      "TP": 3,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Zboncak LLC",
+      "FP": 1,
+      "TN": 2174,
+      "FN": 0,
+      "TP": 0,
+      "FPR": 0.0004597701149425287,
+      "FNR": null
+    },
+    {
+      "value": "fraud_Zboncak Ltd",
+      "FP": 0,
+      "TN": 2162,
+      "FN": 0,
+      "TP": 6,
+      "FPR": 0.0,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Zboncak, Rowe and Murazik",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 20,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Zemlak Group",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 21,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Zemlak, Tillman and Cremin",
+      "FP": 1,
+      "TN": 2000,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0004997501249375312,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Ziemann-Waters",
+      "FP": 1,
+      "TN": 1720,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.0005810575246949448,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Zieme, Bode and Dooley",
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "TP": 7,
+      "FPR": null,
+      "FNR": 0.0
+    },
+    {
+      "value": "fraud_Zulauf LLC",
+      "FP": 2,
+      "TN": 1986,
+      "FN": 0,
+      "TP": 4,
+      "FPR": 0.001006036217303823,
+      "FNR": 0.0
+    }
+  ]
+}

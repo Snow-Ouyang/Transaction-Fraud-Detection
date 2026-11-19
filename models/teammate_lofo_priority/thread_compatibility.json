@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "bitwise_equal": true,
+  "max_absolute_probability_difference": 0.0,
+  "benchmark_training_seconds": 229.07900719999452,
+  "reference_thread_count": -1,
+  "parallel_thread_count": 4,
+  "reference_score_sha256": "0e1a9ec3ba160c95173ba8a66a1e313966a754e20b20123f86b21e0d749390e8",
+  "no_test": true
+}

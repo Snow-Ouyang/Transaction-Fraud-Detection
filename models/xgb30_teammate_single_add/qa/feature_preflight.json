@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "source": "teammate exact original feature builder",
+  "historical_hashes_exact": true,
+  "source_qa": "models/teammate_exact_lofo/qa/features.json",
+  "rows": 1402996,
+  "unique_candidates": 48,
+  "excluded": [
+    {
+      "feature": "peer__amt",
+      "reason": "exact existing same-role input",
+      "matches": [
+        "amt"
+      ]
+    },
+    {
+      "feature": "peer__rel_category_1d",
+      "reason": "exact existing same-role input",
+      "matches": [
+        "peer__rel_category_1d"
+      ]
+    }
+  ],
+  "no_test": true
+}

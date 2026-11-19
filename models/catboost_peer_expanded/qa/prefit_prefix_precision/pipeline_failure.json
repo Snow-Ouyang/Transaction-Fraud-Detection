@@ -1,0 +1,4 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\run_pipeline.py\", line 8, in <module>\n    if 'Traceback (most recent call last)' in log:raise RuntimeError('Feature preparation failed; inspect preserved log')\n                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Feature preparation failed; inspect preserved log\n",
+  "successful_fits_preserved": true
+}

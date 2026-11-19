@@ -1,0 +1,116 @@
+{
+  "candidates": [
+    "peer__rel_state_1d",
+    "personal_nmerch_24h",
+    "seconds_same_category",
+    "amount_excess_personal",
+    "amount_excess_category",
+    "amount_to_shrunk_category_mean",
+    "has_customer_history"
+  ],
+  "columns": {
+    "peer__rel_state_1d": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb30_pruned_addback\\columns\\peer__rel_state_1d.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_084.npy"
+    },
+    "personal_nmerch_24h": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_096.npy"
+    },
+    "seconds_same_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\seconds_same_category.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "source_path": "columns/feature_100.npy"
+    },
+    "amount_excess_personal": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb30_pruned_addback\\columns\\amount_excess_personal.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_001.npy"
+    },
+    "amount_excess_category": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_excess_category.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_000.npy"
+    },
+    "amount_to_shrunk_category_mean": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy",
+      "categorical": false,
+      "dtype": "float64",
+      "source_path": "columns/feature_005.npy"
+    },
+    "has_customer_history": {
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost40_revisit\\columns\\has_customer_history.npy",
+      "categorical": false,
+      "dtype": "int8",
+      "source_path": "columns/feature_027.npy"
+    }
+  },
+  "records": [
+    {
+      "feature": "peer__rel_state_1d",
+      "sha256": "008bee2ae22010df52bfb165023fcf3129330d99d544cebc71065c5901a826ab",
+      "rebuilt": true,
+      "path": "models\\xgb30_pruned_addback\\columns\\peer__rel_state_1d.npy",
+      "reason": "Keep global_state_share_1d strict-past version; near-identical state frequency, different same-second handling/precision."
+    },
+    {
+      "feature": "personal_nmerch_24h",
+      "sha256": "4f69299fc6e1298e89db5507a654857f9e8aee660584ddf5988be8ba1a50b6ad",
+      "rebuilt": false,
+      "path": "models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy",
+      "reason": "Keep count_24h, correlation~.989; diversity information may still matter and this experiment tests that tradeoff."
+    },
+    {
+      "feature": "seconds_same_category",
+      "sha256": "680f6a7906b67ea9b1a27de67e8e231e1f498f5e76b960f9bdeec79cade08c4a",
+      "rebuilt": false,
+      "path": "models\\catboost40_revisit\\columns\\seconds_same_category.npy",
+      "reason": "Keep gap_seconds; rank correlation~.987 but Pearson~.063, so this is a rank-based aggressive pruning choice, not exact duplication."
+    },
+    {
+      "feature": "amount_excess_personal",
+      "sha256": "8e6ff3b6c3124610175536def985f7547019c6fa4c08f8ec6f64972e0f8d6493",
+      "rebuilt": true,
+      "path": "models\\xgb30_pruned_addback\\columns\\amount_excess_personal.npy",
+      "reason": "Keep raw amt and amount_excess_recent7d; prune highly correlated absolute personal deviation."
+    },
+    {
+      "feature": "amount_excess_category",
+      "sha256": "3a4071ed0f11752c7b3037ac9b117d25397ec812f405b212ceb7b31303d5727a",
+      "rebuilt": false,
+      "path": "models\\catboost40_revisit\\columns\\amount_excess_category.npy",
+      "reason": "Keep raw amt and amount_excess_recent7d; remove category absolute deviation covering connected high-correlation pairs."
+    },
+    {
+      "feature": "amount_to_shrunk_category_mean",
+      "sha256": "43b57f4d07180464f0578b16a1f37b1e51d13980277ec991c59af50b39abe9b9",
+      "rebuilt": false,
+      "path": "models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy",
+      "reason": "Keep amount_to_past_mean as simpler relative amount; Pearson~.971/Spearman~.978."
+    },
+    {
+      "feature": "has_customer_history",
+      "sha256": "8bf7136843cb257916ce2b444b4c993948a2bd80ead85bdba72ce25702c78c63",
+      "rebuilt": false,
+      "path": "models\\catboost40_revisit\\columns\\has_customer_history.npy",
+      "reason": "Only current column with most-common value>=99.9%; remove near-constant indicator, retain underlying history/missingness."
+    }
+  ],
+  "hashes": {
+    "models\\xgb30_pruned_addback\\columns\\peer__rel_state_1d.npy": "008bee2ae22010df52bfb165023fcf3129330d99d544cebc71065c5901a826ab",
+    "models\\catboost40_revisit\\columns\\personal_nmerch_24h.npy": "4f69299fc6e1298e89db5507a654857f9e8aee660584ddf5988be8ba1a50b6ad",
+    "models\\catboost40_revisit\\columns\\seconds_same_category.npy": "680f6a7906b67ea9b1a27de67e8e231e1f498f5e76b960f9bdeec79cade08c4a",
+    "models\\xgb30_pruned_addback\\columns\\amount_excess_personal.npy": "8e6ff3b6c3124610175536def985f7547019c6fa4c08f8ec6f64972e0f8d6493",
+    "models\\catboost40_revisit\\columns\\amount_excess_category.npy": "3a4071ed0f11752c7b3037ac9b117d25397ec812f405b212ceb7b31303d5727a",
+    "models\\catboost40_revisit\\columns\\amount_to_shrunk_category_mean.npy": "43b57f4d07180464f0578b16a1f37b1e51d13980277ec991c59af50b39abe9b9",
+    "models\\catboost40_revisit\\columns\\has_customer_history.npy": "8bf7136843cb257916ce2b444b4c993948a2bd80ead85bdba72ce25702c78c63"
+  },
+  "no_test": true
+}

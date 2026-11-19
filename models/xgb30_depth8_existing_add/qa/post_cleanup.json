@@ -1,0 +1,159 @@
+{
+  "status": "complete",
+  "deleted": [
+    {
+      "path": "runs\\d8_c01__prefix1\\scores.npz",
+      "bytes": 1380466,
+      "sha256": "b4cdb3548febcde49a033fe8ee3bb4317e008242263f2f465bb9fb9cb5ec7a8d"
+    },
+    {
+      "path": "runs\\d8_c01__prefix2\\scores.npz",
+      "bytes": 1472492,
+      "sha256": "1fa887095e0c82f1d7a6d21dc22c7b1e91dc6bef2d1e02962a9208bd48fe7caf"
+    },
+    {
+      "path": "runs\\d8_c01__prefix3\\scores.npz",
+      "bytes": 1681475,
+      "sha256": "a5525c8a70e49fee95d3d950f110b220416f71041224e3cef3e449f5318be566"
+    },
+    {
+      "path": "runs\\d8_c01__prefix4\\scores.npz",
+      "bytes": 1027583,
+      "sha256": "6409ad788fc755c33e2e3c38cf46b7d85e5091924c30492b585d7948ccc17d8c"
+    },
+    {
+      "path": "runs\\d8_c01__prefix5\\scores.npz",
+      "bytes": 1366547,
+      "sha256": "5d8e336044e2e7e6dee4472fe2ba5cedc7149627fa5848446848c73c9299514f"
+    },
+    {
+      "path": "runs\\d8_c02__prefix1\\scores.npz",
+      "bytes": 1380466,
+      "sha256": "b4cdb3548febcde49a033fe8ee3bb4317e008242263f2f465bb9fb9cb5ec7a8d"
+    },
+    {
+      "path": "runs\\d8_c02__prefix2\\scores.npz",
+      "bytes": 1472492,
+      "sha256": "1fa887095e0c82f1d7a6d21dc22c7b1e91dc6bef2d1e02962a9208bd48fe7caf"
+    },
+    {
+      "path": "runs\\d8_c02__prefix3\\scores.npz",
+      "bytes": 1681415,
+      "sha256": "8cc25ceb20bebc1205c0d2a0c4c19150ebee5f127c8064495014db005792f46c"
+    },
+    {
+      "path": "runs\\d8_c02__prefix4\\scores.npz",
+      "bytes": 1027583,
+      "sha256": "6409ad788fc755c33e2e3c38cf46b7d85e5091924c30492b585d7948ccc17d8c"
+    },
+    {
+      "path": "runs\\d8_c02__prefix5\\scores.npz",
+      "bytes": 1366547,
+      "sha256": "5d8e336044e2e7e6dee4472fe2ba5cedc7149627fa5848446848c73c9299514f"
+    },
+    {
+      "path": "runs\\d8_c03__prefix1\\scores.npz",
+      "bytes": 1380466,
+      "sha256": "b4cdb3548febcde49a033fe8ee3bb4317e008242263f2f465bb9fb9cb5ec7a8d"
+    },
+    {
+      "path": "runs\\d8_c03__prefix2\\scores.npz",
+      "bytes": 1472492,
+      "sha256": "1fa887095e0c82f1d7a6d21dc22c7b1e91dc6bef2d1e02962a9208bd48fe7caf"
+    },
+    {
+      "path": "runs\\d8_c03__prefix3\\scores.npz",
+      "bytes": 1681415,
+      "sha256": "8cc25ceb20bebc1205c0d2a0c4c19150ebee5f127c8064495014db005792f46c"
+    },
+    {
+      "path": "runs\\d8_c03__prefix4\\scores.npz",
+      "bytes": 1027583,
+      "sha256": "6409ad788fc755c33e2e3c38cf46b7d85e5091924c30492b585d7948ccc17d8c"
+    },
+    {
+      "path": "runs\\d8_c03__prefix5\\scores.npz",
+      "bytes": 1366547,
+      "sha256": "5d8e336044e2e7e6dee4472fe2ba5cedc7149627fa5848446848c73c9299514f"
+    },
+    {
+      "path": "runs\\d8_c04__prefix1\\scores.npz",
+      "bytes": 1380645,
+      "sha256": "c65a457676946ca4a8f4f63331492a0a4f4078bdefa4304280e65f0b984a6676"
+    },
+    {
+      "path": "runs\\d8_c04__prefix2\\scores.npz",
+      "bytes": 1472700,
+      "sha256": "8a6495f83a91903b459572a4820fcc4243975213ff1c2b745b19f75c84ce3f3a"
+    },
+    {
+      "path": "runs\\d8_c04__prefix3\\scores.npz",
+      "bytes": 1681367,
+      "sha256": "a3c9574f9f99833fdc22c5d84306c81af5e18568929afee562208475224ad82b"
+    },
+    {
+      "path": "runs\\d8_c04__prefix4\\scores.npz",
+      "bytes": 1027516,
+      "sha256": "b56126c463a06c257256c330d0af0e5fddada9fd45127d2d7d8c92e1ca71a808"
+    },
+    {
+      "path": "runs\\d8_c04__prefix5\\scores.npz",
+      "bytes": 1366752,
+      "sha256": "111021cbb0d8bd4b2f8ec274bacf98d33e8d2b5a1d57b3425d9fa2df3a17d58b"
+    }
+  ],
+  "retained": [
+    {
+      "path": "runs\\d8_c00__prefix1\\scores.npz",
+      "bytes": 1380466,
+      "sha256": "b4cdb3548febcde49a033fe8ee3bb4317e008242263f2f465bb9fb9cb5ec7a8d"
+    },
+    {
+      "path": "runs\\d8_c00__prefix2\\scores.npz",
+      "bytes": 1472492,
+      "sha256": "1fa887095e0c82f1d7a6d21dc22c7b1e91dc6bef2d1e02962a9208bd48fe7caf"
+    },
+    {
+      "path": "runs\\d8_c00__prefix3\\scores.npz",
+      "bytes": 1681415,
+      "sha256": "8cc25ceb20bebc1205c0d2a0c4c19150ebee5f127c8064495014db005792f46c"
+    },
+    {
+      "path": "runs\\d8_c00__prefix4\\scores.npz",
+      "bytes": 1027583,
+      "sha256": "6409ad788fc755c33e2e3c38cf46b7d85e5091924c30492b585d7948ccc17d8c"
+    },
+    {
+      "path": "runs\\d8_c00__prefix5\\scores.npz",
+      "bytes": 1366547,
+      "sha256": "5d8e336044e2e7e6dee4472fe2ba5cedc7149627fa5848446848c73c9299514f"
+    },
+    {
+      "path": "runs\\d8_c05__prefix1\\scores.npz",
+      "bytes": 1379402,
+      "sha256": "55f8c76ad48c0661615213a215f441b07ca681df2cc2e3f29bfc4792b5d2f7fa"
+    },
+    {
+      "path": "runs\\d8_c05__prefix2\\scores.npz",
+      "bytes": 1472937,
+      "sha256": "c20728d1437750b0d3de4775e83b912e6d0271e17979e89ff536f1572f03fbf2"
+    },
+    {
+      "path": "runs\\d8_c05__prefix3\\scores.npz",
+      "bytes": 1678733,
+      "sha256": "3a3d178f9a7c84397d92abf753a7344b9808dbb886eba29dc20d22652fc580eb"
+    },
+    {
+      "path": "runs\\d8_c05__prefix4\\scores.npz",
+      "bytes": 1027703,
+      "sha256": "5210324a4bbfcb3ac617f422cde5c508d2ad64709ad9820ee463f286cd29a0a4"
+    },
+    {
+      "path": "runs\\d8_c05__prefix5\\scores.npz",
+      "bytes": 1368139,
+      "sha256": "9fcd3b93308106308f9ba8637acb8c75f411ab93932baf377798c2d6a4ef1df8"
+    }
+  ],
+  "note": "Pre-cleanup full audit replay needs regeneration of removed intermediate scores; preserved external depth5 baseline.",
+  "deleted_bytes": 27714549
+}

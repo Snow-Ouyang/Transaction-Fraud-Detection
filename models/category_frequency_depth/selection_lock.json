@@ -1,0 +1,9 @@
+{
+  "selections": {
+    "catboost": {
+      "mean_winner": "baseline",
+      "pooled_winner": "baseline"
+    }
+  },
+  "june_not_used": true
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "fold": "D1",
+    "fit_n": 682991,
+    "fit_fraud": 5324,
+    "positive_rate": 0.007795124679534577,
+    "negative_positive_ratio": 127.28531179564237
+  },
+  {
+    "fold": "D2",
+    "fit_n": 979566,
+    "fit_fraud": 7221,
+    "positive_rate": 0.007371631926792069,
+    "negative_positive_ratio": 134.6551724137931
+  },
+  {
+    "fold": "D3",
+    "fit_n": 1161367,
+    "fit_fraud": 9033,
+    "positive_rate": 0.007777903109008608,
+    "negative_positive_ratio": 127.56935680283405
+  }
+]

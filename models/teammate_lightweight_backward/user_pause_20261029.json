@@ -1,0 +1,53 @@
+{
+  "status": "paused_by_user",
+  "reason": "User prioritizes XGBoost research; preserve completed checkpoints and current partial round",
+  "round": 4,
+  "current_score": 495585,
+  "accepted": [
+    {
+      "round": 0,
+      "feature": "card_max_prior",
+      "gain": 1345,
+      "score": 493415,
+      "inputs": 49
+    },
+    {
+      "round": 1,
+      "feature": "lcnt_hour_1d",
+      "gain": 630,
+      "score": 494045,
+      "inputs": 48
+    },
+    {
+      "round": 2,
+      "feature": "amt_z",
+      "gain": 940,
+      "score": 494985,
+      "inputs": 47
+    },
+    {
+      "round": 3,
+      "feature": "speed_kmh",
+      "gain": 600,
+      "score": 495585,
+      "inputs": 46
+    }
+  ],
+  "last_progress": {
+    "stage": "backward round4",
+    "total": 276,
+    "pending": 276,
+    "completed": 85,
+    "workers": 3,
+    "threads": 4
+  },
+  "controller_pid": 3740,
+  "pipeline_pid": 62116,
+  "worker_pids": [
+    75236,
+    64396,
+    68116
+  ],
+  "automation_status": "PAUSED",
+  "do_not_resume_without_user_instruction": true
+}

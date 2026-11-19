@@ -1,0 +1,16 @@
+{
+  "status": "complete;145new+5reused fits and independent audit passed",
+  "baseline_inputs": 30,
+  "baseline_score": 260415,
+  "candidates": 30,
+  "new_fits": 145,
+  "reused_candidate_fits": 5,
+  "workers": 6,
+  "threads": 4,
+  "do_not_duplicate": true,
+  "no_prediction_or_submission": true,
+  "controller_session": 36427,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb30_full_lofo/run_pipeline.py",
+  "completed_utc": "2026-10-26T06:19:11.045390+00:00",
+  "post_run_audit_passed": true
+}

@@ -1,0 +1,21 @@
+{
+  "do_not_duplicate": true,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb35_full_lofo/run_lofo.py",
+  "workers": 6,
+  "status": "complete; all35 ranked and QA passed",
+  "reused_candidate_fits": 10,
+  "threads": 4,
+  "new_fits": 165,
+  "candidates": 35,
+  "baseline_local_score": 260195,
+  "sorting": "score_loss=baseline-drop,ascending",
+  "baseline_inputs": 35,
+  "no_prediction_or_submission": true,
+  "controller_session": 37541,
+  "automation_id": "35",
+  "completed_utc": "2026-10-26T03:40:01.983446+00:00",
+  "post_run_audit_passed": true,
+  "post_run_audit_session": 93308,
+  "post_run_audit": "qa/post_run_audit.json",
+  "automation_deleted": true
+}

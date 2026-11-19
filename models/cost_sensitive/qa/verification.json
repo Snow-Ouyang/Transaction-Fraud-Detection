@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "folds_checked": 6,
+  "prediction_rows_checked": 1264454,
+  "only_class_weight_changed": true,
+  "checks": "IDs, exact cal threshold, confusion matrix, utility, all nonweight parameters, fit row counts, source hashes"
+}

@@ -1,0 +1,18 @@
+{
+  "all_passed": true,
+  "fits": 30,
+  "teacher_fits": 25,
+  "stage2_fits": 5,
+  "fit_only_vocabularies": 60,
+  "independent_threshold_curves": 25,
+  "outer_score_and_cal_labels_excluded_from_all_teachers": true,
+  "excluded_label_perturbation_vectors_unchanged": true,
+  "split_masks_unchanged": true,
+  "risk_literal_histories": 800,
+  "native_schema_ID_hashes": true,
+  "all_score_rows_once": true,
+  "monthly_category_metrics_exact": true,
+  "old_forward_score_not_reinterpreted": true,
+  "lock_released": true,
+  "audit_source_sha256": "0243f75fcb01fa6d82716de5580e89520115664a2f19e02e51a68cf5e70f5341"
+}

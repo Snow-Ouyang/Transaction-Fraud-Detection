@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 30,
+  "reused_baseline_fits": 10,
+  "teacher_fixed": true,
+  "source_hashes": true,
+  "baseline_exact": true,
+  "independent_cost_curves": 36
+}

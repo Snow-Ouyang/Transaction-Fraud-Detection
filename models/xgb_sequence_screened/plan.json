@@ -1,0 +1,13 @@
+{
+  "authorization": "User requests new personal-sequence features; exclude high correlation with current35 before addition validation",
+  "initial_inputs": 35,
+  "initial_local_score": 260195,
+  "public_user_reported_score": 150005,
+  "declared_candidates": 16,
+  "correlation_threshold": 0.95,
+  "numeric_gate": "absolute Pearson or Spearman>=0.95 on full training pairwise valid rows",
+  "categorical_gate": "eta>=0.95, no integer category coding",
+  "workers": 6,
+  "threads": 4,
+  "stop": "finite retained candidate pool, positive-only iterations until no gain; no extra batches/HPO/test"
+}

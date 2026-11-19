@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "baseline_score_exact": 255225,
+  "inputs": 34,
+  "single_drop_inputs": 33,
+  "candidates": 34,
+  "new_fits": 170,
+  "prior_only_calibration": true,
+  "exact_common_outer_IDs": true,
+  "fixed_parameters": true,
+  "source_baseline_fits_reused": 5,
+  "all_output_directories_probed": true
+}

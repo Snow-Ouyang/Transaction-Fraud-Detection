@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "selected_vs_original_exact": true,
+  "rows": 48,
+  "same_second_reordering": true,
+  "label_rejection": true,
+  "families": [
+    "nf",
+    "n2",
+    "sq",
+    "pb",
+    "bc"
+  ]
+}

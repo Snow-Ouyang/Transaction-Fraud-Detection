@@ -1,0 +1,9 @@
+{
+  "reason": "Windows spawn inherited sys.path placing capacity_comparison before this experiment; same run_comparison module name resolved to wrong historical script.",
+  "fix": "Load frozen experiment runner by exact absolute path under unique teammate_comparison_engine module name in parent and every spawned process.",
+  "completed_fits_reused": 10,
+  "retrained_fits": 0,
+  "remaining_planned_fits": 12,
+  "original_sources_preserved": true,
+  "launcher_sha256": "fb8055765d0223bda28a9b9f7bb056987aa44baa5ca134ce1a59d54a3dfc6eef"
+}

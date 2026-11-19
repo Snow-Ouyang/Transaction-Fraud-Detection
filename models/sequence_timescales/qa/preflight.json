@@ -1,0 +1,8 @@
+{
+  "all_passed": true,
+  "baseline_sequence_bitwise_exact": true,
+  "independent_history_records": 60,
+  "synthetic_boundary_rows": 56,
+  "new_fits": 30,
+  "reused_baseline": 5
+}

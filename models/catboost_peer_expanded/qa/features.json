@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "restored": 42,
+  "historical_NPY_exact": true,
+  "independent_points": [
+    0,
+    1,
+    94,
+    95,
+    146,
+    147,
+    5000,
+    205965,
+    237065,
+    583210,
+    730619,
+    1119810,
+    1386097,
+    1402995
+  ],
+  "prefix_exact": true,
+  "label_rejected": true,
+  "original_same_second_row_semantics": true,
+  "no_test": true
+}

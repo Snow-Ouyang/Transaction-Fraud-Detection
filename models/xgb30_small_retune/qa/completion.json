@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "candidates": 13,
+  "new_fits": 60,
+  "reused_fits": 5,
+  "inputs": 30,
+  "all_native_parameters_ID_probability_schema_hashes_verified": true,
+  "prior_only_thresholds": true,
+  "no_official_test": true
+}

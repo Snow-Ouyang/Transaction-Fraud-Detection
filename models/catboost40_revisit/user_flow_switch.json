@@ -1,0 +1,19 @@
+{
+  "reason": "User replaces two-stage single-drop/add with iterative backward deletion;prevent old automatic addition stage",
+  "controller": 54712,
+  "children": [
+    25284,
+    32244,
+    59584,
+    59036,
+    57356,
+    57732
+  ],
+  "pipeline_parent": 4492,
+  "pipeline_command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "-u",
+    "models/catboost40_revisit/run_pipeline.py"
+  ],
+  "remaining_active": []
+}

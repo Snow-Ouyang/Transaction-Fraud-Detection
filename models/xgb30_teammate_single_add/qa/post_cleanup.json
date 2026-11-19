@@ -1,0 +1,1211 @@
+{
+  "deleted": [
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add00__prefix1\\scores.npz",
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+      "bytes": 1383937
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add00__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add00__prefix3\\scores.npz",
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+      "bytes": 1680750
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add00__prefix4\\scores.npz",
+      "sha256": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab",
+      "bytes": 1029730
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add00__prefix5\\scores.npz",
+      "sha256": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5",
+      "bytes": 1365805
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add01__prefix1\\scores.npz",
+      "sha256": "13628740dfd5848a255838712ebae131932589ec34a4f71e4cc71d576c4fa58d",
+      "bytes": 1383480
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add01__prefix2\\scores.npz",
+      "sha256": "760d67fa377cb45074b327f958669b2321202f23915165d6bb9b85904b94094b",
+      "bytes": 1474410
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add01__prefix3\\scores.npz",
+      "sha256": "ac09bcdecce576cbef72e86299dcb41d6013ed1ce0ec8d61f80e5b088bf141ea",
+      "bytes": 1678730
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add01__prefix4\\scores.npz",
+      "sha256": "b7a4a6e05f901e6414675703f3436aff6bb3f799590eb995617f983a9449d257",
+      "bytes": 1029708
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add01__prefix5\\scores.npz",
+      "sha256": "cd39060b7ce3d6eebfc335e1b2f07c2385bc79b6401bbbdea8e619daca660e50",
+      "bytes": 1367024
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add02__prefix1\\scores.npz",
+      "sha256": "c45ca07a8772777a76d435771bf38716f67e68f6f5f9dc08274c72186ef92511",
+      "bytes": 1382797
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add02__prefix2\\scores.npz",
+      "sha256": "16834017055622878ffee6e8256e430d71b1bf26c310bb2890c8b2f81a7957c3",
+      "bytes": 1473272
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add02__prefix3\\scores.npz",
+      "sha256": "60ad50108222035a6617a396fbd85a84d86305b35fa0f8a0fd3273606838e394",
+      "bytes": 1679132
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add02__prefix4\\scores.npz",
+      "sha256": "fe0784d82d754d841b499acb8b423eca7b24ee11ff4482ef6b51526668139013",
+      "bytes": 1030007
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add02__prefix5\\scores.npz",
+      "sha256": "4963d35eae8e9881308961c66596fc22a70998e429e2cdc5ed70131b82be4567",
+      "bytes": 1366409
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add03__prefix1\\scores.npz",
+      "sha256": "64a4d8382d23965e10db12a8ad76329bcbab59cb533b7885da1be965a7c6223e",
+      "bytes": 1383896
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add03__prefix2\\scores.npz",
+      "sha256": "ecd09208212e1c3b7965ee5739edb20244ac6a48a059f66de5610ce4caaf6672",
+      "bytes": 1474650
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add03__prefix3\\scores.npz",
+      "sha256": "d5e6c5ebdbd0bb4d60c335b870ac933d3e79810c14c5e661fac230b1e4f00b08",
+      "bytes": 1679480
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add03__prefix4\\scores.npz",
+      "sha256": "601acc8f416a9af78b708e7ed9bb68f851117ba5838cbcab6eac6faaae85db25",
+      "bytes": 1028816
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add03__prefix5\\scores.npz",
+      "sha256": "c158d5d59f79db46f07345389cf46d2b3f3bd4a3c663d9087b60c0dbe1e9c253",
+      "bytes": 1366712
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add04__prefix1\\scores.npz",
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+      "bytes": 1383937
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add04__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add04__prefix3\\scores.npz",
+      "sha256": "c420581aa7e9cf8dc956e67665bca20e3b7a84a00be8b06228be412ba88b41fe",
+      "bytes": 1680766
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add04__prefix4\\scores.npz",
+      "sha256": "e5e39dfb086142e95338969933d885efc4370706473fc4a04b93152eeabffb01",
+      "bytes": 1029762
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add04__prefix5\\scores.npz",
+      "sha256": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5",
+      "bytes": 1365805
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add05__prefix1\\scores.npz",
+      "sha256": "3f3a1b340ab44fc2a6c88595d1069cda5feb22791bacffd04760efdefd635325",
+      "bytes": 1383984
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add05__prefix2\\scores.npz",
+      "sha256": "fa63820657bf5201585b770288f234cc56aa523ec7f995cf635db52853c9e03c",
+      "bytes": 1473873
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add05__prefix3\\scores.npz",
+      "sha256": "9b3baad495f77b74dbacc1a58a5009a4bce1332d0adeb10cd5a39d4f8cab59f9",
+      "bytes": 1680680
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add05__prefix4\\scores.npz",
+      "sha256": "953be05d448ffa54cedd645726c513eb3d6e0d629529e77b46be86c4a636b716",
+      "bytes": 1029617
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add05__prefix5\\scores.npz",
+      "sha256": "2f0ce0453a9b24ce1580aaf7d24695249628119898c2132d79686e06a45570bd",
+      "bytes": 1366561
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add06__prefix1\\scores.npz",
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+      "bytes": 1383937
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add06__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add06__prefix3\\scores.npz",
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+      "bytes": 1680750
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add06__prefix4\\scores.npz",
+      "sha256": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab",
+      "bytes": 1029730
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add06__prefix5\\scores.npz",
+      "sha256": "840a65b281154d031a64c2d44d8598c6360980a1c7fec11737816d1e2565a6a6",
+      "bytes": 1367245
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add07__prefix1\\scores.npz",
+      "sha256": "8b731b2de8ebb59e183f0672a8283fe9ec675354eb106ab7e6358d777c256050",
+      "bytes": 1384032
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add07__prefix2\\scores.npz",
+      "sha256": "281fb3a84a9d8bfc65ff94730acb83f23de6e2b4e007d82517b69bbd2d7408f4",
+      "bytes": 1474504
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add07__prefix3\\scores.npz",
+      "sha256": "2fa40b966101a780981850ee82846fdc5384000a704dd6d8ab46b3dedc175e72",
+      "bytes": 1680596
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add07__prefix4\\scores.npz",
+      "sha256": "19080848bf1f79de82d6102e511222b6f5de9d7b783d66f94d2b63589fcc5d47",
+      "bytes": 1029902
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add07__prefix5\\scores.npz",
+      "sha256": "3af419d29f164bedb45a5b9d16fcace360f06731a6a2e2788e3bfc28a4bddca6",
+      "bytes": 1365676
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add08__prefix1\\scores.npz",
+      "sha256": "e07f75d9695fc92a033d2ed804787b5094c1d2ddf33d1f0c5875fef4403a760d",
+      "bytes": 1384301
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add08__prefix2\\scores.npz",
+      "sha256": "87898a88b4295b56c1d784b74925d2c4e7205acf50264d32448feb3a79f8a3a9",
+      "bytes": 1473916
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add08__prefix3\\scores.npz",
+      "sha256": "9275527795b57d2fca758691f78a4b7760d50b8227f20f0810db87830c9c55d4",
+      "bytes": 1680435
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add08__prefix4\\scores.npz",
+      "sha256": "f5fa6512c114a210a38303f17a9d30a27393e10a11e0d6abb73ca421b9b67cd7",
+      "bytes": 1029228
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add08__prefix5\\scores.npz",
+      "sha256": "e9d3b16f243e2924442fe063766e5e822ea6432e37b9f26fa227871b7aa7dedb",
+      "bytes": 1366526
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add09__prefix1\\scores.npz",
+      "sha256": "59da2c2e7e267b453507f2b4f19543112aa267a9f3c534ae8a72a43a2852abea",
+      "bytes": 1381663
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add09__prefix2\\scores.npz",
+      "sha256": "eb41fd8c272a7de9d0385a46f409d36bc2c0913a61539786a82cdfec782f3c90",
+      "bytes": 1474320
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add09__prefix3\\scores.npz",
+      "sha256": "37cafac7fc7d5540cb4280cfb4ca37d8a23b0b2c62c6f3626410af75b8c7da0c",
+      "bytes": 1680821
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add09__prefix4\\scores.npz",
+      "sha256": "832f929622fac926ba6481aab27243add2dec5354d6bfe73aaa73f841b41c129",
+      "bytes": 1029752
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add09__prefix5\\scores.npz",
+      "sha256": "bed183ff96217a7e2d59e46444e6572142bdc46127d41ea8675cc903010057c5",
+      "bytes": 1367616
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add10__prefix1\\scores.npz",
+      "sha256": "8c67e53559656c2ff47529a6d5aed5c34876d1abfa50b6344b8e1a8f5f5e419c",
+      "bytes": 1382976
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add10__prefix2\\scores.npz",
+      "sha256": "3d2bc81a5bbd1cd20ce4cb20267f4abf99644a38b3f9b8fd599c4bb4a6ef19c0",
+      "bytes": 1475584
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add10__prefix3\\scores.npz",
+      "sha256": "ea778b09ad89dce1eea26505377e41902934b46c79f098800684a73a127888d0",
+      "bytes": 1680496
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add10__prefix4\\scores.npz",
+      "sha256": "4035c2c59ceb9eb4563cb8f15b49f3ae8fef98d0287e743ee50df15e13f0adb6",
+      "bytes": 1030357
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add10__prefix5\\scores.npz",
+      "sha256": "86c05ceff168211d932b6db235aaf5a5e6d9de61fd5c08dedbeae3cfdb368650",
+      "bytes": 1367088
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add11__prefix1\\scores.npz",
+      "sha256": "52c227838bb0dbce9e4ab04ca78c0886d1d0139b011f7465d891b5598c2df1af",
+      "bytes": 1384008
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add11__prefix2\\scores.npz",
+      "sha256": "f4bd17fcc52b95504646afb827ad0d95cf06c6cf728a117040101810d638eaa4",
+      "bytes": 1474086
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add11__prefix3\\scores.npz",
+      "sha256": "6b7274c3281892e6ba882ef32f76e755e5c21141df420405c4c0012434d79497",
+      "bytes": 1681186
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add11__prefix4\\scores.npz",
+      "sha256": "9ae2efed88b13d0204d2e7a605a405d20652a6e1da90be02c738ee9a4469730b",
+      "bytes": 1029920
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add11__prefix5\\scores.npz",
+      "sha256": "abc1b2736488006d33d4a9ad5a1096f1853b8dab6c986e731caa6f87681a14cb",
+      "bytes": 1365423
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add12__prefix1\\scores.npz",
+      "sha256": "4a777a75196a9a80e565d74c969e6ad60619809af5e6c1e7ab067d7831a52284",
+      "bytes": 1384053
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add12__prefix2\\scores.npz",
+      "sha256": "aeecac265489306de3fd1708a8840f1c82b6898fcc2e99ba68b80e305e961e84",
+      "bytes": 1474193
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add12__prefix3\\scores.npz",
+      "sha256": "82020e146fb52e58001db451c6bdb50782f7e665edefdd9348da80fc65e0b3c5",
+      "bytes": 1680791
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add12__prefix4\\scores.npz",
+      "sha256": "e2c2e3dc37e1e6b326e1109a496ddfe01853ab9ae145ce5c10650e37cc9e3467",
+      "bytes": 1030014
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add12__prefix5\\scores.npz",
+      "sha256": "45f42fa5adca54ad3c830362f507453e28678a6d7760d7599e6dcd92253cd100",
+      "bytes": 1366088
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add13__prefix1\\scores.npz",
+      "sha256": "b89cace48827ac34d8e4395cd9b03f75036c7487d454384829ec7144e5cdbb7a",
+      "bytes": 1384075
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add13__prefix2\\scores.npz",
+      "sha256": "97a479fe842f111313d75e8e536d1da1ab6cda42d8712468be61c9bad888c9db",
+      "bytes": 1474260
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add13__prefix3\\scores.npz",
+      "sha256": "413a130904c219c2e1450f695f85e8ed1c2f4ff111794e7c18e6ac1a9c49d58f",
+      "bytes": 1679697
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add13__prefix4\\scores.npz",
+      "sha256": "7b39782bd7dda2d470aff280b7468ade937b93475deaf0701172f9b7d833233c",
+      "bytes": 1029475
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add13__prefix5\\scores.npz",
+      "sha256": "a7b624fa6d39a37bd771062617bc2a77c4aff269151ac3cfa1d04c9a1f449969",
+      "bytes": 1367021
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add14__prefix1\\scores.npz",
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+      "bytes": 1383937
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add14__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add14__prefix3\\scores.npz",
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+      "bytes": 1680750
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add14__prefix4\\scores.npz",
+      "sha256": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab",
+      "bytes": 1029730
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add14__prefix5\\scores.npz",
+      "sha256": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5",
+      "bytes": 1365805
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add15__prefix1\\scores.npz",
+      "sha256": "9684d7045a7ec37da3d396d44bbfb309df7610b28a65d30649380377936356a5",
+      "bytes": 1380267
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add15__prefix2\\scores.npz",
+      "sha256": "8182b277e2829092c9ad596edc89bbd0214adcfbc2aba24f5e5822439ca1530d",
+      "bytes": 1470346
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add15__prefix3\\scores.npz",
+      "sha256": "f7fffcbb9982919c4ed339d16ca3f90bd4f5605407e7484ff14978f701a04a00",
+      "bytes": 1677072
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add15__prefix4\\scores.npz",
+      "sha256": "5da1de4317e56e2616b83ba8c6dde80918105469d1e7cd24ba57c0e0d104fff7",
+      "bytes": 1030828
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add15__prefix5\\scores.npz",
+      "sha256": "2565ec680100339714572c12bfa8705642473831581449e6d0c9c563f7cc6bd3",
+      "bytes": 1367197
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add16__prefix1\\scores.npz",
+      "sha256": "e4724bfe5b89d1f2fafab507ac91ce4fa280a1b0b5997fdbd832921b0aaa6460",
+      "bytes": 1382491
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add16__prefix2\\scores.npz",
+      "sha256": "8a5fac36c12febe29be8b68f6c1d8e7e1fdc020dea1016ebb69626b5f8831343",
+      "bytes": 1475062
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add16__prefix3\\scores.npz",
+      "sha256": "c077ce049ff49c8c8a77aaec6fd68e61d00217838ed3c7d756f82f06735591e2",
+      "bytes": 1679827
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add16__prefix4\\scores.npz",
+      "sha256": "052e751da4a7ccb777a1c001ef37b674a86456fd48d47336cc53bf4a6557575c",
+      "bytes": 1029204
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add16__prefix5\\scores.npz",
+      "sha256": "82fc4ad33eb558f813eb31689e8bed2afc3d555e878b113a2088a455603a8d61",
+      "bytes": 1365296
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add17__prefix1\\scores.npz",
+      "sha256": "03d571ca1423d7fd9500c3a66ce353218987fb01b1be624d28b4f460d4eedd32",
+      "bytes": 1382959
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add17__prefix2\\scores.npz",
+      "sha256": "c0e4581b152ad564ff9cfae0525072748f126553272c2933cae8a7b3c58d0cda",
+      "bytes": 1473044
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add17__prefix3\\scores.npz",
+      "sha256": "58a9f343322ab82445624446ac0b31dab6bcaa3240fec1bc4ed53c018cef5881",
+      "bytes": 1680763
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add17__prefix4\\scores.npz",
+      "sha256": "7a0b62ad3b0393708a307d53bce8e9089de51729a523b16c869a8b6ff6f6d8ac",
+      "bytes": 1031143
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add17__prefix5\\scores.npz",
+      "sha256": "4c30aee3019c0a834ec228f76da717bfe0f3c76dd28767f8a8ef7465d6f41130",
+      "bytes": 1367054
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add18__prefix1\\scores.npz",
+      "sha256": "ef4bd2e414501dfe2fa7bb40243da7cf761e82b205318cdd8abd3fddb288de34",
+      "bytes": 1381934
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add18__prefix2\\scores.npz",
+      "sha256": "cb5c9f0a8d1f338089eae0c116b9e90c12ef496b87c24dcca24743fc2e044cf8",
+      "bytes": 1470312
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add18__prefix3\\scores.npz",
+      "sha256": "8d84ea66dd1353073057a44acaa36981c0acee1cc52899994724eefeb88e746d",
+      "bytes": 1680618
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add18__prefix4\\scores.npz",
+      "sha256": "cd3c0c6649dacb5d05604ca46ba48acd2adb55132247f1cd35132cdaf9b94b81",
+      "bytes": 1029969
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add18__prefix5\\scores.npz",
+      "sha256": "250b3155712e6e2e1bee870e5a7c056aa37a6804ea301f9e7d3a1f64aff8e60d",
+      "bytes": 1366554
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add19__prefix1\\scores.npz",
+      "sha256": "63b1756ee1613cf0a8580cbc680ce18d9be4422815411d5eb5ad958eb39a67f4",
+      "bytes": 1383454
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add19__prefix2\\scores.npz",
+      "sha256": "81173c753e8910b2e828b24757db8fff2fbbc481cf791cc673dcb55b85de708c",
+      "bytes": 1474556
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add19__prefix3\\scores.npz",
+      "sha256": "f996026a0ddb08aaac9d5601317f6f07ebdc6ee38b369cd95562b3c1293714bb",
+      "bytes": 1680501
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add19__prefix4\\scores.npz",
+      "sha256": "16a29a0391dc1f8b029bb33f2cb7cb760dc0512e785f026158b0ad172f52997f",
+      "bytes": 1029155
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add19__prefix5\\scores.npz",
+      "sha256": "34ba96a4445ee2a823911f9bc8e875490812062008b6d70a8bc11dbb65c460b6",
+      "bytes": 1365727
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add20__prefix1\\scores.npz",
+      "sha256": "d6ce2a9d6537a78f7b369bf463e922e8537e99e77ab4d5afd4adb875e9c059c8",
+      "bytes": 1383881
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add20__prefix2\\scores.npz",
+      "sha256": "d9380cf84524ea92dc9d8161d3c04b4b0a1add897d9f647edecf947965d707da",
+      "bytes": 1474379
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add20__prefix3\\scores.npz",
+      "sha256": "c3b18cc2cd5b8ef3dcc21bc161667575e97bd088ca21bc0ad4513458c9d0fc86",
+      "bytes": 1679848
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add20__prefix4\\scores.npz",
+      "sha256": "811b84c0160ddde6c14380bc90950c30cad1294929e8d088341c0ccc08d0c895",
+      "bytes": 1029588
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add20__prefix5\\scores.npz",
+      "sha256": "653022547b81a2556623eb7d6a27550f90d3234b8b9d7e5c9946573f0c75bf1a",
+      "bytes": 1365721
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add21__prefix1\\scores.npz",
+      "sha256": "d9ac13e1e87c7e70bfcce49cf7897847e4ffc3cc5987b9a259674f913a510c80",
+      "bytes": 1382436
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add21__prefix2\\scores.npz",
+      "sha256": "e816b8adc4e01cb610f128a09673af1191e8a5dd94dcab2d45878b642a2e449c",
+      "bytes": 1473914
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add21__prefix3\\scores.npz",
+      "sha256": "04939d675d41c9b49455095cdada4f227441b8707ad1c621b91d1c2537de5fa1",
+      "bytes": 1678629
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add21__prefix4\\scores.npz",
+      "sha256": "dbab139872c39db7f421399d2d6561547dd40ada15da6870c61688e7e7ec3a3a",
+      "bytes": 1029980
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add21__prefix5\\scores.npz",
+      "sha256": "f70b5a17e9386bf715f08f4ead5eb7b91bc44f3c0b205a46a7e4ba0e7a26fe43",
+      "bytes": 1366795
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add22__prefix1\\scores.npz",
+      "sha256": "48978352353c240b746217be5588e1f2539786f1edf6bf56012b7a7a0c85ea96",
+      "bytes": 1382659
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add22__prefix2\\scores.npz",
+      "sha256": "87fa081b34cbcf3b477a7b2358adef23c51ae4e344b851b311165347ff25bbfd",
+      "bytes": 1472180
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add22__prefix3\\scores.npz",
+      "sha256": "39b90efe34924d289428711ff7c4b56ddfa7061213e759c8f442befb45c1b2f1",
+      "bytes": 1680812
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add22__prefix4\\scores.npz",
+      "sha256": "4f8753377616ae045540f5dc4784b8b4ece7272231053fa0b3b5ecd44c1bf4e6",
+      "bytes": 1029121
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add22__prefix5\\scores.npz",
+      "sha256": "64e9d104445abb3820525146cfbb0840d4a42320db287153a3fc1bcd3e5c1b77",
+      "bytes": 1366834
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add23__prefix1\\scores.npz",
+      "sha256": "0a73c2bba1fee3b9739419b6f8ce803a37ec7a5a8e5e907c3a908c1c28982eca",
+      "bytes": 1384536
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add23__prefix2\\scores.npz",
+      "sha256": "18dbf2b84fd00994596376a563ac49f9a0e7067628877ba7549fbd170e2b1236",
+      "bytes": 1471463
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add23__prefix3\\scores.npz",
+      "sha256": "a95cd91935eaf8ec615e877099c599142bf4ec0b8be6e588b96fe19f8b59a2e2",
+      "bytes": 1679289
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add23__prefix4\\scores.npz",
+      "sha256": "b21d1b4d962e6ef2e86ace582fba5bde25ee7311e05f761055523d1319836aed",
+      "bytes": 1029356
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add23__prefix5\\scores.npz",
+      "sha256": "d6ece18a44b457aea05aa333dd23de2f8b5e4a99d4521e73e3a087709fd5c14a",
+      "bytes": 1365783
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add24__prefix1\\scores.npz",
+      "sha256": "b77f1e3dfcdf37d8ffc26cb938c799dfc14d44e05f576ecc0bc7e677dc46796b",
+      "bytes": 1382861
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add24__prefix2\\scores.npz",
+      "sha256": "d5578225437edeb80c1e3e2c787e3bbffe30cdecbf93d9fd636722ef00616b4d",
+      "bytes": 1471003
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add24__prefix3\\scores.npz",
+      "sha256": "d3efddf936aba64e2b94e1895775c1273b1e4c2b6d7ec43b5bbacc673d2366ff",
+      "bytes": 1677605
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add24__prefix4\\scores.npz",
+      "sha256": "72ee1a0efc465a6e13e7cf9a1f5d7cc40df3c7bdc525ee9a482e2edeb3c54fa9",
+      "bytes": 1030802
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add24__prefix5\\scores.npz",
+      "sha256": "39770d0301e6e27aed1a1870cd60f49ea5148962c84dc314d429b6db0e19a32b",
+      "bytes": 1366680
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add25__prefix1\\scores.npz",
+      "sha256": "615f6610848eaa368bb90d5b0d6716b2a3a7dcd76f06e73bf4f54b27dd7c73a1",
+      "bytes": 1383837
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add25__prefix2\\scores.npz",
+      "sha256": "957673778a2f6b08a2904923c590a17497fae82c117b1e9bbdb33c1127071b41",
+      "bytes": 1473631
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add25__prefix3\\scores.npz",
+      "sha256": "5b32efd27df0d2f13cec984f0bf3ee304b58d0e5a71b09b83195e70b5595f793",
+      "bytes": 1679182
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add25__prefix4\\scores.npz",
+      "sha256": "4792d84ff94b30ccf4b8a519ae43768d281b86467337f0345eaf683c97545be9",
+      "bytes": 1029385
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add25__prefix5\\scores.npz",
+      "sha256": "fc92f376beea87839cc7c1afcd9194c74482516894520a64da13edb42bebcd81",
+      "bytes": 1366944
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add26__prefix1\\scores.npz",
+      "sha256": "2db1a51499b64aeb5df78f5ab89371ae0ba1ee0e5254f71d6b074ca57ef531f2",
+      "bytes": 1383224
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add26__prefix2\\scores.npz",
+      "sha256": "399723265f5a4308c7c87b355b8cafb2120a09cf4c8760dffb3ab7ec28293a1d",
+      "bytes": 1473589
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add26__prefix3\\scores.npz",
+      "sha256": "29052559c21037881beefdc8fc88f477764c01a4714182998cd3da9170c9ad61",
+      "bytes": 1679361
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add26__prefix4\\scores.npz",
+      "sha256": "0c3e3a0c76c48aa97985e98a54c7c4ee9da9e0f5ea4e0fe76cd1bfc6128dc5fe",
+      "bytes": 1029262
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add26__prefix5\\scores.npz",
+      "sha256": "e8ce5e35ced89e9d6dfbc818cc30f6a6ca5fca95d33057a2b3eb0835ce0ac2ee",
+      "bytes": 1364241
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add27__prefix1\\scores.npz",
+      "sha256": "9d2592ae384346f076c2de52eaf36e130116289a120d626b0883ed8bf198eb34",
+      "bytes": 1384171
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add27__prefix2\\scores.npz",
+      "sha256": "73a6347efd0d9ee673aa603bdea64657c4b4d1a007033002c7d5145494122a80",
+      "bytes": 1474160
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add27__prefix3\\scores.npz",
+      "sha256": "686008537b2931ca2d88e05650a2281c7a060f7fe8e4d20183cd7dbe712a1738",
+      "bytes": 1680116
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add27__prefix4\\scores.npz",
+      "sha256": "f1329efe1038b23a765d108ec4877ecebbfa53b648b2eae6cab9b3b7b5f0aa64",
+      "bytes": 1029906
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add27__prefix5\\scores.npz",
+      "sha256": "ab9c215f5b86febe923beee0702870211fe452378acff75a4df1126167f9dfc2",
+      "bytes": 1368048
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add28__prefix1\\scores.npz",
+      "sha256": "3c38fa7a7732785d6fc9f33a990f18bc2e754497457227a77bf2c569e200fa39",
+      "bytes": 1383759
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add28__prefix2\\scores.npz",
+      "sha256": "aaf9281448e6b116ee911f79ddd0041b143bad5abefded56255a03411a296566",
+      "bytes": 1473856
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add28__prefix3\\scores.npz",
+      "sha256": "8ea48448656e2ed642bc5b55fe342503dfce5eb7e3635d3c2746952c3b29fa4c",
+      "bytes": 1680340
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add28__prefix4\\scores.npz",
+      "sha256": "60ac0ef6915ce0e560d973320f2983089596fb83a4c283a3f03e43e6d57a1f89",
+      "bytes": 1030492
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add28__prefix5\\scores.npz",
+      "sha256": "1ed11fcda7a1d28eec7b6601c0bfc0a882e0a5b741611846356f8022e821792c",
+      "bytes": 1365791
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add29__prefix1\\scores.npz",
+      "sha256": "0511e25dd774b511143602f3b211efa53c1abe7aa85238e3224d9363f5000632",
+      "bytes": 1383356
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add29__prefix2\\scores.npz",
+      "sha256": "19d3b6dcb3039d56304c873fc5f360eba98c579da3dc24bea8c1eb597c28e1f1",
+      "bytes": 1474705
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add29__prefix3\\scores.npz",
+      "sha256": "32fae266dd5cb5ba44c84c4e7f525926a09f2ea31ebc52b8929ed74649ae8dc4",
+      "bytes": 1679776
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add29__prefix4\\scores.npz",
+      "sha256": "ad0df0cb5769cdda8a03c74b0972fe21bb0dde119e4c17d2368bc7b8078f6ad4",
+      "bytes": 1028938
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add29__prefix5\\scores.npz",
+      "sha256": "fe9d44c84307a6921c3e23823d672966b318aa77b1b58fc55a6bc8bf943bd8d3",
+      "bytes": 1367922
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add30__prefix1\\scores.npz",
+      "sha256": "3b97f6fa2e5f3c4668805273572e6664139792ea78c5e0944ad76b1a00633d23",
+      "bytes": 1384816
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add30__prefix2\\scores.npz",
+      "sha256": "981858e27bf6c0b9fc90df3e0d85a29b715449cf62c1ceed5cff4591534dd60f",
+      "bytes": 1473439
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add30__prefix3\\scores.npz",
+      "sha256": "5f7475ce596f6c86e3c7018cba201c7a299924a6befd5ef602f1fe787be559ad",
+      "bytes": 1679475
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add30__prefix4\\scores.npz",
+      "sha256": "abee2edfb795bebe74a1105715cda504130d3efc81581997966510bfe8f69ca2",
+      "bytes": 1029867
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add30__prefix5\\scores.npz",
+      "sha256": "d4d93b5b784dcf3428be0af29cc0477ae79f1489b74af245cc29e3f85c971ddf",
+      "bytes": 1366133
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add31__prefix1\\scores.npz",
+      "sha256": "dc161f4fb4cbf47737113608001ee6059aa7e81ab44b1e3e71ac4dd37dd190a7",
+      "bytes": 1383441
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add31__prefix2\\scores.npz",
+      "sha256": "4ea54d233dd02ed3082bbe466e78bc0848a94de407fbcecf236570a67094d5e2",
+      "bytes": 1473944
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add31__prefix3\\scores.npz",
+      "sha256": "2927d8773dccc9e67649b30e63aeb524e6ad2e339d9301b2b4ceb3ffc4389bcc",
+      "bytes": 1680484
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add31__prefix4\\scores.npz",
+      "sha256": "c03e1adb4262c0ffa64a63d750e9176c44039268395af1e4ff9a082f70e42960",
+      "bytes": 1030009
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add31__prefix5\\scores.npz",
+      "sha256": "1f69449e834548896381835c0c779ad41783376a8b089dc0310cd870b2882e31",
+      "bytes": 1365877
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add32__prefix1\\scores.npz",
+      "sha256": "72401a9d81c758490718bc3ec59b7da40eabf9f60b161e7f28d8ccaf8fbffef1",
+      "bytes": 1383257
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add32__prefix2\\scores.npz",
+      "sha256": "382c4fd792946ba1d4487a9a3797215c528baf1735de6beda1bd8fdd08c5d988",
+      "bytes": 1473777
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add32__prefix3\\scores.npz",
+      "sha256": "206aea391b683517bd8b8b7dabf7c977477b7217c2df47884bfc1148204606e0",
+      "bytes": 1681121
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add32__prefix4\\scores.npz",
+      "sha256": "f5a1feecaa47f872a1f8b45b74dd9c78c2e78bbff1874ab23c456f0ebae84e85",
+      "bytes": 1030482
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add32__prefix5\\scores.npz",
+      "sha256": "09fb5f44f1fef3a3252be89a33bdeb7e4451be5ece0e56229b0085f33f0cbd72",
+      "bytes": 1367244
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add33__prefix1\\scores.npz",
+      "sha256": "9a6deb0015d75eb926f8229aada67cd0947855f5fb5b6f774a60b9249b8996de",
+      "bytes": 1383339
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add33__prefix2\\scores.npz",
+      "sha256": "67461c031f7511f7dced3b0ec867fb774ec8031c22f2e1d6b37e3b9f42785dbe",
+      "bytes": 1474911
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add33__prefix3\\scores.npz",
+      "sha256": "42fb44e6b80bd23f843047bd441d53fecc2d7f413866326e2d7c4c9577be9fa0",
+      "bytes": 1681442
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add33__prefix4\\scores.npz",
+      "sha256": "53d4dce59bea3c85a7e4f1b506bf918d81088c45c24f598b30b622f4bd947b79",
+      "bytes": 1030842
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add33__prefix5\\scores.npz",
+      "sha256": "74043e8a6cdabc3325f91ad87a889d4af843e23c0b65128073b811c3fcf67a13",
+      "bytes": 1367028
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add34__prefix1\\scores.npz",
+      "sha256": "256ec048347d2c30fc0e24e6af5dcbe539beeb074c81b0476a19af86bc2887d0",
+      "bytes": 1384678
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add34__prefix2\\scores.npz",
+      "sha256": "7cb439069c69ab5056ebfc6f8bcc2528fb2dda98da5c7e6cbbf18577d444d61e",
+      "bytes": 1474587
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add34__prefix3\\scores.npz",
+      "sha256": "b9d3d90947f0b8e1f2b859537a467f591bf07459d1e968b86453c6304e763cc9",
+      "bytes": 1679997
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add34__prefix4\\scores.npz",
+      "sha256": "502d50483656bb4818c2ab905456b452ffd5f52274c1e9af197d7d77c0f25dd7",
+      "bytes": 1030097
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add34__prefix5\\scores.npz",
+      "sha256": "571d2a27cd36f9b83286efb620c30fd2e010c286abd5003456f0f25674caaee9",
+      "bytes": 1365156
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add35__prefix1\\scores.npz",
+      "sha256": "b75011043d1a0e861e8bffeb614eed454dae02748472f9c76c06937bb3bf6dda",
+      "bytes": 1383047
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add35__prefix2\\scores.npz",
+      "sha256": "bea9bfba925ed8ca9b9837367ba3301ad77e0136268e7fe854ab569e01b1cd15",
+      "bytes": 1473974
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add35__prefix3\\scores.npz",
+      "sha256": "8b0b709dc3b4d0b797c7e2327b4da0d448a30d7cffd0fb53fe018e5d759f1cb3",
+      "bytes": 1678841
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add35__prefix4\\scores.npz",
+      "sha256": "aca124b6fc0103504c5fb46defa41d6f70cdfd68e4c588d4208cb2be862f3a5c",
+      "bytes": 1029347
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add35__prefix5\\scores.npz",
+      "sha256": "942959d0e42d9dcd2453309eec02b8075dacb80f4b1e546e241432119e8e2d65",
+      "bytes": 1366822
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add36__prefix1\\scores.npz",
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+      "bytes": 1383937
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add36__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add36__prefix3\\scores.npz",
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+      "bytes": 1680750
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add36__prefix4\\scores.npz",
+      "sha256": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab",
+      "bytes": 1029730
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add36__prefix5\\scores.npz",
+      "sha256": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5",
+      "bytes": 1365805
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add37__prefix1\\scores.npz",
+      "sha256": "c9bfdcd3ce2804bbe2d3395e3ba66821c06c80e1284d13b0de0b597ad8da66a5",
+      "bytes": 1384456
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add37__prefix2\\scores.npz",
+      "sha256": "949fb092e41c76cbee9ae652478b2b9dd9d7953214faafa0635ef1e306dee668",
+      "bytes": 1474491
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add37__prefix3\\scores.npz",
+      "sha256": "4bd93066e9a507efe9547ab0e56a7f30ead8ad0551a094fa2684c73c20c9c202",
+      "bytes": 1680698
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add37__prefix4\\scores.npz",
+      "sha256": "0eed2aa0deb7d636365628e801c7626bb49f48988e87997c237316843d8c351f",
+      "bytes": 1029109
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add37__prefix5\\scores.npz",
+      "sha256": "63e3dab920a7f67ecae5eadea7c6acf17dffc2a3b522a58e56cf4f0a405d490e",
+      "bytes": 1366048
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add38__prefix1\\scores.npz",
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+      "bytes": 1383937
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add38__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add38__prefix3\\scores.npz",
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+      "bytes": 1680750
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add38__prefix4\\scores.npz",
+      "sha256": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab",
+      "bytes": 1029730
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add38__prefix5\\scores.npz",
+      "sha256": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5",
+      "bytes": 1365805
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add39__prefix1\\scores.npz",
+      "sha256": "7f29e24b2d088479c2106e7780a2a9cb118758c9281b84e74792df575ee120ab",
+      "bytes": 1383675
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add39__prefix2\\scores.npz",
+      "sha256": "51840a6e083b064ec60a5602e0b1862c371462055296579d38ff61c51e4d572f",
+      "bytes": 1473371
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add39__prefix3\\scores.npz",
+      "sha256": "38ba4dc4cd35cce331758e0d721ee61df4ccd5d15d60e09a27e65a123b38a081",
+      "bytes": 1679072
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add39__prefix4\\scores.npz",
+      "sha256": "b231d0bc6ff221ec40c45e74677751c5c43ed000affa04f8d6f9277044256eda",
+      "bytes": 1028829
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add39__prefix5\\scores.npz",
+      "sha256": "60e2bf922b27e1ca0daf48ea23677c25bbe63f81b7e5a06a3c3d6f681404d52f",
+      "bytes": 1365826
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add40__prefix1\\scores.npz",
+      "sha256": "01eb92230cda707b57a038051ee3ca5764684241f44c138f7de30ddace3fbdb8",
+      "bytes": 1383610
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add40__prefix2\\scores.npz",
+      "sha256": "d4b2bb0844a973e16acadfaac5e4d6670c454089f24bd28b95c89da3795510bb",
+      "bytes": 1473078
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add40__prefix3\\scores.npz",
+      "sha256": "ced279087b261635722ee7c6f19f26c8f0e208aaeddca9331655d96bec9b1013",
+      "bytes": 1678092
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add40__prefix4\\scores.npz",
+      "sha256": "e14f8ddf2eda88ae09c2c54248bf6dd6b3a97d1aeedd4a10f005e5aef515155b",
+      "bytes": 1029888
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add40__prefix5\\scores.npz",
+      "sha256": "e1bf79ed1decf9afa5b2d39026903e3d50c970819bf0ab0f5a37daf0bef5d639",
+      "bytes": 1364855
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add41__prefix1\\scores.npz",
+      "sha256": "a853116ac68f4bacfa63d035fecfd8de16619c3fac9e7c1a87106941413130c4",
+      "bytes": 1384108
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add41__prefix2\\scores.npz",
+      "sha256": "02afaa9c55200cc2288ba0a3b892e1e81830ea603a0fd825838e5eda65397a19",
+      "bytes": 1474102
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add41__prefix3\\scores.npz",
+      "sha256": "70eda2eec2a8d5a19c8c9756e0c56498c73a1fe3664f1077a9021d4d77019935",
+      "bytes": 1681166
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add41__prefix4\\scores.npz",
+      "sha256": "9cf6da8f7f69c9dde80c2c7356fc69688573c8c3cf3a98b5084cdd892f77c32a",
+      "bytes": 1029721
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add41__prefix5\\scores.npz",
+      "sha256": "283fbf3ebeb17f0d2fdd3de0def89af2bb910e58ccdbccf9f001360d4fba6c94",
+      "bytes": 1366293
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add42__prefix1\\scores.npz",
+      "sha256": "f80665d3238babbfe4375846ae020450afc475f73f8951ca2d704523c4a72077",
+      "bytes": 1384017
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add42__prefix2\\scores.npz",
+      "sha256": "bbc92d8096d09b0400cf573cb27c969fadc8943cc56519095a08603634a7374e",
+      "bytes": 1473946
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add42__prefix3\\scores.npz",
+      "sha256": "b590aa91bab214c3054e05ec0d69306678938eabe1d616d326c195da90d7c374",
+      "bytes": 1679114
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add42__prefix4\\scores.npz",
+      "sha256": "0ef79fc21b332d76133c6f771f2c166f962eff59eb8e77e0bb850005e5a80dc5",
+      "bytes": 1030329
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add42__prefix5\\scores.npz",
+      "sha256": "c36d58aeffcd18d25bf06cbf8606d4b213ae7c38cdd3ae8a64c66cd4118d7aec",
+      "bytes": 1367491
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add43__prefix1\\scores.npz",
+      "sha256": "7eb98a58d72511091de03fa6003f7c0cc39f9c75c51f375a6ae72a9f81518955",
+      "bytes": 1383909
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add43__prefix2\\scores.npz",
+      "sha256": "f6cd3a55446a1476d97910dccefcfef0986a92dc3065a79fd5ecf3eabd369c14",
+      "bytes": 1474516
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add43__prefix3\\scores.npz",
+      "sha256": "181e44ac6a6ef342c315ea72aedd5674c1c4c632b6886ec9983f61b98f5123a1",
+      "bytes": 1680744
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add43__prefix4\\scores.npz",
+      "sha256": "d006cf754f2f3b38e549eb7a98c95bea8ccaa5584a54c17035a395b43bc95111",
+      "bytes": 1029626
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add43__prefix5\\scores.npz",
+      "sha256": "30357c7a9ddae2ab95a4456b58cba160a73f82611de4071b7b601f948cd0332e",
+      "bytes": 1365778
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add44__prefix1\\scores.npz",
+      "sha256": "937e8d5f19ae00e75264a015bdefa7f2ff8997f5fe2c3920cd4ee606d1ec8a2b",
+      "bytes": 1383689
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add44__prefix2\\scores.npz",
+      "sha256": "640d5474e95319fa98a55615742a4da8cedfb6bcad2422d715c4b1aa8b3192c1",
+      "bytes": 1476368
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add44__prefix3\\scores.npz",
+      "sha256": "22e957c5f9131e3a3fa04c2b49a81c8d513488f4efaee3dce09d2f5662414375",
+      "bytes": 1679173
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add44__prefix4\\scores.npz",
+      "sha256": "e8896da2c5a4d91a960e4a96a2215dbb97314b9f7dde61b7cd3fd4cc0ddd24f9",
+      "bytes": 1029939
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add44__prefix5\\scores.npz",
+      "sha256": "5c9b938fd43835a2757ed24ae52155161036c43e4488272dd3a7379687ea1cde",
+      "bytes": 1366407
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add45__prefix1\\scores.npz",
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+      "bytes": 1383937
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add45__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add45__prefix3\\scores.npz",
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+      "bytes": 1680750
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add45__prefix4\\scores.npz",
+      "sha256": "e8cd79303dfc7561b4c4bdd89abc3beeb731f77e0a1cab86e79831b64f175e30",
+      "bytes": 1029595
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add45__prefix5\\scores.npz",
+      "sha256": "3c622ff03bc71ef17ca8c4733969fa9a9259892ad30e9565355e7bb3b1e627c2",
+      "bytes": 1365664
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add46__prefix1\\scores.npz",
+      "sha256": "39c39e3cee05bb8e8df80ab4239fa677bf25e99f9aecc99c69588d225786c9e2",
+      "bytes": 1384403
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add46__prefix2\\scores.npz",
+      "sha256": "791df7ec9a7e03468139d8ccf50e78f83c9e9072b4d313130481a2a21fa3bb50",
+      "bytes": 1474180
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add46__prefix3\\scores.npz",
+      "sha256": "2a7eea5c482645345dc1c7389455a0987add542eb32af0731c98935a8d12b351",
+      "bytes": 1682948
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add46__prefix4\\scores.npz",
+      "sha256": "a9240422313e911895140f8df3262ac1702bbd51458a53ca8875828289982967",
+      "bytes": 1031098
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add46__prefix5\\scores.npz",
+      "sha256": "51606cc22fcf0b11301f27b187696d2e5b00159a1d44381abd5519b3b8d8d2c9",
+      "bytes": 1367413
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add47__prefix1\\scores.npz",
+      "sha256": "7956b4247b77b567e1f2f3e0d0699a8f3455a1b1d98f83e21ec4f5b5d008e040",
+      "bytes": 1383969
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add47__prefix2\\scores.npz",
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+      "bytes": 1474560
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add47__prefix3\\scores.npz",
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+      "bytes": 1680750
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add47__prefix4\\scores.npz",
+      "sha256": "d7fd67d86bf18e15a39bd2f0aa2858fc553cbaabcc68931ea8aadc3cca975fc8",
+      "bytes": 1029628
+    },
+    {
+      "path": "models\\xgb30_teammate_single_add\\runs\\add47__prefix5\\scores.npz",
+      "sha256": "dbbb62affe588941bf4bb3525c1f4baec168be70e5513196c358c03b844adb0a",
+      "bytes": 1365867
+    }
+  ],
+  "deleted_count": 240,
+  "deleted_bytes": 332819307,
+  "baseline_external_untouched": true,
+  "shared_teammate_columns_untouched": true,
+  "no_winner_greater_than_baseline": true,
+  "full_rerun_requires_rebuilding_deleted_scores": true,
+  "prior_QA_retained": true
+}

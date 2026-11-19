@@ -1,0 +1,6 @@
+{
+  "all_passed": true,
+  "new_fits": 14,
+  "second_stage_lambda": 5,
+  "teacher_baseline_lambda": 10
+}

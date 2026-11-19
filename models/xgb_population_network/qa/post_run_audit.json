@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "successful_fits_revalidated": 330,
+  "complete_rounds": 2,
+  "min_gain200_selection_replayed": true,
+  "all_remaining_candidates_retested": true,
+  "screened_out_candidates_not_trained": true,
+  "full_probability_ID_schema_native_parameter_hashes_verified": true,
+  "all_complete_round_thresholds_metrics_recomputed": true,
+  "incomplete_round_not_promoted": true,
+  "no_new_training": true,
+  "no_official_test": true
+}

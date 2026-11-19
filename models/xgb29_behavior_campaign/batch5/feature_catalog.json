@@ -1,0 +1,619 @@
+{
+  "declared": [
+    {
+      "name": "bc5_corr20_0_1",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_1",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc5_current_x_other_history_0_1",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime"
+    },
+    {
+      "name": "bc5_corr20_0_2",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_2",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc5_current_x_other_history_0_2",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc5_corr20_0_5",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_5",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_current_x_other_history_0_5",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr20_0_7",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_7",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_current_x_other_history_0_7",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_corr20_1_2",
+      "op": "corr20",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_1_2",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc5_current_x_other_history_1_2",
+      "op": "current_x_other_history",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z"
+    },
+    {
+      "name": "bc5_corr20_1_5",
+      "op": "corr20",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_1_5",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_current_x_other_history_1_5",
+      "op": "current_x_other_history",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr20_1_6",
+      "op": "corr20",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_1_6",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share"
+    },
+    {
+      "name": "bc5_current_x_other_history_1_6",
+      "op": "current_x_other_history",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share"
+    },
+    {
+      "name": "bc5_corr20_2_5",
+      "op": "corr20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_2_5",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_current_x_other_history_2_5",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr20_2_7",
+      "op": "corr20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_2_7",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_current_x_other_history_2_7",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_corr20_3_4",
+      "op": "corr20",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_3_4",
+      "op": "corr_shift5_vs20",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share"
+    },
+    {
+      "name": "bc5_current_x_other_history_3_4",
+      "op": "current_x_other_history",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share"
+    },
+    {
+      "name": "bc5_corr20_3_5",
+      "op": "corr20",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_3_5",
+      "op": "corr_shift5_vs20",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_current_x_other_history_3_5",
+      "op": "current_x_other_history",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh"
+    },
+    {
+      "name": "bc5_corr20_4_7",
+      "op": "corr20",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_4_7",
+      "op": "corr_shift5_vs20",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d"
+    },
+    {
+      "name": "bc5_current_x_other_history_4_7",
+      "op": "current_x_other_history",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d"
+    }
+  ],
+  "retained": [
+    {
+      "name": "bc5_corr20_0_1",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_0_1.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.7605581199091088
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_1",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_0_1.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9579093596845607
+    },
+    {
+      "name": "bc5_current_x_other_history_0_1",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_last5_mean_regime",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_0_1.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_corr20_0_2",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_0_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.7598738699183747
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_2",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_0_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9578779982266521
+    },
+    {
+      "name": "bc5_current_x_other_history_0_2",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_0_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_corr20_0_5",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_0_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.7598738699183747
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_5",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_0_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9578779982266521
+    },
+    {
+      "name": "bc5_current_x_other_history_0_5",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "merchant_speed_kmh",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_0_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_corr20_0_7",
+      "op": "corr20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_0_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.7598738699183747
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_0_7",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_0_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.9578779982266521
+    },
+    {
+      "name": "bc5_current_x_other_history_0_7",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_last5_category_diversity",
+      "other": "peer__rel_category_1d",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_0_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007722759010004305
+    },
+    {
+      "name": "bc5_corr20_1_2",
+      "op": "corr20",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_1_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.005388468677031153
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_1_2",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_1_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.009052057169086726
+    },
+    {
+      "name": "bc5_current_x_other_history_1_2",
+      "op": "current_x_other_history",
+      "signal": "nf_last5_mean_regime",
+      "other": "nf_seq_previous_amount_z",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_1_2.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_corr20_1_5",
+      "op": "corr20",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_1_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.005388468677031153
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_1_5",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_1_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.009052057169086726
+    },
+    {
+      "name": "bc5_current_x_other_history_1_5",
+      "op": "current_x_other_history",
+      "signal": "nf_last5_mean_regime",
+      "other": "merchant_speed_kmh",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_1_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_corr20_1_6",
+      "op": "corr20",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_1_6.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00560158403872855
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_1_6",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_1_6.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.009212428260665035
+    },
+    {
+      "name": "bc5_current_x_other_history_1_6",
+      "op": "current_x_other_history",
+      "signal": "nf_last5_mean_regime",
+      "other": "personal_night_share",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_1_6.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_corr20_2_5",
+      "op": "corr20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_2_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_2_5",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_2_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_current_x_other_history_2_5",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "merchant_speed_kmh",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_2_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_corr20_2_7",
+      "op": "corr20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_2_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.00469994212385495
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_2_7",
+      "op": "corr_shift5_vs20",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_2_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008439083219054082
+    },
+    {
+      "name": "bc5_current_x_other_history_2_7",
+      "op": "current_x_other_history",
+      "signal": "nf_seq_previous_amount_z",
+      "other": "peer__rel_category_1d",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_2_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007722759010004305
+    },
+    {
+      "name": "bc5_corr20_3_4",
+      "op": "corr20",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_3_4.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.08122831426461657
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_3_4",
+      "op": "corr_shift5_vs20",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_3_4.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.08497814676592093
+    },
+    {
+      "name": "bc5_current_x_other_history_3_4",
+      "op": "current_x_other_history",
+      "signal": "amount_to_mean_7d",
+      "other": "category_past_share",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_3_4.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008565241811095683
+    },
+    {
+      "name": "bc5_corr20_3_5",
+      "op": "corr20",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_3_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.004707069727925097
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_3_5",
+      "op": "corr_shift5_vs20",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_3_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008446210823124228
+    },
+    {
+      "name": "bc5_current_x_other_history_3_5",
+      "op": "current_x_other_history",
+      "signal": "amount_to_mean_7d",
+      "other": "merchant_speed_kmh",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_3_5.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.008565241811095683
+    },
+    {
+      "name": "bc5_corr20_4_7",
+      "op": "corr20",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d",
+      "definition": "Prior20 finite paired signal correlation (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr20_4_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.08122617598339553
+    },
+    {
+      "name": "bc5_corr_shift5_vs20_4_7",
+      "op": "corr_shift5_vs20",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d",
+      "definition": "Prior5 correlation minus disjoint preceding20 correlation (min3/5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_corr_shift5_vs20_4_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.08497600848469988
+    },
+    {
+      "name": "bc5_current_x_other_history_4_7",
+      "op": "current_x_other_history",
+      "signal": "category_past_share",
+      "other": "peer__rel_category_1d",
+      "definition": "tanh(current signal z10/3) times mean tanh(other historical z10/3) in prior10 (min5).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\batch5\\columns\\bc5_current_x_other_history_4_7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.007722759010004305
+    }
+  ],
+  "excluded": []
+}

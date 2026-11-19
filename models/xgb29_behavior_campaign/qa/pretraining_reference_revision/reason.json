@@ -1,0 +1,4 @@
+{
+  "reason": "Before any feature generation or training: independent scalar contextual QA now scans one customer history, not whole training frame per formula; production build unchanged. Original source and manifest preserved. Baseline reverified and new manifest generated.",
+  "successful_fits": 0
+}

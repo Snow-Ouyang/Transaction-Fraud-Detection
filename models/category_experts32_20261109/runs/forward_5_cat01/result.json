@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "forward",
+    "k": 5,
+    "category": "food_dining",
+    "category_index": 1,
+    "n0": 104942,
+    "n1": 177,
+    "target_n": 54,
+    "expert": true,
+    "alpha": 0.6389891696750902,
+    "run_id": "forward_5_cat01"
+  },
+  "fit_n": 105119,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 5.570831899996847,
+  "fit_ID_sha256": "ec86e262c1149a092a90e8f1210a563a4b7946b0ff65858bad8217de58b562ed",
+  "score_sha256": "f6dd41d03a152cb1f2c92134569f655eadf43793249a3ea25349df3b0ab3e83e",
+  "schema_sha256": "f79a1f69fd971f5246cfdb42469bd8e4381bc63069bc746c1e82919111737ff3",
+  "native_sha256": "9e1555254f600bc5feb05e9528d33093151327a24b77f4b8fd984d64f6d784dd"
+}

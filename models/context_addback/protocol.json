@@ -1,0 +1,2192 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "weekday",
+    "merchant",
+    "job",
+    "city",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "folds": [
+    {
+      "name": "D1",
+      "fit_end": "2024-10-01",
+      "threshold_end": "2024-11-01",
+      "dev_start": "2024-11-01",
+      "dev_end": "2025-01-01"
+    },
+    {
+      "name": "D2",
+      "fit_end": "2025-01-01",
+      "threshold_end": "2025-02-01",
+      "dev_start": "2025-02-01",
+      "dev_end": "2025-04-01"
+    },
+    {
+      "name": "D3",
+      "fit_end": "2025-04-01",
+      "threshold_end": "2025-05-01",
+      "dev_start": "2025-05-01",
+      "dev_end": "2025-06-01"
+    }
+  ],
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "baseline_models": {
+    "catboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh"
+      ],
+      "config": {
+        "id": "CBG02",
+        "depth": 10,
+        "iterations": 1000,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "run_id": "catboost__single__amount_excess_personal",
+      "source_folder": "models/earlier_engineering_ablation/runs/catboost__single__amount_excess_personal",
+      "mean": 3557.7532296589693,
+      "mean_gain": 17.668580701136154
+    },
+    "xgboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "run_id": "xgboost__single__category_mean_to_personal_mean",
+      "source_folder": "models/earlier_engineering_ablation/runs/xgboost__single__category_mean_to_personal_mean",
+      "mean": 3561.4801081472965,
+      "mean_gain": 8.629524641863403
+    }
+  },
+  "workers": 6,
+  "jobs": [
+    {
+      "family": "catboost",
+      "run_id": "catboost__single__global_category_logcount_7d",
+      "kind": "single",
+      "added_name": "global_category_logcount_7d",
+      "added_features": [
+        "global_category_logcount_7d"
+      ],
+      "config": {
+        "id": "CBG02",
+        "depth": 10,
+        "iterations": 1000,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "gap_recent_activity_scale",
+        "category_mean_to_personal_mean",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "supported_category_amount_deviation",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_category_logcount_7d"
+      ],
+      "equivalent_design_branches": [
+        "global_category_logcount_7d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_hour_logcount_1d",
+      "kind": "single",
+      "added_name": "global_hour_logcount_1d",
+      "added_features": [
+        "global_hour_logcount_1d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_hour_logcount_1d"
+      ],
+      "equivalent_design_branches": [
+        "global_hour_logcount_1d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_hour_logcount_7d",
+      "kind": "single",
+      "added_name": "global_hour_logcount_7d",
+      "added_features": [
+        "global_hour_logcount_7d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_hour_logcount_7d"
+      ],
+      "equivalent_design_branches": [
+        "global_hour_logcount_7d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_hour_share_1d",
+      "kind": "single",
+      "added_name": "global_hour_share_1d",
+      "added_features": [
+        "global_hour_share_1d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_hour_share_1d"
+      ],
+      "equivalent_design_branches": [
+        "global_hour_share_1d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_job_logcount_1d",
+      "kind": "single",
+      "added_name": "global_job_logcount_1d",
+      "added_features": [
+        "global_job_logcount_1d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_job_logcount_1d"
+      ],
+      "equivalent_design_branches": [
+        "global_job_logcount_1d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_merchant_share_1d",
+      "kind": "single",
+      "added_name": "global_merchant_share_1d",
+      "added_features": [
+        "global_merchant_share_1d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_merchant_share_1d"
+      ],
+      "equivalent_design_branches": [
+        "global_merchant_share_1d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_merchant_share_7d",
+      "kind": "single",
+      "added_name": "global_merchant_share_7d",
+      "added_features": [
+        "global_merchant_share_7d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_merchant_share_7d"
+      ],
+      "equivalent_design_branches": [
+        "global_merchant_share_7d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_state_share_1d",
+      "kind": "single",
+      "added_name": "global_state_share_1d",
+      "added_features": [
+        "global_state_share_1d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_1d"
+      ],
+      "equivalent_design_branches": [
+        "global_state_share_1d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__single__global_state_share_7d",
+      "kind": "single",
+      "added_name": "global_state_share_7d",
+      "added_features": [
+        "global_state_share_7d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_state_share_7d"
+      ],
+      "equivalent_design_branches": [
+        "global_state_share_7d"
+      ]
+    },
+    {
+      "family": "xgboost",
+      "run_id": "xgboost__group__context_ablation",
+      "kind": "group",
+      "added_name": "context_ablation",
+      "added_features": [
+        "global_hour_logcount_1d",
+        "global_hour_logcount_7d",
+        "global_hour_share_1d",
+        "global_job_logcount_1d",
+        "global_merchant_share_1d",
+        "global_merchant_share_7d",
+        "global_state_share_1d",
+        "global_state_share_7d"
+      ],
+      "config": {
+        "id": "XGE05",
+        "max_depth": 10,
+        "n_estimators": 1600,
+        "reg_lambda": 10,
+        "min_child_weight": 1,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean",
+        "amount_excess_personal",
+        "amount_excess_recent7d",
+        "amount_excess_category",
+        "hour_activity_acceleration",
+        "gap_recent_activity_scale",
+        "category_mean_to_recent_mean",
+        "category_history_count",
+        "hour_sin",
+        "hour_cos",
+        "global_category_logmean_7d",
+        "logamt_vs_global_category_7d",
+        "personal_sum_24h",
+        "personal_max_prior",
+        "amt_over_personal_max",
+        "personal_std_prior",
+        "personal_amt_z",
+        "personal_nmerch_24h",
+        "personal_ncat_24h",
+        "seconds_same_category",
+        "personal_amt_rank",
+        "personal_night_share",
+        "home_merchant_km",
+        "previous_merchant_km",
+        "merchant_speed_kmh",
+        "global_hour_logcount_1d",
+        "global_hour_logcount_7d",
+        "global_hour_share_1d",
+        "global_job_logcount_1d",
+        "global_merchant_share_1d",
+        "global_merchant_share_7d",
+        "global_state_share_1d",
+        "global_state_share_7d"
+      ],
+      "equivalent_design_branches": [
+        "context_ablation",
+        "all_eligible"
+      ]
+    }
+  ],
+  "eligible": {
+    "catboost": {
+      "context_ablation": [
+        "global_category_logcount_7d"
+      ],
+      "earlier_engineering_ablation": []
+    },
+    "xgboost": {
+      "context_ablation": [
+        "global_hour_logcount_1d",
+        "global_hour_logcount_7d",
+        "global_hour_share_1d",
+        "global_job_logcount_1d",
+        "global_merchant_share_1d",
+        "global_merchant_share_7d",
+        "global_state_share_1d",
+        "global_state_share_7d"
+      ],
+      "earlier_engineering_ablation": []
+    }
+  },
+  "eligibility_audit": {
+    "catboost": [
+      {
+        "feature": "global_category_logmean_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 11.0018205675921,
+        "original_window_gains": [
+          9.219491353916055,
+          -20.43072781463252,
+          44.216698163492765
+        ]
+      },
+      {
+        "feature": "personal_sum_24h",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 3.6128195654234028,
+        "original_window_gains": [
+          32.60551820287401,
+          -4.807230074031395,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "global_category_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": 3.0014115268906303,
+        "original_window_gains": [
+          8.994625711137815,
+          -1.2018075185069392,
+          1.211416388041016
+        ]
+      },
+      {
+        "feature": "previous_merchant_km",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 0.4791989223138747,
+        "original_window_gains": [
+          14.391401137820594,
+          4.006025061693435,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "personal_nmerch_24h",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -1.5537026046908977,
+        "original_window_gains": [
+          11.693013424479432,
+          0.0,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "global_job_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -1.756284202185725,
+        "original_window_gains": [
+          8.095163140023942,
+          4.807230074032304,
+          -18.17124582061342
+        ]
+      },
+      {
+        "feature": "global_merchant_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -3.236247516442139,
+        "original_window_gains": [
+          -10.118953925029473,
+          -0.8012050123379595,
+          1.211416388041016
+        ]
+      },
+      {
+        "feature": "personal_max_prior",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -4.963727154192536,
+        "original_window_gains": [
+          -0.6745969283351769,
+          -14.822292728263164,
+          0.6057081940207354
+        ]
+      },
+      {
+        "feature": "global_hour_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -5.2789386516002805,
+        "original_window_gains": [
+          -13.04220728114933,
+          -4.006025061692526,
+          1.211416388041016
+        ]
+      },
+      {
+        "feature": "personal_amt_z",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -6.961658824520176,
+        "original_window_gains": [
+          8.544894425581333,
+          -31.246995481203157,
+          1.8171245820612967
+        ]
+      },
+      {
+        "feature": "global_state_share_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -7.110178068045722,
+        "original_window_gains": [
+          -5.171909783903629,
+          0.801205012338869,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "global_merchant_share_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -7.137088934640057,
+        "original_window_gains": [
+          -5.396775426682325,
+          -17.225907765278862,
+          1.211416388041016
+        ]
+      },
+      {
+        "feature": "global_job_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -7.289977492722907,
+        "original_window_gains": [
+          -8.320028782802183,
+          2.8042175431855867,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "global_category_share_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -8.106327047198496,
+        "original_window_gains": [
+          13.267072923928026,
+          -21.231932826971388,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "global_hour_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -9.045369410327263,
+        "original_window_gains": [
+          20.013042207281615,
+          -12.018075185077578,
+          -35.13107525318583
+        ]
+      },
+      {
+        "feature": "global_category_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -9.910300370138279,
+        "original_window_gains": [
+          15.065998066155771,
+          -28.44277793801848,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "global_merchant_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -10.922551535621702,
+        "original_window_gains": [
+          2.0237907850064403,
+          -17.225907765278862,
+          -17.565537626592686
+        ]
+      },
+      {
+        "feature": "personal_amt_rank",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -11.064857013265888,
+        "original_window_gains": [
+          7.1957005689105245,
+          -24.036150370156065,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "global_hour_share_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -11.099826869942717,
+        "original_window_gains": [
+          -4.722178498347148,
+          -11.617472678908598,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "merchant_speed_kmh",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -11.725956999073182,
+        "original_window_gains": [
+          15.515729351712707,
+          2.0030125308467177,
+          -52.69661287977897
+        ]
+      },
+      {
+        "feature": "global_state_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -13.531792432186498,
+        "original_window_gains": [
+          0.0,
+          -23.635547863987085,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "global_hour_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -13.806580326637535,
+        "original_window_gains": [
+          -9.894088282251232,
+          3.6054225555244557,
+          -35.13107525318583
+        ]
+      },
+      {
+        "feature": "amt_over_personal_max",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -14.137582552531057,
+        "original_window_gains": [
+          12.142744710035913,
+          -20.03012530846354,
+          -34.525367059165546
+        ]
+      },
+      {
+        "feature": "global_state_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -14.760866044199853,
+        "original_window_gains": [
+          6.071372355018411,
+          -15.222895234432144,
+          -35.13107525318583
+        ]
+      },
+      {
+        "feature": "home_merchant_km",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -15.578901355542106,
+        "original_window_gains": [
+          -0.44973128555648145,
+          6.409640098709133,
+          -52.69661287977897
+        ]
+      },
+      {
+        "feature": "logamt_vs_global_category_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -18.096696171921092,
+        "original_window_gains": [
+          2.4735220705629217,
+          -21.632535333140368,
+          -35.13107525318583
+        ]
+      },
+      {
+        "feature": "personal_std_prior",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -19.182785440135678,
+        "original_window_gains": [
+          6.970834926131829,
+          -11.216870172739618,
+          -53.30232107379925
+        ]
+      },
+      {
+        "feature": "personal_night_share",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -20.504614391004452,
+        "original_window_gains": [
+          9.219491353916055,
+          -16.825305259109882,
+          -53.90802926781953
+        ]
+      },
+      {
+        "feature": "global_merchant_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -20.507675539030515,
+        "original_window_gains": [
+          -13.716804209484962,
+          -30.846392975034178,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "global_job_share_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -20.766180508530244,
+        "original_window_gains": [
+          8.095163140023942,
+          -34.051213024387835,
+          -36.34249164122684
+        ]
+      },
+      {
+        "feature": "global_state_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -24.446333451366325,
+        "original_window_gains": [
+          5.39677542668278,
+          -26.039162901002783,
+          -52.69661287977897
+        ]
+      },
+      {
+        "feature": "seconds_same_category",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -25.58627274726162,
+        "original_window_gains": [
+          4.047581570011971,
+          -95.34339646828812,
+          14.536996656491283
+        ]
+      },
+      {
+        "feature": "global_job_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -28.16970738810217,
+        "original_window_gains": [
+          -2.023790785005531,
+          -11.617472678908598,
+          -70.86785870039239
+        ]
+      },
+      {
+        "feature": "global_category_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": -36.15716279427503,
+        "original_window_gains": [
+          -25.184951991185244,
+          -12.418677691247467,
+          -70.86785870039239
+        ]
+      },
+      {
+        "feature": "personal_ncat_24h",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -75.39885792816267,
+        "original_window_gains": [
+          -16.640057565604366,
+          -153.83136236900282,
+          -55.725153849880826
+        ]
+      },
+      {
+        "feature": "amount_excess_personal",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 17.668580701136154,
+        "original_window_gains": [
+          7.420566211688765,
+          5.608435086370264,
+          39.976740805349436
+        ]
+      },
+      {
+        "feature": "amount_excess_recent7d",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 15.806504507103606,
+        "original_window_gains": [
+          14.166535495041899,
+          -17.62651027144875,
+          50.87948829771767
+        ]
+      },
+      {
+        "feature": "hour_cos",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 12.89362706332516,
+        "original_window_gains": [
+          3.597850284455035,
+          6.009037592539244,
+          29.0739933129812
+        ]
+      },
+      {
+        "feature": "category_mean_to_personal_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 12.787479844567164,
+        "original_window_gains": [
+          8.544894425580424,
+          8.012050123385052,
+          21.805494984736015
+        ]
+      },
+      {
+        "feature": "hour_sin",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 11.28374873806691,
+        "original_window_gains": [
+          0.8994625711138724,
+          -5.207832580201284,
+          38.15961622328814
+        ]
+      },
+      {
+        "feature": "distinct_merchants_1h",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 8.519959956029652,
+        "original_window_gains": [
+          -22.486564277843627,
+          0.8012050123379595,
+          47.24523913359462
+        ]
+      },
+      {
+        "feature": "gap_recent_activity_scale",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 1.826678727624767,
+        "original_window_gains": [
+          -15.065998066155316,
+          6.009037592539244,
+          14.536996656490373
+        ]
+      },
+      {
+        "feature": "amount_to_shrunk_category_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 0.16179651729786806,
+        "original_window_gains": [
+          0.6745969283356317,
+          -26.84036791334165,
+          26.651160536899624
+        ]
+      },
+      {
+        "feature": "count_1h",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -0.5217524585793095,
+        "original_window_gains": [
+          3.597850284455035,
+          -36.05422555523546,
+          30.8911178950425
+        ]
+      },
+      {
+        "feature": "category_mean_to_recent_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -1.3098987737633554,
+        "original_window_gains": [
+          -0.22486564277824073,
+          -16.424702752940902,
+          12.719872074429077
+        ]
+      },
+      {
+        "feature": "mean_7d_to_past_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -1.5613578942217525,
+        "original_window_gains": [
+          2.0237907850059855,
+          -44.86748069095938,
+          38.15961622328814
+        ]
+      },
+      {
+        "feature": "amount_to_mean_7d",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -3.757758262102319,
+        "original_window_gains": [
+          15.515729351712707,
+          -8.012050123385961,
+          -18.776954014633702
+        ]
+      },
+      {
+        "feature": "hour_unusualness",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -3.956294184283403,
+        "original_window_gains": [
+          -8.769760068359119,
+          -16.424702752940902,
+          13.325580268449812
+        ]
+      },
+      {
+        "feature": "category_history_count",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -8.39540535646332,
+        "original_window_gains": [
+          -14.841132423377076,
+          6.009037592539244,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "amount_excess_category",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -12.206125746978765,
+        "original_window_gains": [
+          4.047581570011971,
+          -40.06025061692799,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "supported_category_amount_deviation",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -14.442239263992937,
+        "original_window_gains": [
+          2.4735220705629217,
+          -79.719898727687,
+          33.919658865145266
+        ]
+      },
+      {
+        "feature": "category_past_share",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -14.700699372288758,
+        "original_window_gains": [
+          -15.290863708934012,
+          -7.611447617216072,
+          -21.19978679071619
+        ]
+      }
+    ],
+    "xgboost": [
+      {
+        "feature": "personal_sum_24h",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 30.6111242175604,
+        "original_window_gains": [
+          28.333070990083797,
+          62.89459346857711,
+          0.6057081940202806
+        ]
+      },
+      {
+        "feature": "personal_max_prior",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 24.45125561742816,
+        "original_window_gains": [
+          2.248656427784681,
+          20.831330320802408,
+          50.27378010369739
+        ]
+      },
+      {
+        "feature": "global_category_share_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 22.833088316949215,
+        "original_window_gains": [
+          16.190326280047884,
+          23.234945357818106,
+          29.073993312981656
+        ]
+      },
+      {
+        "feature": "global_category_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 13.834022773450519,
+        "original_window_gains": [
+          -6.970834926131374,
+          48.47290324648293,
+          0.0
+        ]
+      },
+      {
+        "feature": "global_job_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 13.574673993009279,
+        "original_window_gains": [
+          2.923253356119858,
+          19.62952280229456,
+          18.17124582061342
+        ]
+      },
+      {
+        "feature": "merchant_speed_kmh",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 12.14181974564796,
+        "original_window_gains": [
+          -0.22486564277824073,
+          37.2560330737424,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "home_merchant_km",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 10.952440531780363,
+        "original_window_gains": [
+          0.6745969283351769,
+          15.222895234433054,
+          16.95982943257286
+        ]
+      },
+      {
+        "feature": "global_job_share_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 10.122430955005862,
+        "original_window_gains": [
+          -0.6745969283351769,
+          31.647597987373047,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "personal_night_share",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 10.003931107602815,
+        "original_window_gains": [
+          -15.515729351712253,
+          12.819280197416447,
+          32.70824247710425
+        ]
+      },
+      {
+        "feature": "global_job_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 9.255381470406368,
+        "original_window_gains": [
+          -4.272447212790212,
+          33.250008012049875,
+          -1.2114163880405613
+        ]
+      },
+      {
+        "feature": "logamt_vs_global_category_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 7.67747282809781,
+        "original_window_gains": [
+          3.8227159272337303,
+          21.632535333141277,
+          -2.4228327760815773
+        ]
+      },
+      {
+        "feature": "global_category_logmean_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 7.64992718367527,
+        "original_window_gains": [
+          -2.6983877133411625,
+          24.436752876325954,
+          1.211416388041016
+        ]
+      },
+      {
+        "feature": "global_state_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 4.328808830169085,
+        "original_window_gains": [
+          1.5740594994490493,
+          12.018075185078487,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "global_hour_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 4.250130487700517,
+        "original_window_gains": [
+          -0.6745969283351769,
+          12.819280197416447,
+          0.6057081940202806
+        ]
+      },
+      {
+        "feature": "global_merchant_share_1d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": 4.169787659651623,
+        "original_window_gains": [
+          4.497312855568907,
+          8.012050123385961,
+          0.0
+        ]
+      },
+      {
+        "feature": "global_category_share_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 3.8428972415620897,
+        "original_window_gains": [
+          1.79892514222729,
+          -4.807230074031395,
+          14.536996656490373
+        ]
+      },
+      {
+        "feature": "global_hour_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": 3.2731886119713636,
+        "original_window_gains": [
+          0.0,
+          9.21385764189381,
+          0.6057081940202806
+        ]
+      },
+      {
+        "feature": "global_state_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 3.156211441664406,
+        "original_window_gains": [
+          0.6745969283351769,
+          11.216870172739618,
+          -2.4228327760815773
+        ]
+      },
+      {
+        "feature": "global_state_share_1d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": 3.100835443712034,
+        "original_window_gains": [
+          0.8994625711138724,
+          9.61446014806279,
+          -1.2114163880405613
+        ]
+      },
+      {
+        "feature": "global_merchant_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 3.064020362833768,
+        "original_window_gains": [
+          -3.8227159272337303,
+          13.620485209755316,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "global_category_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 2.862977236268913,
+        "original_window_gains": [
+          0.0,
+          11.617472678908598,
+          -3.028540970101858
+        ]
+      },
+      {
+        "feature": "personal_amt_z",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 2.3188702146030664,
+        "original_window_gains": [
+          -0.44973128555648145,
+          8.012050123385961,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "amt_over_personal_max",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 2.2006278739533323,
+        "original_window_gains": [
+          -1.3491938566703539,
+          -9.61446014806279,
+          17.56553762659314
+        ]
+      },
+      {
+        "feature": "personal_std_prior",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 2.166775128805208,
+        "original_window_gains": [
+          4.497312855568907,
+          2.0030125308467177,
+          0.0
+        ]
+      },
+      {
+        "feature": "global_merchant_logcount_7d",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 2.1321447052058224,
+        "original_window_gains": [
+          -5.62164106946102,
+          12.018075185078487,
+          0.0
+        ]
+      },
+      {
+        "feature": "personal_amt_rank",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 2.065654046596592,
+        "original_window_gains": [
+          3.5978502844554896,
+          3.2048200493545664,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "previous_merchant_km",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 0.6840471034112549,
+        "original_window_gains": [
+          0.4497312855569362,
+          1.6024100246768285,
+          0.0
+        ]
+      },
+      {
+        "feature": "global_hour_share_1d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": -0.1505892946737125,
+        "original_window_gains": [
+          -4.047581570011971,
+          4.807230074031395,
+          -1.2114163880405613
+        ]
+      },
+      {
+        "feature": "global_merchant_share_7d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": -0.18706494247438363,
+        "original_window_gains": [
+          -6.970834926131374,
+          6.409640098708223,
+          0.0
+        ]
+      },
+      {
+        "feature": "global_hour_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": -0.23179172749814825,
+        "original_window_gains": [
+          -2.6983877133411625,
+          2.0030125308467177,
+          0.0
+        ]
+      },
+      {
+        "feature": "seconds_same_category",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -0.5439766217017071,
+        "original_window_gains": [
+          -4.272447212790212,
+          -52.478928308175455,
+          55.119445655860545
+        ]
+      },
+      {
+        "feature": "global_job_logcount_1d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": -1.250416126197706,
+        "original_window_gains": [
+          0.6745969283351769,
+          -2.0030125308467177,
+          -2.4228327760815773
+        ]
+      },
+      {
+        "feature": "global_state_share_7d",
+        "source": "context_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": true,
+        "eligible": true,
+        "original_mean_gain": -1.4244885040073616,
+        "original_window_gains": [
+          -6.071372355017502,
+          2.4036150370156975,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "personal_nmerch_24h",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -1.74419533062337,
+        "original_window_gains": [
+          7.19570056891007,
+          -11.216870172739618,
+          -1.2114163880405613
+        ]
+      },
+      {
+        "feature": "personal_ncat_24h",
+        "source": "context_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -18.038758245615252,
+        "original_window_gains": [
+          -10.793550853365105,
+          -36.05422555523546,
+          -7.268498328245187
+        ]
+      },
+      {
+        "feature": "category_mean_to_personal_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": true,
+        "eligible": false,
+        "original_mean_gain": 8.629524641863403,
+        "original_window_gains": [
+          21.811967349508905,
+          20.43072781463343,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "amount_excess_personal",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 6.854142464932617,
+        "original_window_gains": [
+          8.320028782802183,
+          9.2138576418929,
+          3.0285409701027675
+        ]
+      },
+      {
+        "feature": "amount_to_shrunk_category_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 6.183788836504088,
+        "original_window_gains": [
+          10.343819567808623,
+          8.81325513572392,
+          -0.6057081940202806
+        ]
+      },
+      {
+        "feature": "category_mean_to_recent_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 4.862524145659942,
+        "original_window_gains": [
+          11.917879067257672,
+          19.62952280229456,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "category_past_share",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 4.489789831018091,
+        "original_window_gains": [
+          -4.272447212790212,
+          3.204820049353657,
+          14.536996656490828
+        ]
+      },
+      {
+        "feature": "count_1h",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": 3.703598187974876,
+        "original_window_gains": [
+          14.841132423377076,
+          12.018075185078487,
+          -15.748413044530935
+        ]
+      },
+      {
+        "feature": "hour_cos",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -1.6506677907689966,
+        "original_window_gains": [
+          -16.640057565604366,
+          28.0421754318495,
+          -16.354121238552125
+        ]
+      },
+      {
+        "feature": "amount_excess_category",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -2.7020120292536376,
+        "original_window_gains": [
+          2.248656427784681,
+          7.210845111047092,
+          -17.565537626592686
+        ]
+      },
+      {
+        "feature": "category_history_count",
+        "source": "earlier_engineering_ablation",
+        "near_zero": true,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -2.9428325724264446,
+        "original_window_gains": [
+          -9.2194913539156,
+          1.6024100246768285,
+          -1.2114163880405613
+        ]
+      },
+      {
+        "feature": "hour_sin",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -5.800580889362512,
+        "original_window_gains": [
+          -16.190326280046975,
+          0.0,
+          -1.2114163880405613
+        ]
+      },
+      {
+        "feature": "amount_to_mean_7d",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -7.390452388583223,
+        "original_window_gains": [
+          -22.036832992287145,
+          16.825305259109882,
+          -16.959829432572405
+        ]
+      },
+      {
+        "feature": "mean_7d_to_past_mean",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -11.987057668871179,
+        "original_window_gains": [
+          1.3491938566708086,
+          -5.207832580200375,
+          -32.10253428308397
+        ]
+      },
+      {
+        "feature": "gap_recent_activity_scale",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -14.104200732562882,
+        "original_window_gains": [
+          -24.285489420070917,
+          -18.02711277761773,
+          0.0
+        ]
+      },
+      {
+        "feature": "hour_activity_acceleration",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -16.61477850478468,
+        "original_window_gains": [
+          -25.859548919519966,
+          -5.207832580200375,
+          -18.776954014633702
+        ]
+      },
+      {
+        "feature": "amount_excess_recent7d",
+        "source": "earlier_engineering_ablation",
+        "near_zero": false,
+        "absent_from_locked_baseline": false,
+        "eligible": false,
+        "original_mean_gain": -28.886380996454744,
+        "original_window_gains": [
+          -18.214117065053415,
+          0.0,
+          -68.44502592431081
+        ]
+      }
+    ]
+  },
+  "design": {
+    "status": "queued until earlier_engineering_ablation QA and selection finish",
+    "workers": 6,
+    "baseline": "Lock current round selected_models.json after all114 fits and QA; no extra greedy deletion.",
+    "origins": [
+      "models/context_ablation",
+      "models/earlier_engineering_ablation"
+    ],
+    "eligibility": "Family-specific single deletion near_zero=True under its original comparison, AND feature absent from newly locked selected model. No restoration of already-present inputs.",
+    "near_zero": {
+      "mean_absolute_change_max": 5,
+      "each_window_absolute_change_max": 10
+    },
+    "branches": "Each eligible feature alone; eligible sets jointly by source round; all eligible features from both rounds jointly. Deduplicate identical feature sets; no exhaustive subsets or adaptive unions.",
+    "stable_increment": "Mean gain>5 score/10000 and >=2/3 windows improve; report all window gains, pooled score and near-zero too. Practical criteria, not statistical significance.",
+    "fixed": "Unweighted hyperparameters/seeds/folds/fit-only vocab/prior calibration unchanged.6 workers x4 model threads. Baselines reused.",
+    "boundaries": "No intermediate score inspection. No Kaggle/test/upload/push/HPO/sealing. Do not infer joint value by summing single effects."
+  },
+  "total_configurations": 10,
+  "total_fits": 30
+}

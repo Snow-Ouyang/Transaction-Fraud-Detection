@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "baseline_inputs": 30,
+  "candidates": [
+    "peer__amt_over_max",
+    "peer__ncat_24h",
+    "peer__new_category",
+    "peer__cnt_24h",
+    "peer__rel_hour_7d"
+  ],
+  "new_fits": 30,
+  "reused_depth5_fits": 5,
+  "no_test": true
+}

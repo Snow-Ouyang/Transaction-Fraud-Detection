@@ -1,0 +1,15 @@
+{
+  "stage": "single-drop training",
+  "completed_new_fits": 6,
+  "updated_utc": "2026-10-24T03:12:32.960005+00:00",
+  "phase_total_fits": 480,
+  "status": "paused_by_user",
+  "paused_utc": "2026-10-24T03:20:14.581791+00:00",
+  "planned_drop_fits": 480,
+  "reason": "User requested stopping feature ablation before lightweight hyperparameter screening.",
+  "no_automatic_resume": true,
+  "session14340_terminated": true,
+  "controller_pid53412_confirmed_absent": true,
+  "orphan_workers_found": 0,
+  "successful_folds_preserved": true
+}

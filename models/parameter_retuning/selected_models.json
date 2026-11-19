@@ -1,0 +1,214 @@
+{
+  "seed": 7406,
+  "categorical_features": [
+    "category",
+    "hour",
+    "weekday",
+    "merchant",
+    "job",
+    "city",
+    "zip"
+  ],
+  "catboost_fixed": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false
+  },
+  "xgboost_fixed": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1
+  },
+  "folds": [
+    {
+      "name": "D1",
+      "fit_end": "2024-10-01",
+      "threshold_end": "2024-11-01",
+      "dev_start": "2024-11-01",
+      "dev_end": "2025-01-01"
+    },
+    {
+      "name": "D2",
+      "fit_end": "2025-01-01",
+      "threshold_end": "2025-02-01",
+      "dev_start": "2025-02-01",
+      "dev_end": "2025-04-01"
+    },
+    {
+      "name": "D3",
+      "fit_end": "2025-04-01",
+      "threshold_end": "2025-05-01",
+      "dev_start": "2025-05-01",
+      "dev_end": "2025-06-01"
+    }
+  ],
+  "utility": {
+    "TP": 50,
+    "FN": -100,
+    "FP": -5,
+    "TN": 0
+  },
+  "models": {
+    "catboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "source_run": "CBT01",
+      "source_folder": "models/parameter_retuning/runs/CBT01",
+      "expected_development_scores": [
+        42095,
+        45950,
+        27205
+      ],
+      "expected_june_score": 20030
+    },
+    "xgboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "source_run": "XGT02",
+      "source_folder": "models/parameter_retuning/runs/XGT02",
+      "expected_development_scores": [
+        40625,
+        47415,
+        26970
+      ],
+      "expected_june_score": 20380
+    }
+  },
+  "secondary_pooled_models": {
+    "catboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "CBT07",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 10,
+        "learning_rate": 0.05
+      },
+      "source_run": "CBT07",
+      "source_folder": "models/parameter_retuning/runs/CBT07",
+      "expected_development_scores": [
+        43475,
+        46060,
+        26545
+      ],
+      "expected_june_score": 20280
+    },
+    "xgboost": {
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "XGT05",
+        "max_depth": 10,
+        "n_estimators": 800,
+        "reg_lambda": 60,
+        "min_child_weight": 5,
+        "learning_rate": 0.05
+      },
+      "source_run": "XGT05",
+      "source_folder": "models/parameter_retuning/runs/XGT05",
+      "expected_development_scores": [
+        41855,
+        46650,
+        26850
+      ],
+      "expected_june_score": 20225
+    }
+  },
+  "selection_basis": "Finite fixed-input development search, equal-window mean score primary; June reused diagnostic only. Original canonical baseline configuration preserved."
+}

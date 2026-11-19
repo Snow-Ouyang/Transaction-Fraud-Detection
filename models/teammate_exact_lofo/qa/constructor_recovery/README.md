@@ -1,0 +1,1 @@
+Before any fit CatBoost normalizes thread_count=-1 out of get_params. Validate explicit constructor plan -1 and remaining actual parameters; same as prior native replay. No model settings changed. Source/log archived.

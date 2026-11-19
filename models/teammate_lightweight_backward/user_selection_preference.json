@@ -1,0 +1,6 @@
+{
+  "source": "user response",
+  "maximum_local_six_block_oof_score_loss": 200,
+  "existing_plan_unchanged": true,
+  "minimum_speedup_fraction_in_existing_plan": 0.15
+}

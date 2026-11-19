@@ -1,0 +1,30 @@
+[
+  {
+    "branch": "count",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 2,
+    "false_alarms_removed": 20,
+    "new_false_alarms": 15
+  },
+  {
+    "branch": "same_category",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 0,
+    "false_alarms_removed": 13,
+    "new_false_alarms": 19
+  },
+  {
+    "branch": "amount_change",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 1,
+    "false_alarms_removed": 16,
+    "new_false_alarms": 20
+  },
+  {
+    "branch": "joint",
+    "fraud_recovered": 0,
+    "new_fraud_misses": 1,
+    "false_alarms_removed": 15,
+    "new_false_alarms": 27
+  }
+]

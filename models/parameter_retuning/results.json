@@ -1,0 +1,98 @@
+{
+  "completed_utc": "2026-10-22T03:20:14+00:00",
+  "new_fits": 78,
+  "selections": {
+    "catboost": {
+      "score_leader": "CBT01",
+      "pooled_leader": "CBT07",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "ranked": [
+        "CBT01",
+        "CBT07",
+        "CBT08",
+        "CB__combined",
+        "CBT05",
+        "CBT02",
+        "CBT04",
+        "CBT09",
+        "CBT10",
+        "CBT11",
+        "CBT06",
+        "CBT03"
+      ]
+    },
+    "xgboost": {
+      "score_leader": "XGT02",
+      "pooled_leader": "XGT05",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "ranked": [
+        "XGT02",
+        "XGT06",
+        "XGB__joint__mean_positive",
+        "XGT03",
+        "XGT05",
+        "XGT11",
+        "XGT01",
+        "XGT13",
+        "XGT04",
+        "XGT07",
+        "XGT08",
+        "XGT10",
+        "XGT14",
+        "XGT09",
+        "XGT12",
+        "XGT15"
+      ]
+    }
+  },
+  "selection_lock_sha256": "c08e65dc55db796730f01f1f1a975db0300b1bd1594ddc5cc850aef2cbefc2aa",
+  "manifest_sha256": "ee2ebbc9a7184e7404edaa1cd4fd63f8221635887965b0ec8f4ecf3ea31151ee"
+}

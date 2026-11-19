@@ -1,0 +1,6 @@
+{
+  "fraud_recovered": 3,
+  "new_fraud_misses": 2,
+  "false_alarms_removed": 30,
+  "new_false_alarms": 25
+}

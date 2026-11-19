@@ -1,0 +1,17 @@
+{
+  "all_passed": true,
+  "current_baselines": {
+    "catboost": 483335,
+    "xgboost": 494305
+  },
+  "old_single_drop_paused": true,
+  "joint_configurations": 2,
+  "new_fits": 12,
+  "features_after": {
+    "catboost": 34,
+    "xgboost": 34
+  },
+  "all_high_correlation_edges_covered": true,
+  "only_one_near_constant_column": true,
+  "frozen_hashes_verified": true
+}

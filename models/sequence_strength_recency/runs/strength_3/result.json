@@ -1,0 +1,32 @@
+{
+  "branch": "strength",
+  "k": 3,
+  "fit_n": 682991,
+  "fit_seconds": 42.0715194000004,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 10,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "bd79b62dae2b752a17bbd5a5547e628baf27baea99b36284205c8d4fe700c37d",
+  "schema_sha256": "094efea612703b89d3e1fac0e315d0baa764be97145e38170c6ab40f5cf4599b",
+  "native_sha256": "7c1203f79ed966c1f98230a0e49be2bc7f036efc966a8ffe8e0fcf4428eb80e1"
+}

@@ -1,0 +1,4 @@
+{
+  "reason": "Independent scalar transition reference used float dtype on empty mask; fixed explicit bool. No production feature formula changed. All training fits=0. Ctrl-C session49141 exit1; stale lock owner29428 absent Get-Process. Old logs/source/manifest/lock retained; original budget unchanged.",
+  "successful_fits": 0
+}

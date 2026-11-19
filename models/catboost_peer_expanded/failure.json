@@ -1,0 +1,4 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\run_additions.py\", line 113, in main\n    plan=make_round(state);train(plan)\n                           ~~~~~^^^^^^\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\run_additions.py\", line 86, in train\n    if (folder_for(j)/'result.json').exists():validate(j)\n                                              ~~~~~~~~^^^\n  File \"C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\catboost_peer_expanded\\run_additions.py\", line 42, in validate\n    else:assert r['job']==job\n                ^^^^^^^^^^^^^\nAssertionError\n",
+  "successful_fits_preserved": true
+}

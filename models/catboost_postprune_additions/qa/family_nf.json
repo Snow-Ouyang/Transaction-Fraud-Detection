@@ -1,0 +1,35 @@
+{
+  "all_passed": true,
+  "family": "nf",
+  "hashes": {
+    "nf_person_cat_band_logcount7": "caccffc04a0a0a5c7ace0c0450a8eec959edda5cdf4e342b1af8a59ea37fc471",
+    "nf_person_cell_shrunk_z": "0cbe93218989a8e3b89e1c079acdcb60c2de7db72c4a1d8a1021631259814a1a",
+    "nf_person_merchant_logcount": "3c4711c8b7b93f2a64ff5667091de6d71fda604faca56d977030e2ed85eab8a1",
+    "nf_person_weekday_logcount7": "cee0db9cc827a1176008cb0181b09a22f27ee9cc4ee87f545371022b39d51d44",
+    "nf_window_30d_sum_daily_relative": "09dccaa2f1aed8ec7a954eb013d982b15ac156e3118373454eff711177c9c92e",
+    "nf_window_3d_mean_logratio": "363cb27d7cdfe68da43e61ab92a53b0612099834278545142701877445805f58",
+    "nf_window_6h_mean_logratio": "9cf975fa9d5dac852d3e5c79b0cefdaa0ff7ae70c6f0e644e7e30edec66af48b",
+    "nf_global_merchant_band_rate7_vs23": "9f36fdbc3efdf493e6844b0f63774b751ec6f24cd1f52899e7ed8dc45a488fb1",
+    "nf_last20_max_ratio": "342cbc31c31eb50332ea554b60c94dfebb81d57c339bb9b4d3a01f391aa57e0b",
+    "nf_last20_mean_logratio": "ef832d7b89fdfbd7b753ba83f43bd4a906c46f6066f14d83add509dd10ee4784"
+  },
+  "historical_NPY_exact": true,
+  "real_reference_IDs": [
+    0,
+    1,
+    11458,
+    11459,
+    16456,
+    16457,
+    205965,
+    237065,
+    583210,
+    730619,
+    1119810,
+    1402995
+  ],
+  "mature_prefix_rows": [
+    1087035,
+    1315218
+  ]
+}

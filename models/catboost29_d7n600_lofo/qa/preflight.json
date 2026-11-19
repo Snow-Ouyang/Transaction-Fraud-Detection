@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "inputs": 29,
+  "dropped_inputs": 28,
+  "configurations": 30,
+  "new_fits": 150,
+  "prior_only_fit_and_calibration": true,
+  "explicit_user_depth7_trees600": true,
+  "merchant_removed_from_every_fit": true,
+  "canonical_postcleanup_hashes_verified": true,
+  "fit_only_vocab": true,
+  "no_official_test": true
+}

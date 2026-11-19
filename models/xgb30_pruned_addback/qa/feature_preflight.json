@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "candidates": 7,
+  "reconstructed": 2,
+  "shared_existing": 5,
+  "original_NPY_hash_exact": true,
+  "peer_real_reference_points": 17,
+  "peer_prefix_rows": 5000,
+  "label_rejected": true,
+  "peer_preserves_original_rowwise_same_second_semantics": true,
+  "no_test": true
+}

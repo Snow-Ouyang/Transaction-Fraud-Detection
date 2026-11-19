@@ -1,0 +1,118 @@
+{
+  "all_passed": true,
+  "candidates": 9,
+  "new_fits": 45,
+  "fixed_removed": "amount_to_past_mean",
+  "baseline_inputs": 34,
+  "baseline_score": 260200,
+  "ranked": [
+    {
+      "removed": "weekday",
+      "loss": -215,
+      "gain": 215,
+      "score": 260415,
+      "period_gains": [
+        125,
+        65,
+        25
+      ]
+    },
+    {
+      "removed": "merchant_speed_kmh",
+      "loss": -70,
+      "gain": 70,
+      "score": 260270,
+      "period_gains": [
+        20,
+        40,
+        10
+      ]
+    },
+    {
+      "removed": "home_merchant_km",
+      "loss": 50,
+      "gain": -50,
+      "score": 260150,
+      "period_gains": [
+        0,
+        -80,
+        30
+      ]
+    },
+    {
+      "removed": "count_1h",
+      "loss": 65,
+      "gain": -65,
+      "score": 260135,
+      "period_gains": [
+        -65,
+        0,
+        0
+      ]
+    },
+    {
+      "removed": "personal_amt_z",
+      "loss": 150,
+      "gain": -150,
+      "score": 260050,
+      "period_gains": [
+        20,
+        -175,
+        5
+      ]
+    },
+    {
+      "removed": "global_state_share_1d",
+      "loss": 240,
+      "gain": -240,
+      "score": 259960,
+      "period_gains": [
+        -100,
+        -190,
+        50
+      ]
+    },
+    {
+      "removed": "gap_recent_activity_scale",
+      "loss": 285,
+      "gain": -285,
+      "score": 259915,
+      "period_gains": [
+        -205,
+        -25,
+        -55
+      ]
+    },
+    {
+      "removed": "hour_sin",
+      "loss": 300,
+      "gain": -300,
+      "score": 259900,
+      "period_gains": [
+        50,
+        -365,
+        15
+      ]
+    },
+    {
+      "removed": "logamt_vs_global_category_7d",
+      "loss": 525,
+      "gain": -525,
+      "score": 259675,
+      "period_gains": [
+        -270,
+        -260,
+        5
+      ]
+    }
+  ],
+  "best_tested_inputs": 33,
+  "best_tested_removed": [
+    "amount_to_past_mean",
+    "weekday"
+  ],
+  "best_tested_score": 260415,
+  "gain_vs_public35_local_baseline": 220,
+  "new_public_score": null,
+  "no_joint_weekday_speed_test": true
+}

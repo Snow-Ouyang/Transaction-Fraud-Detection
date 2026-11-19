@@ -1,0 +1,19 @@
+{
+  "locked_utc": "2026-10-22T04:24:28+00:00",
+  "manifest_sha256": "bffbbe3d87cec881dab8c4d6927d83da40a27eeea023b4430569de7fd5b141d0",
+  "decisions": {
+    "catboost": {
+      "mean_positive_natural_groups": [],
+      "added": [],
+      "union_run": "CBT01",
+      "new_fit": false
+    },
+    "xgboost": {
+      "mean_positive_natural_groups": [],
+      "added": [],
+      "union_run": "XGT02",
+      "new_fit": false
+    }
+  },
+  "union_jobs": []
+}

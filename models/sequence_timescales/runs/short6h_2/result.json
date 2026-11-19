@@ -1,0 +1,32 @@
+{
+  "name": "short6h",
+  "k": 2,
+  "fit_n": 424556,
+  "fit_seconds": 25.160830399999895,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "59749b5eefffeae1e8595ee4a5255eba0892a713c7f232f88345298dcb2d798e",
+  "schema_sha256": "6d779a766c4becebcd19674dc15349004d454ff2f99688a51e00cc655a971853",
+  "native_sha256": "ea01e3018860e37ceac2a98c60143bfd3900e933e5a94821e76f612bd40ca17c"
+}

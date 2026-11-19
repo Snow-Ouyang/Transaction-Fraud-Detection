@@ -1,0 +1,140 @@
+{
+  "all_passed": true,
+  "candidates": 35,
+  "new_fits": 165,
+  "reused_candidate_fits": 10,
+  "baseline_local_score": 260195,
+  "sort": "ascending baseline-minus-drop score",
+  "only_delete_improves": [
+    {
+      "feature": "amount_to_past_mean",
+      "loss": -5
+    }
+  ],
+  "lowest_losses": [
+    {
+      "rank": 1,
+      "feature": "amount_to_past_mean",
+      "loss": -5,
+      "score": 260200,
+      "outer_losses": [
+        -20,
+        25,
+        -10
+      ]
+    },
+    {
+      "rank": 2,
+      "feature": "hour_sin",
+      "loss": 75,
+      "score": 260120,
+      "outer_losses": [
+        100,
+        -15,
+        -10
+      ]
+    },
+    {
+      "rank": 3,
+      "feature": "gap_recent_activity_scale",
+      "loss": 90,
+      "score": 260105,
+      "outer_losses": [
+        -15,
+        125,
+        -20
+      ]
+    },
+    {
+      "rank": 4,
+      "feature": "global_state_share_1d",
+      "loss": 105,
+      "score": 260090,
+      "outer_losses": [
+        20,
+        95,
+        -10
+      ]
+    },
+    {
+      "rank": 5,
+      "feature": "weekday",
+      "loss": 120,
+      "score": 260075,
+      "outer_losses": [
+        20,
+        130,
+        -30
+      ]
+    },
+    {
+      "rank": 6,
+      "feature": "merchant_speed_kmh",
+      "loss": 135,
+      "score": 260060,
+      "outer_losses": [
+        195,
+        -35,
+        -25
+      ]
+    },
+    {
+      "rank": 7,
+      "feature": "personal_amt_z",
+      "loss": 165,
+      "score": 260030,
+      "outer_losses": [
+        85,
+        120,
+        -40
+      ]
+    },
+    {
+      "rank": 8,
+      "feature": "logamt_vs_global_category_7d",
+      "loss": 185,
+      "score": 260010,
+      "outer_losses": [
+        -15,
+        260,
+        -60
+      ]
+    },
+    {
+      "rank": 9,
+      "feature": "count_1h",
+      "loss": 215,
+      "score": 259980,
+      "outer_losses": [
+        200,
+        15,
+        0
+      ]
+    },
+    {
+      "rank": 10,
+      "feature": "home_merchant_km",
+      "loss": 265,
+      "score": 259930,
+      "outer_losses": [
+        280,
+        -15,
+        0
+      ]
+    }
+  ],
+  "focus_two": [
+    {
+      "rank": 22,
+      "feature": "nf_seq_previous_amount_z",
+      "loss": 435
+    },
+    {
+      "rank": 24,
+      "feature": "nf_last5_mean_regime",
+      "loss": 505
+    }
+  ],
+  "public_champion_unchanged": 150005,
+  "new_public_score": null
+}

@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "forward",
+    "k": 1,
+    "category": "grocery_pos",
+    "category_index": 4,
+    "n0": 19041,
+    "n1": 408,
+    "target_n": 112476,
+    "expert": true,
+    "alpha": 0.8031496062992126,
+    "run_id": "forward_1_cat04"
+  },
+  "fit_n": 19449,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 1.5978472999995574,
+  "fit_ID_sha256": "88acf74c287255a84daffb6c37bc8b9a550de5beba9d5e1f3e7b3c8770812eb2",
+  "score_sha256": "f0b6a966151ab8df02c2cddbc7a60fd140a222841f36d1b94d7056e9125add36",
+  "schema_sha256": "2b9c6ebf633f0152ad0cf2bc32e3fa8fa046cbf78a26d27785d2e1a4b4d98147",
+  "native_sha256": "625045f5620d8bc20b95bbe4f065ba338417d09aac7edde5e4b0bc8746d9a4b0"
+}

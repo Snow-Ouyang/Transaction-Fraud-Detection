@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "FP": 239,
+    "FN": 10
+  },
+  "by_category": {
+    "FN": {
+      "health_fitness": 3,
+      "home": 3,
+      "personal_care": 3,
+      "shopping_pos": 1
+    },
+    "FP": {
+      "food_dining": 52,
+      "health_fitness": 46,
+      "entertainment": 41,
+      "home": 33,
+      "shopping_pos": 23,
+      "kids_pets": 23,
+      "personal_care": 16,
+      "travel": 5
+    }
+  },
+  "by_state": {
+    "FN": {
+      "SD": 2,
+      "CO": 2,
+      "LA": 1,
+      "MT": 1,
+      "CA": 1,
+      "AR": 1,
+      "TX": 1,
+      "WA": 1
+    },
+    "FP": {
+      "TX": 30,
+      "CA": 26,
+      "IL": 19,
+      "NY": 18,
+      "AZ": 15,
+      "FL": 10,
+      "IA": 8,
+      "KY": 7
+    }
+  }
+}

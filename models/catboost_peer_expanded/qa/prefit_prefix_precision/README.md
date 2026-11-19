@@ -1,0 +1,1 @@
+Before any fit: original numpy vectorized geographic arithmetic differs 2.84e-14 for different vector lengths. Prefix comparison now absolute1e-12,zero relative; all full-column historical NPY hashes remain exact mandatory. No model fit repeated. Original failure and source preserved.

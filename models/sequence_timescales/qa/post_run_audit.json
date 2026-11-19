@@ -1,0 +1,18 @@
+{
+  "all_passed": true,
+  "new_fit_audits": 30,
+  "fit_only_vocabularies": 60,
+  "metric_sets": 28,
+  "independent_threshold_curves": 28,
+  "paired_cost_sets": 7,
+  "source_hashes": true,
+  "first_stage_frozen": true,
+  "baseline_exact": true,
+  "feature_history_records": 60,
+  "synthetic_boundary_rows": 56,
+  "winner": "baseline",
+  "gain": 0,
+  "source_sha256": "c498a9d4b051af6d0bed711e47c8f0cee1b8a3d8fe64ac2f09bd0d45182db344",
+  "report_sha256": "a923e9dde7a788459e4aa0945d1bc9b6595a0ce0e83c44089b5f89cc90e91264",
+  "lock_released": true
+}

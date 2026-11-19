@@ -1,0 +1,321 @@
+{
+  "pooled": {
+    "base": {
+      "score": 527190,
+      "fn": 10,
+      "fp": 192,
+      "saved_fn": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "new_fn": 0,
+      "delta": 0
+    },
+    "add": {
+      "score": 528350,
+      "fn": 1,
+      "fp": 230,
+      "saved_fn": 9,
+      "added_fp": 38,
+      "removed_fp": 0,
+      "new_fn": 0,
+      "delta": 1160
+    },
+    "drop": {
+      "score": 527280,
+      "fn": 11,
+      "fp": 144,
+      "saved_fn": 0,
+      "added_fp": 0,
+      "removed_fp": 48,
+      "new_fn": 1,
+      "delta": 90
+    },
+    "both": {
+      "score": 528440,
+      "fn": 2,
+      "fp": 182,
+      "saved_fn": 9,
+      "added_fp": 38,
+      "removed_fp": 48,
+      "new_fn": 1,
+      "delta": 1250
+    }
+  },
+  "quarters": {
+    "2024Q1": {
+      "base": {
+        "score": 81275,
+        "fn": 4,
+        "fp": 15,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "add": {
+        "score": 81860,
+        "fn": 0,
+        "fp": 18,
+        "saved_fn": 4,
+        "added_fp": 3,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 585
+      },
+      "drop": {
+        "score": 81305,
+        "fn": 4,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 6,
+        "new_fn": 0,
+        "delta": 30
+      },
+      "both": {
+        "score": 81890,
+        "fn": 0,
+        "fp": 12,
+        "saved_fn": 4,
+        "added_fp": 3,
+        "removed_fp": 6,
+        "new_fn": 0,
+        "delta": 615
+      }
+    },
+    "2024Q2": {
+      "base": {
+        "score": 89735,
+        "fn": 1,
+        "fp": 83,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "add": {
+        "score": 89660,
+        "fn": 1,
+        "fp": 98,
+        "saved_fn": 0,
+        "added_fp": 15,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": -75
+      },
+      "drop": {
+        "score": 89670,
+        "fn": 2,
+        "fp": 66,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 17,
+        "new_fn": 1,
+        "delta": -65
+      },
+      "both": {
+        "score": 89595,
+        "fn": 2,
+        "fp": 81,
+        "saved_fn": 0,
+        "added_fp": 15,
+        "removed_fp": 17,
+        "new_fn": 1,
+        "delta": -140
+      }
+    },
+    "2024Q3": {
+      "base": {
+        "score": 93470,
+        "fn": 2,
+        "fp": 36,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "add": {
+        "score": 93735,
+        "fn": 0,
+        "fp": 43,
+        "saved_fn": 2,
+        "added_fp": 7,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 265
+      },
+      "drop": {
+        "score": 93535,
+        "fn": 2,
+        "fp": 23,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 13,
+        "new_fn": 0,
+        "delta": 65
+      },
+      "both": {
+        "score": 93800,
+        "fn": 0,
+        "fp": 30,
+        "saved_fn": 2,
+        "added_fp": 7,
+        "removed_fp": 13,
+        "new_fn": 0,
+        "delta": 330
+      }
+    },
+    "2024Q4": {
+      "base": {
+        "score": 94560,
+        "fn": 1,
+        "fp": 28,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "add": {
+        "score": 94695,
+        "fn": 0,
+        "fp": 31,
+        "saved_fn": 1,
+        "added_fp": 3,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 135
+      },
+      "drop": {
+        "score": 94600,
+        "fn": 1,
+        "fp": 20,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 8,
+        "new_fn": 0,
+        "delta": 40
+      },
+      "both": {
+        "score": 94735,
+        "fn": 0,
+        "fp": 23,
+        "saved_fn": 1,
+        "added_fp": 3,
+        "removed_fp": 8,
+        "new_fn": 0,
+        "delta": 175
+      }
+    },
+    "2025Q1": {
+      "base": {
+        "score": 90185,
+        "fn": 2,
+        "fp": 23,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "add": {
+        "score": 90445,
+        "fn": 0,
+        "fp": 31,
+        "saved_fn": 2,
+        "added_fp": 8,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 260
+      },
+      "drop": {
+        "score": 90205,
+        "fn": 2,
+        "fp": 19,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 4,
+        "new_fn": 0,
+        "delta": 20
+      },
+      "both": {
+        "score": 90465,
+        "fn": 0,
+        "fp": 27,
+        "saved_fn": 2,
+        "added_fp": 8,
+        "removed_fp": 4,
+        "new_fn": 0,
+        "delta": 280
+      }
+    },
+    "2025Q2": {
+      "base": {
+        "score": 77965,
+        "fn": 0,
+        "fp": 7,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "add": {
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 2,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": -10
+      },
+      "drop": {
+        "score": 77965,
+        "fn": 0,
+        "fp": 7,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0
+      },
+      "both": {
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 2,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": -10
+      }
+    }
+  },
+  "selected": "both",
+  "historical_scan_score": 527390,
+  "historical_scan_threshold": 0.005016371409597238,
+  "recorded_scan_score": 528010,
+  "test_baseline_disagreement": 80,
+  "test_changes": {
+    "base": {
+      "add": 0,
+      "drop": 0
+    },
+    "add": {
+      "add": 19,
+      "drop": 0
+    },
+    "drop": {
+      "add": 0,
+      "drop": 36
+    },
+    "both": {
+      "add": 19,
+      "drop": 36
+    }
+  }
+}

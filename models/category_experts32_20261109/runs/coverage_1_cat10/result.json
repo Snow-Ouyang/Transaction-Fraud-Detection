@@ -1,0 +1,43 @@
+{
+  "job": {
+    "scope": "coverage",
+    "k": 1,
+    "category": "personal_care",
+    "category_index": 10,
+    "n0": 57204,
+    "n1": 158,
+    "target_n": 38970,
+    "expert": true,
+    "alpha": 0.6124031007751938,
+    "run_id": "coverage_1_cat10"
+  },
+  "fit_n": 57362,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "fit_seconds": 3.1894365999978618,
+  "fit_ID_sha256": "042e8309ea010b073f030ab5d0fdd1d9f5dac5b4686b5224ac1b13e95c0d839a",
+  "score_sha256": "0be220604b1d2e49dd820100365c2ef04efb48ef3086a8168053bfd7736980f6",
+  "schema_sha256": "bc3535d7fa13d99a637b18c4791431dc17aee058f8480a93bee9d8bee541c1a0",
+  "native_sha256": "892efefd6e293f7230b5656db7b73f1884b3d2a9c806a4c76d533a12c3324076"
+}

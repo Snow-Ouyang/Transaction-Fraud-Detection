@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h",
+    "category_mean_to_recent_mean"
+  ],
+  "baseline_inputs": 31,
+  "baseline_score_exact": 260410,
+  "candidates": [
+    "personal_amt_z",
+    "hour_activity_acceleration",
+    "gap_recent_activity_scale",
+    "hour_cos",
+    "past_mean_amt",
+    "personal_sum_24h",
+    "hour_sin",
+    "gap_seconds",
+    "merchant"
+  ],
+  "candidate_inputs": 30,
+  "new_fits": 45,
+  "baseline5_fits_reused": true,
+  "no_other_variables_tested": true,
+  "no_official_test": true
+}

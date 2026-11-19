@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 7407,
+    "k": 3,
+    "sequence_gain_l10": 40,
+    "sequence_gain_l5": 280,
+    "full_pipeline_gain": 180,
+    "interaction": 240
+  },
+  {
+    "seed": 7407,
+    "k": 4,
+    "sequence_gain_l10": 230,
+    "sequence_gain_l5": 765,
+    "full_pipeline_gain": 140,
+    "interaction": 535
+  },
+  {
+    "seed": 7407,
+    "k": 5,
+    "sequence_gain_l10": 95,
+    "sequence_gain_l5": 170,
+    "full_pipeline_gain": 155,
+    "interaction": 75
+  },
+  {
+    "seed": 7408,
+    "k": 3,
+    "sequence_gain_l10": 240,
+    "sequence_gain_l5": 360,
+    "full_pipeline_gain": 295,
+    "interaction": 120
+  },
+  {
+    "seed": 7408,
+    "k": 4,
+    "sequence_gain_l10": 230,
+    "sequence_gain_l5": 345,
+    "full_pipeline_gain": 275,
+    "interaction": 115
+  },
+  {
+    "seed": 7408,
+    "k": 5,
+    "sequence_gain_l10": 100,
+    "sequence_gain_l5": 380,
+    "full_pipeline_gain": 245,
+    "interaction": 280
+  }
+]

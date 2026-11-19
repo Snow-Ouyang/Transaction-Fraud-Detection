@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 35,
+  "candidates": 7,
+  "baseline_exact": true,
+  "all_probability_ID_schema_native_source_hashes": true,
+  "prior_only_thresholds": true,
+  "no_test": true
+}

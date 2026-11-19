@@ -1,0 +1,16 @@
+{
+  "workers": 6,
+  "started_utc": "2026-10-25T06:15:22Z",
+  "threads": 4,
+  "no_kaggle_or_push": true,
+  "hard_budget_utc": "2026-10-25T15:15:22Z",
+  "dispatch_deadline_utc": "2026-10-25T14:43:22Z",
+  "no_native_weights": true,
+  "authorization": "User authorizes8-9h autonomous XGBoost feature design, single-add positive-only sequential selection, additional batch when first completes, and proactive monitoring",
+  "batch2_declared": 47,
+  "max_hours": 9,
+  "initial_inputs": 32,
+  "batch1_declared": 147,
+  "initial_score": 255625,
+  "target_hours": 8.5
+}

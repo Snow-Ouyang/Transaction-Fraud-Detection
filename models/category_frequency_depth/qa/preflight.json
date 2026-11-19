@@ -1,0 +1,8 @@
+{
+  "all_passed": true,
+  "grid_cells": 8,
+  "new_configurations": 7,
+  "new_fits": 21,
+  "workers": 6,
+  "checks": "Complete factorial with exactly one reused baseline; ordered40 baseline columns preserved; exact20 frequency columns; category enabled as categorical only where specified; all native params except depth unchanged; cache/source hashes frozen. No fits during preflight."
+}

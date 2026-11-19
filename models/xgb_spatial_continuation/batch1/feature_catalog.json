@@ -1,0 +1,547 @@
+{
+  "declared": [
+    {
+      "name": "sp_all20_log_nearest_km",
+      "group": "all20",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_all20_kernel20",
+      "group": "all20",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_all20_within50_fraction",
+      "group": "all20",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_all20_recency_weighted_kernel50",
+      "group": "all20",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_all100_log_nearest_km",
+      "group": "all100",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_all100_kernel20",
+      "group": "all100",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_all100_within50_fraction",
+      "group": "all100",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_all100_recency_weighted_kernel50",
+      "group": "all100",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_all100_7d_log_nearest_km",
+      "group": "all100_7d",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_all100_7d_kernel20",
+      "group": "all100_7d",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_all100_7d_within50_fraction",
+      "group": "all100_7d",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_all100_7d_recency_weighted_kernel50",
+      "group": "all100_7d",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_all100_30d_log_nearest_km",
+      "group": "all100_30d",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_all100_30d_kernel20",
+      "group": "all100_30d",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_all100_30d_within50_fraction",
+      "group": "all100_30d",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_all100_30d_recency_weighted_kernel50",
+      "group": "all100_30d",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_category100_log_nearest_km",
+      "group": "category100",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_category100_kernel20",
+      "group": "category100",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_category100_within50_fraction",
+      "group": "category100",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_category100_recency_weighted_kernel50",
+      "group": "category100",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_category100_30d_log_nearest_km",
+      "group": "category100_30d",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_category100_30d_kernel20",
+      "group": "category100_30d",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_category100_30d_within50_fraction",
+      "group": "category100_30d",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_category100_30d_recency_weighted_kernel50",
+      "group": "category100_30d",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_merchant100_log_nearest_km",
+      "group": "merchant100",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_merchant100_kernel20",
+      "group": "merchant100",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_merchant100_within50_fraction",
+      "group": "merchant100",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_merchant100_recency_weighted_kernel50",
+      "group": "merchant100",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_merchant100_30d_log_nearest_km",
+      "group": "merchant100_30d",
+      "op": "log_nearest_km"
+    },
+    {
+      "name": "sp_merchant100_30d_kernel20",
+      "group": "merchant100_30d",
+      "op": "kernel20"
+    },
+    {
+      "name": "sp_merchant100_30d_within50_fraction",
+      "group": "merchant100_30d",
+      "op": "within50_fraction"
+    },
+    {
+      "name": "sp_merchant100_30d_recency_weighted_kernel50",
+      "group": "merchant100_30d",
+      "op": "recency_weighted_kernel50"
+    },
+    {
+      "name": "sp_category_nearest_minus_all",
+      "group": "contrast",
+      "op": "category_nearest_minus_all"
+    },
+    {
+      "name": "sp_merchant_nearest_minus_all",
+      "group": "contrast",
+      "op": "merchant_nearest_minus_all"
+    },
+    {
+      "name": "sp_category_kernel_minus_all",
+      "group": "contrast",
+      "op": "category_kernel_minus_all"
+    },
+    {
+      "name": "sp_nearest_to_mean_logratio",
+      "group": "contrast",
+      "op": "nearest_to_mean_logratio"
+    }
+  ],
+  "retained": [
+    {
+      "name": "sp_all20_log_nearest_km",
+      "group": "all20",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all20_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all20_kernel20",
+      "group": "all20",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all20_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all20_within50_fraction",
+      "group": "all20",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all20_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all20_recency_weighted_kernel50",
+      "group": "all20",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all20_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_log_nearest_km",
+      "group": "all100",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_kernel20",
+      "group": "all100",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_within50_fraction",
+      "group": "all100",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_recency_weighted_kernel50",
+      "group": "all100",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_7d_log_nearest_km",
+      "group": "all100_7d",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_7d_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006076995230207357
+    },
+    {
+      "name": "sp_all100_7d_kernel20",
+      "group": "all100_7d",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_7d_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006076995230207357
+    },
+    {
+      "name": "sp_all100_7d_within50_fraction",
+      "group": "all100_7d",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_7d_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006076995230207357
+    },
+    {
+      "name": "sp_all100_7d_recency_weighted_kernel50",
+      "group": "all100_7d",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_7d_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.006076995230207357
+    },
+    {
+      "name": "sp_all100_30d_log_nearest_km",
+      "group": "all100_30d",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_30d_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_30d_kernel20",
+      "group": "all100_30d",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_30d_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_30d_within50_fraction",
+      "group": "all100_30d",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_30d_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_all100_30d_recency_weighted_kernel50",
+      "group": "all100_30d",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_all100_30d_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    },
+    {
+      "name": "sp_category100_log_nearest_km",
+      "group": "category100",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012729188108875578
+    },
+    {
+      "name": "sp_category100_kernel20",
+      "group": "category100",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012729188108875578
+    },
+    {
+      "name": "sp_category100_within50_fraction",
+      "group": "category100",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012729188108875578
+    },
+    {
+      "name": "sp_category100_recency_weighted_kernel50",
+      "group": "category100",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012729188108875578
+    },
+    {
+      "name": "sp_category100_30d_log_nearest_km",
+      "group": "category100_30d",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_30d_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012960835241155357
+    },
+    {
+      "name": "sp_category100_30d_kernel20",
+      "group": "category100_30d",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_30d_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012960835241155357
+    },
+    {
+      "name": "sp_category100_30d_within50_fraction",
+      "group": "category100_30d",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_30d_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012960835241155357
+    },
+    {
+      "name": "sp_category100_30d_recency_weighted_kernel50",
+      "group": "category100_30d",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category100_30d_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.012960835241155357
+    },
+    {
+      "name": "sp_merchant100_log_nearest_km",
+      "group": "merchant100",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.3922455944279242
+    },
+    {
+      "name": "sp_merchant100_kernel20",
+      "group": "merchant100",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.3922455944279242
+    },
+    {
+      "name": "sp_merchant100_within50_fraction",
+      "group": "merchant100",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.3922455944279242
+    },
+    {
+      "name": "sp_merchant100_recency_weighted_kernel50",
+      "group": "merchant100",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.3922455944279242
+    },
+    {
+      "name": "sp_merchant100_30d_log_nearest_km",
+      "group": "merchant100_30d",
+      "op": "log_nearest_km",
+      "definition": "log1p nearest distance to selected strictly prior locations;all groups require3 rows,category/merchant require1.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_30d_log_nearest_km.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.4087459978503146
+    },
+    {
+      "name": "sp_merchant100_30d_kernel20",
+      "group": "merchant100_30d",
+      "op": "kernel20",
+      "definition": "Mean exp(-distance_km^2/(2*20^2)) to selected prior locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_30d_kernel20.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.4087459978503146
+    },
+    {
+      "name": "sp_merchant100_30d_within50_fraction",
+      "group": "merchant100_30d",
+      "op": "within50_fraction",
+      "definition": "Fraction of selected earlier locations within50km of current merchant location.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_30d_within50_fraction.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.4087459978503146
+    },
+    {
+      "name": "sp_merchant100_30d_recency_weighted_kernel50",
+      "group": "merchant100_30d",
+      "op": "recency_weighted_kernel50",
+      "definition": "Mean exp(-distance_km/50) weighted by exp(-age/7days) over selected earlier locations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant100_30d_recency_weighted_kernel50.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.4087459978503146
+    },
+    {
+      "name": "sp_category_nearest_minus_all",
+      "group": "contrast",
+      "op": "category_nearest_minus_all",
+      "definition": "lognearest among current-category prior locations minus all100 lognearest.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category_nearest_minus_all.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.014195336266104822
+    },
+    {
+      "name": "sp_merchant_nearest_minus_all",
+      "group": "contrast",
+      "op": "merchant_nearest_minus_all",
+      "definition": "lognearest among current-merchant prior locations minus all100 lognearest.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_merchant_nearest_minus_all.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.3922969131772293
+    },
+    {
+      "name": "sp_category_kernel_minus_all",
+      "group": "contrast",
+      "op": "category_kernel_minus_all",
+      "definition": "Current-category spatial kernel20 minus unconditional all100 kernel20.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_category_kernel_minus_all.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.014195336266104822
+    },
+    {
+      "name": "sp_nearest_to_mean_logratio",
+      "group": "contrast",
+      "op": "nearest_to_mean_logratio",
+      "definition": "log((nearest all100 km+.1)/(mean all100 km+.1));captures multimodal familiarity.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_spatial_continuation\\batch1\\columns\\sp_nearest_to_mean_logratio.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.002349971061927475
+    }
+  ],
+  "excluded": []
+}

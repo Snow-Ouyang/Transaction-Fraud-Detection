@@ -1,0 +1,637 @@
+{
+  "declared": [
+    {
+      "name": "tc1_transition1_surprise7",
+      "context": "transition1",
+      "op": "surprise7"
+    },
+    {
+      "name": "tc1_transition1_surprise30",
+      "context": "transition1",
+      "op": "surprise30"
+    },
+    {
+      "name": "tc1_transition1_lift7",
+      "context": "transition1",
+      "op": "lift7"
+    },
+    {
+      "name": "tc1_transition1_lift30",
+      "context": "transition1",
+      "op": "lift30"
+    },
+    {
+      "name": "tc1_transition1_odds_drift7_30",
+      "context": "transition1",
+      "op": "odds_drift7_30"
+    },
+    {
+      "name": "tc1_transition1_log_support30",
+      "context": "transition1",
+      "op": "log_support30"
+    },
+    {
+      "name": "tc1_transition1_recency_relative",
+      "context": "transition1",
+      "op": "recency_relative"
+    },
+    {
+      "name": "tc1_transition2_surprise7",
+      "context": "transition2",
+      "op": "surprise7"
+    },
+    {
+      "name": "tc1_transition2_surprise30",
+      "context": "transition2",
+      "op": "surprise30"
+    },
+    {
+      "name": "tc1_transition2_lift7",
+      "context": "transition2",
+      "op": "lift7"
+    },
+    {
+      "name": "tc1_transition2_lift30",
+      "context": "transition2",
+      "op": "lift30"
+    },
+    {
+      "name": "tc1_transition2_odds_drift7_30",
+      "context": "transition2",
+      "op": "odds_drift7_30"
+    },
+    {
+      "name": "tc1_transition2_log_support30",
+      "context": "transition2",
+      "op": "log_support30"
+    },
+    {
+      "name": "tc1_transition2_recency_relative",
+      "context": "transition2",
+      "op": "recency_relative"
+    },
+    {
+      "name": "tc1_transition_band_surprise7",
+      "context": "transition_band",
+      "op": "surprise7"
+    },
+    {
+      "name": "tc1_transition_band_surprise30",
+      "context": "transition_band",
+      "op": "surprise30"
+    },
+    {
+      "name": "tc1_transition_band_lift7",
+      "context": "transition_band",
+      "op": "lift7"
+    },
+    {
+      "name": "tc1_transition_band_lift30",
+      "context": "transition_band",
+      "op": "lift30"
+    },
+    {
+      "name": "tc1_transition_band_odds_drift7_30",
+      "context": "transition_band",
+      "op": "odds_drift7_30"
+    },
+    {
+      "name": "tc1_transition_band_log_support30",
+      "context": "transition_band",
+      "op": "log_support30"
+    },
+    {
+      "name": "tc1_transition_band_recency_relative",
+      "context": "transition_band",
+      "op": "recency_relative"
+    },
+    {
+      "name": "tc1_transition_gap_surprise7",
+      "context": "transition_gap",
+      "op": "surprise7"
+    },
+    {
+      "name": "tc1_transition_gap_surprise30",
+      "context": "transition_gap",
+      "op": "surprise30"
+    },
+    {
+      "name": "tc1_transition_gap_lift7",
+      "context": "transition_gap",
+      "op": "lift7"
+    },
+    {
+      "name": "tc1_transition_gap_lift30",
+      "context": "transition_gap",
+      "op": "lift30"
+    },
+    {
+      "name": "tc1_transition_gap_odds_drift7_30",
+      "context": "transition_gap",
+      "op": "odds_drift7_30"
+    },
+    {
+      "name": "tc1_transition_gap_log_support30",
+      "context": "transition_gap",
+      "op": "log_support30"
+    },
+    {
+      "name": "tc1_transition_gap_recency_relative",
+      "context": "transition_gap",
+      "op": "recency_relative"
+    },
+    {
+      "name": "tc1_transition_amount_direction_surprise7",
+      "context": "transition_amount_direction",
+      "op": "surprise7"
+    },
+    {
+      "name": "tc1_transition_amount_direction_surprise30",
+      "context": "transition_amount_direction",
+      "op": "surprise30"
+    },
+    {
+      "name": "tc1_transition_amount_direction_lift7",
+      "context": "transition_amount_direction",
+      "op": "lift7"
+    },
+    {
+      "name": "tc1_transition_amount_direction_lift30",
+      "context": "transition_amount_direction",
+      "op": "lift30"
+    },
+    {
+      "name": "tc1_transition_amount_direction_odds_drift7_30",
+      "context": "transition_amount_direction",
+      "op": "odds_drift7_30"
+    },
+    {
+      "name": "tc1_transition_amount_direction_log_support30",
+      "context": "transition_amount_direction",
+      "op": "log_support30"
+    },
+    {
+      "name": "tc1_transition_amount_direction_recency_relative",
+      "context": "transition_amount_direction",
+      "op": "recency_relative"
+    },
+    {
+      "name": "tc1_previous_merchant_surprise7",
+      "context": "previous_merchant",
+      "op": "surprise7"
+    },
+    {
+      "name": "tc1_previous_merchant_surprise30",
+      "context": "previous_merchant",
+      "op": "surprise30"
+    },
+    {
+      "name": "tc1_previous_merchant_lift7",
+      "context": "previous_merchant",
+      "op": "lift7"
+    },
+    {
+      "name": "tc1_previous_merchant_lift30",
+      "context": "previous_merchant",
+      "op": "lift30"
+    },
+    {
+      "name": "tc1_previous_merchant_odds_drift7_30",
+      "context": "previous_merchant",
+      "op": "odds_drift7_30"
+    },
+    {
+      "name": "tc1_previous_merchant_log_support30",
+      "context": "previous_merchant",
+      "op": "log_support30"
+    },
+    {
+      "name": "tc1_previous_merchant_recency_relative",
+      "context": "previous_merchant",
+      "op": "recency_relative"
+    }
+  ],
+  "retained": [
+    {
+      "name": "tc1_transition1_surprise7",
+      "context": "transition1",
+      "op": "surprise7",
+      "definition": "-log conditional current-category probability over strict past7d,5 personal category-prior pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition1_surprise7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition1_surprise30",
+      "context": "transition1",
+      "op": "surprise30",
+      "definition": "As surprise7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition1_surprise30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition1_lift7",
+      "context": "transition1",
+      "op": "lift7",
+      "definition": "log(smoothed conditional category probability7d / smoothed personal category probability30d).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition1_lift7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition1_lift30",
+      "context": "transition1",
+      "op": "lift30",
+      "definition": "As lift7 but conditional past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition1_lift30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition1_odds_drift7_30",
+      "context": "transition1",
+      "op": "odds_drift7_30",
+      "definition": "Conditional category log-odds7d minus log-odds30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition1_odds_drift7_30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition1_log_support30",
+      "context": "transition1",
+      "op": "log_support30",
+      "definition": "log1p past30d count of current category in this origin/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition1_log_support30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition1_recency_relative",
+      "context": "transition1",
+      "op": "recency_relative",
+      "definition": "log1p seconds since same conditional pair minus log1p seconds since customer previous distinct second.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition1_recency_relative.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.02663086708729034
+    },
+    {
+      "name": "tc1_transition2_surprise7",
+      "context": "transition2",
+      "op": "surprise7",
+      "definition": "-log conditional current-category probability over strict past7d,5 personal category-prior pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition2_surprise7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition2_surprise30",
+      "context": "transition2",
+      "op": "surprise30",
+      "definition": "As surprise7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition2_surprise30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition2_lift7",
+      "context": "transition2",
+      "op": "lift7",
+      "definition": "log(smoothed conditional category probability7d / smoothed personal category probability30d).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition2_lift7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition2_lift30",
+      "context": "transition2",
+      "op": "lift30",
+      "definition": "As lift7 but conditional past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition2_lift30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition2_odds_drift7_30",
+      "context": "transition2",
+      "op": "odds_drift7_30",
+      "definition": "Conditional category log-odds7d minus log-odds30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition2_odds_drift7_30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition2_log_support30",
+      "context": "transition2",
+      "op": "log_support30",
+      "definition": "log1p past30d count of current category in this origin/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition2_log_support30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition2_recency_relative",
+      "context": "transition2",
+      "op": "recency_relative",
+      "definition": "log1p seconds since same conditional pair minus log1p seconds since customer previous distinct second.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition2_recency_relative.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.04210418276317252
+    },
+    {
+      "name": "tc1_transition_band_surprise7",
+      "context": "transition_band",
+      "op": "surprise7",
+      "definition": "-log conditional current-category probability over strict past7d,5 personal category-prior pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_band_surprise7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_band_surprise30",
+      "context": "transition_band",
+      "op": "surprise30",
+      "definition": "As surprise7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_band_surprise30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_band_lift7",
+      "context": "transition_band",
+      "op": "lift7",
+      "definition": "log(smoothed conditional category probability7d / smoothed personal category probability30d).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_band_lift7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_band_lift30",
+      "context": "transition_band",
+      "op": "lift30",
+      "definition": "As lift7 but conditional past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_band_lift30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_band_odds_drift7_30",
+      "context": "transition_band",
+      "op": "odds_drift7_30",
+      "definition": "Conditional category log-odds7d minus log-odds30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_band_odds_drift7_30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_band_log_support30",
+      "context": "transition_band",
+      "op": "log_support30",
+      "definition": "log1p past30d count of current category in this origin/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_band_log_support30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_band_recency_relative",
+      "context": "transition_band",
+      "op": "recency_relative",
+      "definition": "log1p seconds since same conditional pair minus log1p seconds since customer previous distinct second.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_band_recency_relative.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.04092598981037722
+    },
+    {
+      "name": "tc1_transition_gap_surprise7",
+      "context": "transition_gap",
+      "op": "surprise7",
+      "definition": "-log conditional current-category probability over strict past7d,5 personal category-prior pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_gap_surprise7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_gap_surprise30",
+      "context": "transition_gap",
+      "op": "surprise30",
+      "definition": "As surprise7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_gap_surprise30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_gap_lift7",
+      "context": "transition_gap",
+      "op": "lift7",
+      "definition": "log(smoothed conditional category probability7d / smoothed personal category probability30d).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_gap_lift7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_gap_lift30",
+      "context": "transition_gap",
+      "op": "lift30",
+      "definition": "As lift7 but conditional past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_gap_lift30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_gap_odds_drift7_30",
+      "context": "transition_gap",
+      "op": "odds_drift7_30",
+      "definition": "Conditional category log-odds7d minus log-odds30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_gap_odds_drift7_30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_gap_log_support30",
+      "context": "transition_gap",
+      "op": "log_support30",
+      "definition": "log1p past30d count of current category in this origin/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_gap_log_support30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_gap_recency_relative",
+      "context": "transition_gap",
+      "op": "recency_relative",
+      "definition": "log1p seconds since same conditional pair minus log1p seconds since customer previous distinct second.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_gap_recency_relative.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.06486761188200109
+    },
+    {
+      "name": "tc1_transition_amount_direction_surprise7",
+      "context": "transition_amount_direction",
+      "op": "surprise7",
+      "definition": "-log conditional current-category probability over strict past7d,5 personal category-prior pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_amount_direction_surprise7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_amount_direction_surprise30",
+      "context": "transition_amount_direction",
+      "op": "surprise30",
+      "definition": "As surprise7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_amount_direction_surprise30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_amount_direction_lift7",
+      "context": "transition_amount_direction",
+      "op": "lift7",
+      "definition": "log(smoothed conditional category probability7d / smoothed personal category probability30d).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_amount_direction_lift7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_amount_direction_lift30",
+      "context": "transition_amount_direction",
+      "op": "lift30",
+      "definition": "As lift7 but conditional past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_amount_direction_lift30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_amount_direction_odds_drift7_30",
+      "context": "transition_amount_direction",
+      "op": "odds_drift7_30",
+      "definition": "Conditional category log-odds7d minus log-odds30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_amount_direction_odds_drift7_30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_amount_direction_log_support30",
+      "context": "transition_amount_direction",
+      "op": "log_support30",
+      "definition": "log1p past30d count of current category in this origin/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_amount_direction_log_support30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_transition_amount_direction_recency_relative",
+      "context": "transition_amount_direction",
+      "op": "recency_relative",
+      "definition": "log1p seconds since same conditional pair minus log1p seconds since customer previous distinct second.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_transition_amount_direction_recency_relative.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0388839312442801
+    },
+    {
+      "name": "tc1_previous_merchant_surprise7",
+      "context": "previous_merchant",
+      "op": "surprise7",
+      "definition": "-log conditional current-category probability over strict past7d,5 personal category-prior pseudo-observations.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_previous_merchant_surprise7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_previous_merchant_surprise30",
+      "context": "previous_merchant",
+      "op": "surprise30",
+      "definition": "As surprise7 but past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_previous_merchant_surprise30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_previous_merchant_lift7",
+      "context": "previous_merchant",
+      "op": "lift7",
+      "definition": "log(smoothed conditional category probability7d / smoothed personal category probability30d).",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_previous_merchant_lift7.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_previous_merchant_lift30",
+      "context": "previous_merchant",
+      "op": "lift30",
+      "definition": "As lift7 but conditional past30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_previous_merchant_lift30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_previous_merchant_odds_drift7_30",
+      "context": "previous_merchant",
+      "op": "odds_drift7_30",
+      "definition": "Conditional category log-odds7d minus log-odds30d.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_previous_merchant_odds_drift7_30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_previous_merchant_log_support30",
+      "context": "previous_merchant",
+      "op": "log_support30",
+      "definition": "log1p past30d count of current category in this origin/context.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_previous_merchant_log_support30.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "tc1_previous_merchant_recency_relative",
+      "context": "previous_merchant",
+      "op": "recency_relative",
+      "definition": "log1p seconds since same conditional pair minus log1p seconds since customer previous distinct second.",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_transition_continuation\\batch1\\columns\\tc1_previous_merchant_recency_relative.npy",
+      "categorical": false,
+      "dtype": "float32",
+      "missing_fraction": 0.3856368799340839
+    }
+  ],
+  "excluded": []
+}

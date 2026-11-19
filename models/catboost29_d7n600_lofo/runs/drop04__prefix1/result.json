@@ -1,0 +1,90 @@
+{
+  "job": {
+    "run_id": "drop04__prefix1",
+    "candidate_id": "drop04",
+    "removed": "count_24h",
+    "features": [
+      "amt",
+      "hour",
+      "past_count",
+      "gap_seconds",
+      "amount_to_mean_7d",
+      "mean_7d_to_past_mean",
+      "category_past_share",
+      "amount_excess_recent7d",
+      "hour_activity_acceleration",
+      "gap_recent_activity_scale",
+      "category_history_count",
+      "hour_sin",
+      "hour_cos",
+      "logamt_vs_global_category_7d",
+      "personal_sum_24h",
+      "amt_over_personal_max",
+      "personal_std_prior",
+      "personal_ncat_24h",
+      "personal_night_share",
+      "home_merchant_km",
+      "previous_merchant_km",
+      "merchant_speed_kmh",
+      "global_state_share_1d",
+      "peer__rel_category_1d",
+      "nf_seq_last5_category_diversity",
+      "nf_last5_mean_regime",
+      "nf_seq_previous_amount_z",
+      "bc3_category_past_share_transition_context_z"
+    ],
+    "config": {
+      "id": "CB29_D7_N600",
+      "depth": 7,
+      "iterations": 600,
+      "l2_leaf_reg": 30,
+      "learning_rate": 0.05
+    },
+    "spec": {
+      "kind": "prefix",
+      "k": 1
+    },
+    "split_sha256": "ea5e30890780e4b484dbf805118ea231a51b4dfbb22ae24e61a2b069c8eb7ccb"
+  },
+  "parameters": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "depth": 7,
+    "iterations": 600,
+    "l2_leaf_reg": 30,
+    "random_seed": 7406
+  },
+  "actual_constructor": {
+    "iterations": 600,
+    "learning_rate": 0.05,
+    "depth": 7,
+    "l2_leaf_reg": 30,
+    "loss_function": "Logloss",
+    "counter_calc_method": "SkipTest",
+    "thread_count": 4,
+    "random_seed": 7406,
+    "verbose": false,
+    "has_time": true,
+    "allow_writing_files": false,
+    "boosting_type": "Plain",
+    "task_type": "CPU",
+    "cat_features": [
+      "hour"
+    ]
+  },
+  "tree_count": 600,
+  "fit_n": 182306,
+  "score_n": 242250,
+  "score_sha256": "f37a8101585eb1523e8e899aa305a00d05a719e74d8400fefe4ec0a595db97c2",
+  "schema_sha256": "a03075e4ce4dfd72ff74311418517d3a7b2f59086b8c244c2061449b1e201dba",
+  "native_sha256": "07db6ee2ea3d172241727fa5a513537553618e7ef5dc313e10bc7728cf26c5e6",
+  "training_seconds": 38.99015530000179,
+  "inference_seconds": 0.12253400000190595,
+  "wall_seconds": 39.64612650000345
+}

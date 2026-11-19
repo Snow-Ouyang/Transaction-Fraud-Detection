@@ -1,0 +1,210 @@
+{
+  "2024H1": {
+    "daily_rule": {
+      "score": 172185,
+      "fn": 0,
+      "fp": 13,
+      "added": 2,
+      "removed": 23,
+      "saved": 0,
+      "lost": 0,
+      "delta": 105
+    },
+    "alone_rule": {
+      "score": 171030,
+      "fn": 0,
+      "fp": 244,
+      "added": 241,
+      "removed": 31,
+      "saved": 0,
+      "lost": 0,
+      "delta": -1050
+    }
+  },
+  "2024H2": {
+    "daily_rule": {
+      "score": 188800,
+      "fn": 0,
+      "fp": 0,
+      "added": 0,
+      "removed": 35,
+      "saved": 0,
+      "lost": 0,
+      "delta": 175
+    },
+    "alone_rule": {
+      "score": 183390,
+      "fn": 0,
+      "fp": 1082,
+      "added": 1082,
+      "removed": 35,
+      "saved": 0,
+      "lost": 0,
+      "delta": -5235
+    }
+  },
+  "2025H1": {
+    "daily_rule": {
+      "score": 168595,
+      "fn": 0,
+      "fp": 1,
+      "added": 0,
+      "removed": 16,
+      "saved": 0,
+      "lost": 0,
+      "delta": 80
+    },
+    "alone_rule": {
+      "score": 166725,
+      "fn": 0,
+      "fp": 375,
+      "added": 374,
+      "removed": 16,
+      "saved": 0,
+      "lost": 0,
+      "delta": -1790
+    }
+  },
+  "2025H2": {
+    "daily_rule": {
+      "added": 4,
+      "removed": 20
+    },
+    "alone_rule": {
+      "added": 610,
+      "removed": 14
+    }
+  },
+  "2024Q1": {
+    "daily_rule": {
+      "score": 81940,
+      "fn": 0,
+      "fp": 2,
+      "added": 2,
+      "removed": 3,
+      "saved": 0,
+      "lost": 0,
+      "delta": 5
+    },
+    "alone_rule": {
+      "score": 80990,
+      "fn": 0,
+      "fp": 192,
+      "added": 189,
+      "removed": 0,
+      "saved": 0,
+      "lost": 0,
+      "delta": -945
+    }
+  },
+  "2024Q2": {
+    "daily_rule": {
+      "score": 90270,
+      "fn": 0,
+      "fp": 6,
+      "added": 0,
+      "removed": 25,
+      "saved": 0,
+      "lost": 0,
+      "delta": 125
+    },
+    "alone_rule": {
+      "score": 90025,
+      "fn": 0,
+      "fp": 55,
+      "added": 53,
+      "removed": 29,
+      "saved": 0,
+      "lost": 0,
+      "delta": -120
+    }
+  },
+  "2024Q3": {
+    "daily_rule": {
+      "score": 93950,
+      "fn": 0,
+      "fp": 0,
+      "added": 0,
+      "removed": 21,
+      "saved": 0,
+      "lost": 0,
+      "delta": 105
+    },
+    "alone_rule": {
+      "score": 93275,
+      "fn": 0,
+      "fp": 135,
+      "added": 135,
+      "removed": 21,
+      "saved": 0,
+      "lost": 0,
+      "delta": -570
+    }
+  },
+  "2024Q4": {
+    "daily_rule": {
+      "score": 94850,
+      "fn": 0,
+      "fp": 0,
+      "added": 0,
+      "removed": 14,
+      "saved": 0,
+      "lost": 0,
+      "delta": 70
+    },
+    "alone_rule": {
+      "score": 93795,
+      "fn": 0,
+      "fp": 211,
+      "added": 211,
+      "removed": 14,
+      "saved": 0,
+      "lost": 0,
+      "delta": -985
+    }
+  },
+  "2025Q1": {
+    "daily_rule": {
+      "score": 90600,
+      "fn": 0,
+      "fp": 0,
+      "added": 0,
+      "removed": 11,
+      "saved": 0,
+      "lost": 0,
+      "delta": 55
+    },
+    "alone_rule": {
+      "score": 89755,
+      "fn": 0,
+      "fp": 169,
+      "added": 168,
+      "removed": 10,
+      "saved": 0,
+      "lost": 0,
+      "delta": -790
+    }
+  },
+  "2025Q2": {
+    "daily_rule": {
+      "score": 77995,
+      "fn": 0,
+      "fp": 1,
+      "added": 0,
+      "removed": 5,
+      "saved": 0,
+      "lost": 0,
+      "delta": 25
+    },
+    "alone_rule": {
+      "score": 76955,
+      "fn": 0,
+      "fp": 209,
+      "added": 208,
+      "removed": 5,
+      "saved": 0,
+      "lost": 0,
+      "delta": -1015
+    }
+  }
+}

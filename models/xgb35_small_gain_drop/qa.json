@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "branches": 3,
+  "baseline_inputs": 35,
+  "cached_prefix_models_verified": 20,
+  "new_development_fits": 0,
+  "ordered_features_and_parameters_exact": true,
+  "thresholds_recalibrated_from_own_prior_probabilities": true,
+  "no_official_test_for_selection": true
+}

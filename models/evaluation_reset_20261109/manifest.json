@@ -1,0 +1,17 @@
+{
+  "hashes": {
+    "fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "fraudTest.csv": "ca9c0384dcc559c78210749345779dc744c9ab36e648feea660aef431a6a1cce",
+    "outputs\\submission_sequence32_lambda5_20261107\\test_inputs.pkl": "7827f4a6aa3967896b353cc92acc329185a1175347fb9502444bbf895679253d",
+    "outputs\\submission_sequence32_lambda5_20261107\\prediction_scores.npz": "a5038b11aac8ec7b272aef627c13c09e10dfe914da38f0011f2cb15e481617e9",
+    "outputs\\submission_sequence32_lambda5_20261107\\schema.json": "3d11726715366ef8549637c78e410cfddb0d7dd64dac6868c00324e5a8c9b392",
+    "outputs\\submission_sequence32_lambda5_20261107\\protocol.json": "37e5e73998c1d844ea07d875eac2df64b6e18137350ccaddd40e32c07b250af1",
+    "models\\sequence_strength_recency\\features.npy": "e117e8d1036e743361960530a37eb8c6fb5c40b2ddea1d03c58dd629cf46d9ba",
+    "models\\data_mechanism_audit_20261109\\RESULTS.json": "cd087db9e085afa4cbf31c7db2b9f19711816b98417eaa4553a3ce2bac05662d",
+    "models\\evaluation_reset_20261109\\prepare.py": "3f8d4c938e8db922bf5c513584fd6e78dca6118cb669873972f1575c238dc5e8",
+    "models\\evaluation_reset_20261109\\evaluation_protocol.json": "b61c5c996e7975a56545007333a8f3451860ce31edfdc7216d0db8d832d003ca",
+    "models\\evaluation_reset_20261109\\coverage_fold.npy": "8b8361a306121b0dca004ca333a2992318ab5624b879a10396e33752b673b663",
+    "models\\evaluation_reset_20261109\\test_risk_static.npy": "e8ebadf610166b493ef657c2708324e6a9ef85f723e202bd448618f9f2a281cf",
+    "models\\evaluation_reset_20261109\\test_source_ID.npy": "7290404c55e3216d955b71d2e510484762b81b3d0e2517e63b0c960404cad6ab"
+  }
+}

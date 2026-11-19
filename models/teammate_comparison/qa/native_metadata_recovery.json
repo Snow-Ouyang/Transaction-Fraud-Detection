@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "original_raw_constructor_call": {
+    "random_seed": 42,
+    "verbose": 0,
+    "thread_count": -1,
+    "allow_writing_files": false,
+    "iterations": 800,
+    "learning_rate": 0.05,
+    "depth": 8
+  },
+  "normalized_constructor_parameters": {
+    "iterations": 800,
+    "learning_rate": 0.05,
+    "depth": 8,
+    "random_seed": 42,
+    "verbose": 0,
+    "allow_writing_files": false
+  },
+  "normalization_precedes_fit": true,
+  "all_original_cells_executed": true,
+  "original_oof_and_test_csvs_match_compact_scores_exactly": true,
+  "retrained_fits": 0,
+  "finalizer_sha256": "d1c9e5c2f13fb0b14a84eb69c1e9c41bf08618a797e010bcaceba77d9c1f71c7"
+}

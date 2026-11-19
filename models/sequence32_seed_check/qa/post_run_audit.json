@@ -1,0 +1,15 @@
+{
+  "all_passed": true,
+  "main_fit_audits": 40,
+  "sentinel_fit_audits": 2,
+  "fit_only_vocabularies": 80,
+  "metric_sets": 32,
+  "independent_threshold_curves": 32,
+  "period_contrast_sets": 6,
+  "active_seed_effect": true,
+  "main_subsample": 0.9,
+  "first_stage_frozen": true,
+  "source_sha256": "4fda4c3a2b921a328df17f5380b69ad745445a37bd0db22e3ea5b12d42a631e2",
+  "report_sha256": "0ce68127a8ed32fb378b7b678b09c47ef0982a30a74d41a7e5e0a31e4d3ec3f1",
+  "lock_released": true
+}

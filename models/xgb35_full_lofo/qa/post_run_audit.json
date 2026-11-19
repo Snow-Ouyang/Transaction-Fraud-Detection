@@ -1,0 +1,15 @@
+{
+  "all_passed": true,
+  "candidates": 35,
+  "all_candidate_fits_verified": 175,
+  "new_fits": 165,
+  "reused_fits": 10,
+  "all_metrics_and_thresholds_recomputed": true,
+  "all_feature_deletions_once_and_ordered": true,
+  "all_native_parameters_probability_ID_schema_hashes_verified": true,
+  "ascending_score_loss_and_cost_decomposition_verified": true,
+  "frozen_sources_unchanged": true,
+  "no_auto_feature_selection": true,
+  "no_training": true,
+  "no_official_test": true
+}

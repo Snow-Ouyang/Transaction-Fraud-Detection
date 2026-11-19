@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "rounds_recomputed": 9,
+  "candidate_metrics_recomputed": 324,
+  "baseline_verified": true,
+  "all_remaining_features_retested": true,
+  "step_loss_not_cumulative_verified": true,
+  "gain_minus200_equality_accepted": true,
+  "stopping_round_not_applied": true,
+  "fixed_parameters_native_ID_prob_schema_hashes_verified": true,
+  "no_additions": true,
+  "no_training": true,
+  "no_test": true
+}

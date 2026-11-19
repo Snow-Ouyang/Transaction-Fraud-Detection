@@ -1,0 +1,31 @@
+{
+  "all_passed": true,
+  "declared": 16,
+  "correlation_passed": 16,
+  "correlation_excluded": [],
+  "threshold": 0.95,
+  "correlation_rows": 1402996,
+  "retained_only_fits_verified": true,
+  "new_fits": 85,
+  "complete_rounds": 2,
+  "inputs_before": 35,
+  "inputs_after": 36,
+  "added": "sq_amount_order_corr10",
+  "local_score_before": 260195,
+  "local_score_after": 260420,
+  "gain": 225,
+  "outer_score_gains": [
+    40,
+    110,
+    75
+  ],
+  "winner_max_abs_association": 0.46545644759303717,
+  "TP_before": 5258,
+  "TP_after": 5257,
+  "FN_before": 11,
+  "FN_after": 12,
+  "FP_before": 321,
+  "FP_after": 246,
+  "public_champion_unchanged": 150005,
+  "new_public_score": null
+}

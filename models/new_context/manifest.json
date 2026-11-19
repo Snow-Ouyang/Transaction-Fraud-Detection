@@ -1,0 +1,16 @@
+{
+  "hashes": {
+    "models/new_context/protocol.json": "fbbb9730480a107211d64e9f3bfc1006afc017c0bb90b351f1754b3bd313e18e",
+    "models/new_context/run.py": "b90bdfcbbab9d43637009dd0e501d1f7cfd1d67684463b49fb61dbf9ae126f5f",
+    "models/new_context/features.py": "ef3ec98575a99dbb4d7b8851ee241089691cdabd8e7c08ede21c6cd816ad475e",
+    "models/new_context/audit.py": "5a4aebd7ebf9c8c1657ad7ae1e1fe46b74b4e80903a3d1f16e18174fafee13e1",
+    "models/selected_feature_engineering/feature_cache.pkl": "ab7b0f7ae84c12a4b9783c91a6437269eff3ac79fe4ac53626df2f1f25112713",
+    "models/fine_grid_26_25/selected_models.json": "520b1ac90e9ff365c75b6da7c0b734d317c644b0cb910378a8809dc73e7f8558",
+    "fraudTrain.csv": "28d40f15f0a8db05595e8d9c17d386cdd82d9c26805687894e3cf2820d0368fd",
+    "models/capacity_comparison/model_io.py": "252d97e8539384e8151ab30dedc7a11944f2326a9349bb2fe5d11402525440d3",
+    "models/core_baseline/run_core.py": "91f1bd43c2daf7fdd74828dbff8c5f859f1bcdda1a846aad4712947cd727e5a6",
+    "models/fine_grid_26_25/runs/CBG02/result.json": "c6e87b9c5d999b94247a82fd045a5023fc7ea3dd047f16f7ee1f58fe06eb0d98",
+    "models/new_feature_ablation/runs/XGA__drop__supported_category_amount_deviation/result.json": "0151dad9aa579178049d721629c2f3a868338e69dc6c9eb4d3891b9d6cc5fcd1"
+  },
+  "python": "3.13.5"
+}

@@ -1,0 +1,41 @@
+{
+  "groups": {
+    "month_category_mixed": {
+      "n": 1394510,
+      "fraud": 2107,
+      "TP": 2006,
+      "FP": 1521,
+      "FN": 101,
+      "TN": 1390882,
+      "score": 82595
+    },
+    "month_category_zero_normal": {
+      "n": 8486,
+      "fraud": 8486,
+      "TP": 8484,
+      "FP": 0,
+      "FN": 2,
+      "TN": 0,
+      "score": 424000
+    },
+    "warmup_quarters0_1": {
+      "n": 424556,
+      "fraud": 3445,
+      "TP": 3363,
+      "FP": 1143,
+      "FN": 82,
+      "TN": 419968,
+      "score": 154235
+    },
+    "mature_quarters2_5": {
+      "n": 978440,
+      "fraud": 7148,
+      "TP": 7127,
+      "FP": 378,
+      "FN": 21,
+      "TN": 970914,
+      "score": 352360
+    }
+  },
+  "limitation": "Month-category label-support groups use score labels only for posthoc description, never as model inputs or calibration rules. Warmup reflects absent original earlier teachers, not a separately optimized window."
+}

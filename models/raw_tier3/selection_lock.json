@@ -1,0 +1,86 @@
+{
+  "locked_utc": "2026-10-22T04:24:28+00:00",
+  "manifest_sha256": "bffbbe3d87cec881dab8c4d6927d83da40a27eeea023b4430569de7fd5b141d0",
+  "groups_lock_sha256": "a9dfc736dd2e2431015f9ce55804ebc3e1569ed96aa8059025142e17971c727a",
+  "selections": {
+    "catboost": {
+      "score_leader": "CBT01",
+      "pooled_leader": "CBR__merchant_coordinates",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "new_merchant",
+        "count_1h",
+        "distinct_merchants_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "hour_unusualness",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "CBT01",
+        "depth": 10,
+        "iterations": 800,
+        "l2_leaf_reg": 30,
+        "learning_rate": 0.05
+      },
+      "ranked": [
+        "CBT01",
+        "CBR__merchant_coordinates",
+        "CBR__customer_coordinates",
+        "CBR__state",
+        "CBR__population",
+        "CBR__gender",
+        "CBR__all_raw",
+        "CBR__all_coordinates"
+      ]
+    },
+    "xgboost": {
+      "score_leader": "XGT02",
+      "pooled_leader": "XGT02",
+      "features": [
+        "amt",
+        "hour",
+        "amount_to_past_mean",
+        "has_customer_history",
+        "past_count",
+        "past_mean_amt",
+        "gap_seconds",
+        "count_24h",
+        "weekday",
+        "merchant",
+        "count_1h",
+        "amount_to_mean_7d",
+        "mean_7d_to_past_mean",
+        "category_past_share",
+        "amount_to_shrunk_category_mean"
+      ],
+      "config": {
+        "id": "XGT02",
+        "max_depth": 10,
+        "n_estimators": 1200,
+        "reg_lambda": 30,
+        "min_child_weight": 5,
+        "learning_rate": 0.03
+      },
+      "ranked": [
+        "XGT02",
+        "XGR__merchant_coordinates",
+        "XGR__customer_coordinates",
+        "XGR__population",
+        "XGR__gender",
+        "XGR__all_coordinates",
+        "XGR__all_raw",
+        "XGR__state"
+      ]
+    }
+  },
+  "june_not_used": true
+}

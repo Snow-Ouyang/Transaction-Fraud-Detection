@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 14,
+  "fit_only_vocabulary_checks": 60,
+  "independent_threshold_checks": 20,
+  "strict_earlier_splits": true,
+  "source_and_probability_hashes": true,
+  "same_second_and_last10_24h": true
+}

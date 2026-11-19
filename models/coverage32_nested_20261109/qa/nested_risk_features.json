@@ -1,0 +1,227 @@
+{
+  "all_passed": true,
+  "outer_risks": [
+    {
+      "outer": 0,
+      "thresholds": {
+        "2": {
+          "threshold": 0.013261398300528526,
+          "threshold_window_utility": 46565,
+          "flags": 1548,
+          "delta_vs_always_normal": 158265,
+          "candidate_groups": 138757,
+          "calibration_n": 140141,
+          "calibration_ID_sha256": "ef3ea4dd308072870a56c794d54991f647353cf4bc6bc514dc62869125d5a5a6"
+        },
+        "3": {
+          "threshold": 0.013261398300528526,
+          "threshold_window_utility": 95490,
+          "flags": 2935,
+          "delta_vs_always_normal": 311290,
+          "candidate_groups": 282136,
+          "calibration_n": 287781,
+          "calibration_ID_sha256": "1c2b19f958af27d63251b3b3708ada005a2b2d68c41efd4014cfda6707139b49"
+        },
+        "4": {
+          "threshold": 0.013261398300528526,
+          "threshold_window_utility": 148045,
+          "flags": 4165,
+          "delta_vs_always_normal": 471145,
+          "candidate_groups": 444904,
+          "calibration_n": 459472,
+          "calibration_ID_sha256": "e24f2f1e4e023dffaec197189f6c0f6aedb13c651f87f877a8871dc044591dd7"
+        },
+        "5": {
+          "threshold": 0.013261398300528526,
+          "threshold_window_utility": 199355,
+          "flags": 5250,
+          "delta_vs_always_normal": 626455,
+          "candidate_groups": 543297,
+          "calibration_n": 565436,
+          "calibration_ID_sha256": "b4f5b10e6d6b0866a8136a7470a971755d0a19131c4e7dc1dd9a81f0baab2fcd"
+        }
+      },
+      "literal_histories": 160,
+      "sha256": "31de5bd8dca0a8cf652f238b6f6b59f8b41e5cba7a98b6c516baf7eb3b246f1c",
+      "warmup_original": true
+    },
+    {
+      "outer": 1,
+      "thresholds": {
+        "2": {
+          "threshold": 0.0074322454165667295,
+          "threshold_window_utility": 45535,
+          "flags": 1504,
+          "delta_vs_always_normal": 153835,
+          "candidate_groups": 139444,
+          "calibration_n": 141049,
+          "calibration_ID_sha256": "3fe83fc8e8c94b705b0b17114bcf109209bd3dfa8bdf7c1b805422777baaf855"
+        },
+        "3": {
+          "threshold": 0.012927714735269547,
+          "threshold_window_utility": 90775,
+          "flags": 2566,
+          "delta_vs_always_normal": 295775,
+          "candidate_groups": 281138,
+          "calibration_n": 287303,
+          "calibration_ID_sha256": "0d148701d350f531dc40d349fd55eb31b11d7e5ee9ae7947a1c97caa1e1ef63e"
+        },
+        "4": {
+          "threshold": 0.012306271586567163,
+          "threshold_window_utility": 142295,
+          "flags": 3746,
+          "delta_vs_always_normal": 451695,
+          "candidate_groups": 442522,
+          "calibration_n": 459130,
+          "calibration_ID_sha256": "c6efa5e08f7d1ca6a5eac2ba151a3c9ec7a11f44858979bf8ac9ee7478ea6191"
+        },
+        "5": {
+          "threshold": 0.012306271586567163,
+          "threshold_window_utility": 195290,
+          "flags": 4868,
+          "delta_vs_always_normal": 612090,
+          "candidate_groups": 539783,
+          "calibration_n": 563739,
+          "calibration_ID_sha256": "366b62ba8f893ff41456ee5942f2f6a7bffb15ffed448f9305d0bd21ef821ebd"
+        }
+      },
+      "literal_histories": 160,
+      "sha256": "2f40c5e6f8b2566e46d83aca6977b661f0a78b8105a6585b0b3d1e490c3f1147",
+      "warmup_original": true
+    },
+    {
+      "outer": 2,
+      "thresholds": {
+        "2": {
+          "threshold": 0.006381664425134659,
+          "threshold_window_utility": 43170,
+          "flags": 1494,
+          "delta_vs_always_normal": 148770,
+          "candidate_groups": 137806,
+          "calibration_n": 139194,
+          "calibration_ID_sha256": "8503fee7605f00b4a860b8a86846c7705c016a263d0bb62b9f7d51743aa28176"
+        },
+        "3": {
+          "threshold": 0.007652373518794775,
+          "threshold_window_utility": 92940,
+          "flags": 2898,
+          "delta_vs_always_normal": 305740,
+          "candidate_groups": 280610,
+          "calibration_n": 286289,
+          "calibration_ID_sha256": "a86fb798beda132444e7a8f7f318afb56795d8bc0511f27c848515a316c7d47c"
+        },
+        "4": {
+          "threshold": 0.01107304124161601,
+          "threshold_window_utility": 143160,
+          "flags": 3865,
+          "delta_vs_always_normal": 459160,
+          "candidate_groups": 439211,
+          "calibration_n": 454423,
+          "calibration_ID_sha256": "972a75f4dab1b330ec5a0f385cad295ea2d17ca9e3595459eac0d5460f0a7a5b"
+        },
+        "5": {
+          "threshold": 0.01107304124161601,
+          "threshold_window_utility": 193010,
+          "flags": 4938,
+          "delta_vs_always_normal": 610810,
+          "candidate_groups": 534133,
+          "calibration_n": 557002,
+          "calibration_ID_sha256": "efcf0e66d05e96dfc2ec6cc017f3667ff39ca2dcdd3678c0d3d48a428e7294bc"
+        }
+      },
+      "literal_histories": 160,
+      "sha256": "c41472efbe63e884a618c674719dff5d3be909311988a3f49a6367c665d83c06",
+      "warmup_original": true
+    },
+    {
+      "outer": 3,
+      "thresholds": {
+        "2": {
+          "threshold": 0.007922452874481678,
+          "threshold_window_utility": 38190,
+          "flags": 1410,
+          "delta_vs_always_normal": 133690,
+          "candidate_groups": 135295,
+          "calibration_n": 136717,
+          "calibration_ID_sha256": "20c4aada278a9490e897b29ef7176946be4e8a0e7fb827197be4ad56446fa98f"
+        },
+        "3": {
+          "threshold": 0.011261879466474056,
+          "threshold_window_utility": 93780,
+          "flags": 2677,
+          "delta_vs_always_normal": 306380,
+          "candidate_groups": 278674,
+          "calibration_n": 284427,
+          "calibration_ID_sha256": "cff0202a444f7ec124e18c14f7bd3e171070e95e888ffd12d21b4380e0a2ac7b"
+        },
+        "4": {
+          "threshold": 0.010901767760515213,
+          "threshold_window_utility": 146880,
+          "flags": 3903,
+          "delta_vs_always_normal": 468580,
+          "candidate_groups": 434377,
+          "calibration_n": 449716,
+          "calibration_ID_sha256": "c9aa42e6afb985ca266ee2b0d6b0f66b04b78931a1153d0f91bf2201746921eb"
+        },
+        "5": {
+          "threshold": 0.010901767760515213,
+          "threshold_window_utility": 194385,
+          "flags": 4911,
+          "delta_vs_always_normal": 612185,
+          "candidate_groups": 530104,
+          "calibration_n": 553573,
+          "calibration_ID_sha256": "1395a931e64c4cb4aeaf8f20a42096a492ba955c320d57c5ec221be864912a19"
+        }
+      },
+      "literal_histories": 160,
+      "sha256": "f6706ad148e04a4907b5329e72a634161c9bad5ad0b19effd9af52c0e8acc65a",
+      "warmup_original": true
+    },
+    {
+      "outer": 4,
+      "thresholds": {
+        "2": {
+          "threshold": 0.011559829581528902,
+          "threshold_window_utility": 41095,
+          "flags": 1275,
+          "delta_vs_always_normal": 138395,
+          "candidate_groups": 135293,
+          "calibration_n": 136655,
+          "calibration_ID_sha256": "7921feb2761e8cbd3d5375f2c83b16abebd48b540ca171891e8d4ad23a97a276"
+        },
+        "3": {
+          "threshold": 0.011559829581528902,
+          "threshold_window_utility": 96225,
+          "flags": 2711,
+          "delta_vs_always_normal": 308225,
+          "candidate_groups": 280662,
+          "calibration_n": 286846,
+          "calibration_ID_sha256": "b5375fbf1619d442ef5c92fa12086d9f8f7a8269a8f5cec73433f4ab658e4047"
+        },
+        "4": {
+          "threshold": 0.011560259852558374,
+          "threshold_window_utility": 150915,
+          "flags": 3951,
+          "delta_vs_always_normal": 475315,
+          "candidate_groups": 436954,
+          "calibration_n": 452924,
+          "calibration_ID_sha256": "130cf08222cd861d28697a43a6cb3af0c19b001d748ef218e69aed7f5bc7a092"
+        },
+        "5": {
+          "threshold": 0.011560259852558374,
+          "threshold_window_utility": 203870,
+          "flags": 5057,
+          "delta_vs_always_normal": 635170,
+          "candidate_groups": 533717,
+          "calibration_n": 558247,
+          "calibration_ID_sha256": "c26763449da59a49fc049cc596069f76f55ea80938d0294adccad34389ddcdc7"
+        }
+      },
+      "literal_histories": 160,
+      "sha256": "b5c8813772c2fa7e2cca7dd446eaeb4947deb58ae2d40db4b07710355e78d1f0",
+      "warmup_original": true
+    }
+  ],
+  "excluded_score_and_calibration_labels": true,
+  "literal_histories": 800
+}

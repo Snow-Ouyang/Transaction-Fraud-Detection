@@ -1,0 +1,177 @@
+{
+  "status": "frozen_not_executed",
+  "seed_salt": 7406,
+  "n_rows": 1402996,
+  "features": "Own original30 label-free inputs only; no risk teachers, raw identity/time/ID predictors, target encodings or future-label features.",
+  "model": "Start with fixed ownXGB30 depth5/800/LR.05/lambda10/child1/seed7406/unweighted; not fitted in this phase.",
+  "group": "Static customer key x7day week since2024-01-01, pandas hash(customer,week,salt7406)%5. Assignment never reads labels; label support audited without rerolling.",
+  "roles": "outer i scores group i; group(i+1)%5 is separate calibration; remaining3 groups fit. Fit excludes same-customer events within inclusive24h of any score/calibration event. Calibration excludes same-customer events within inclusive24h of score events.",
+  "thresholds": "One original tie-safe official-score threshold per outer, chosen only on its separate calibration role; no score-row labels. Fit-only vocabularies.",
+  "chronology": "This coverage stress intentionally trains on labels from calendar dates before and after held-out events. It is retrospective support testing, NOT forward validation or an independent future holdout.",
+  "history": "Existing raw30 histories remain strictly earlier and label-free. Earlier unlabeled score events may enter later event histories, as permitted in an online replay. Models using supervised risk-history inputs are prohibited from reusing these splits without nested regeneration excluding all outer score/calibration labels.",
+  "objectives": {
+    "original_forward": "Continue original pooled officialscore on folds3/4/5 and fixed earlier-only calibration, plus quarter2/JulAugSep stress.",
+    "coverage": "Separately report pooled out-of-sample score across5held-out coverage groups, score/10000, per-month/per-category/support and error counts. Never compare its absolute total to the720005row forward total.",
+    "advancement": "No weighted sum or fitted mapping to known publicscores. Report both axes and their Pareto frontier. Improvement on both with no loss on either is concordant evidence; conflict is explicitly unresolved and not automatic adoption/rejection. Individual signed period changes remain visible.",
+    "public_gate": "User must explicitly request upload and score reading; both site4/day and user4/rolling2h caps apply. No local rule promotes a public champion automatically."
+  },
+  "limitations": "All old labels and periods have been inspected. Customer-week grouping plus24h isolation does not prove all fraud episodes independent. Hash splits are a fixed research stress, not new data or unbiased final estimation.",
+  "fits_started": 0,
+  "splits": [
+    {
+      "outer": 0,
+      "calibration_group": 1,
+      "path": "models\\evaluation_reset_20261109\\splits\\coverage_0.npz",
+      "sha256": "32ba194deb04bdb4cb7e6c621ebad0968fe5cca731eee60fdaf5b977b4b19b15",
+      "roles": {
+        "fit": {
+          "n": 810594,
+          "fraud": 6285,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "calibration": {
+          "n": 268946,
+          "fraud": 2056,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "score": {
+          "n": 278003,
+          "fraud": 1862,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        }
+      },
+      "purged_fit_rows": 39060,
+      "purged_calibration_rows": 6393
+    },
+    {
+      "outer": 1,
+      "calibration_group": 2,
+      "path": "models\\evaluation_reset_20261109\\splits\\coverage_1.npz",
+      "sha256": "ae3f578f0097adab21118ab2be775938fb268a7de04fca111f5d36a939ad64c6",
+      "roles": {
+        "fit": {
+          "n": 806933,
+          "fraud": 5904,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "calibration": {
+          "n": 275378,
+          "fraud": 2208,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "score": {
+          "n": 275339,
+          "fraud": 2113,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        }
+      },
+      "purged_fit_rows": 38965,
+      "purged_calibration_rows": 6381
+    },
+    {
+      "outer": 2,
+      "calibration_group": 3,
+      "path": "models\\evaluation_reset_20261109\\splits\\coverage_2.npz",
+      "sha256": "1c39e644def945ca01dc31debbbf6a7d4ad56ba43069ec8fb6528a54bf181f1b",
+      "roles": {
+        "fit": {
+          "n": 799765,
+          "fraud": 5925,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "calibration": {
+          "n": 275503,
+          "fraud": 2093,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "score": {
+          "n": 281759,
+          "fraud": 2264,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        }
+      },
+      "purged_fit_rows": 39232,
+      "purged_calibration_rows": 6737
+    },
+    {
+      "outer": 3,
+      "calibration_group": 4,
+      "path": "models\\evaluation_reset_20261109\\splits\\coverage_3.npz",
+      "sha256": "529ee45b4aabd8b71f06c893778a7a1da8e7e09b0a39043cd116ac69fdc7ce1c",
+      "roles": {
+        "fit": {
+          "n": 795471,
+          "fraud": 5943,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "calibration": {
+          "n": 279076,
+          "fraud": 2184,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "score": {
+          "n": 282240,
+          "fraud": 2129,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        }
+      },
+      "purged_fit_rows": 39630,
+      "purged_calibration_rows": 6579
+    },
+    {
+      "outer": 4,
+      "calibration_group": 0,
+      "path": "models\\evaluation_reset_20261109\\splits\\coverage_4.npz",
+      "sha256": "b8d6f5479698fbb287659f9e25c4768da7da2ddccf6a8bf71f91fca000f2d5ab",
+      "roles": {
+        "fit": {
+          "n": 800039,
+          "fraud": 6183,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "calibration": {
+          "n": 271193,
+          "fraud": 1825,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        },
+        "score": {
+          "n": 285655,
+          "fraud": 2225,
+          "months": 18,
+          "normal_categories": 14,
+          "fraud_categories": 14
+        }
+      },
+      "purged_fit_rows": 39299,
+      "purged_calibration_rows": 6810
+    }
+  ]
+}

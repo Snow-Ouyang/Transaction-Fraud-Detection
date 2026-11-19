@@ -1,0 +1,17 @@
+{
+  "status": "complete; QA passed",
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/block_lightweight_fine/run_fine.py",
+  "workers": 6,
+  "threads_per_fit": 4,
+  "new_configurations": 10,
+  "new_fits": 60,
+  "reused_baseline_fits": 12,
+  "log": "models/block_lightweight_fine/execution.log",
+  "progress": "models/block_lightweight_fine/progress.json",
+  "old_ablation_remains_paused": true,
+  "no_automatic_submissions_or_push": true,
+  "session_id": 95403,
+  "do_not_duplicate": true,
+  "completed_fits": 60,
+  "completed_utc": "2026-10-24T04:28:47.105954+00:00"
+}

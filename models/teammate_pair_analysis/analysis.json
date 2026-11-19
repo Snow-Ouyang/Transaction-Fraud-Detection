@@ -1,0 +1,601 @@
+{
+  "pairs": [
+    {
+      "a": "log_amt",
+      "b": "amt_vs_cat_7d",
+      "pearson": 0.9679674252557947,
+      "n": 1402845,
+      "stats_a": {
+        "missing": 0,
+        "unique": 56882,
+        "dominant_fraction": 0.00045117733764030686
+      },
+      "stats_b": {
+        "missing": 151,
+        "unique": 1402845,
+        "dominant_fraction": 0.00010762682145922012
+      },
+      "by_class": {
+        "0": {
+          "n": 1392399,
+          "pearson": 0.9766672493868157,
+          "residual_std": 0.27501931700705595
+        },
+        "1": {
+          "n": 10446,
+          "pearson": 0.7796998581150608,
+          "residual_std": 1.1087008167565044
+        }
+      },
+      "by_period": [
+        {
+          "block": 0,
+          "n": 182270,
+          "pearson": 0.9662002696807107
+        },
+        {
+          "block": 1,
+          "n": 242225,
+          "pearson": 0.9806925372040135
+        },
+        {
+          "block": 2,
+          "n": 258407,
+          "pearson": 0.9871666286752484
+        },
+        {
+          "block": 3,
+          "n": 296551,
+          "pearson": 0.9859113162502751
+        },
+        {
+          "block": 4,
+          "n": 181782,
+          "pearson": 0.9768501337874697
+        },
+        {
+          "block": 5,
+          "n": 241610,
+          "pearson": 0.9871079380710025
+        }
+      ],
+      "linear_fit": {
+        "slope": 0.9392355982515347,
+        "intercept": -3.3126365611819537,
+        "residual_std": 0.3217238671798887,
+        "residual_variance_fraction": 0.06303906364345863,
+        "absolute_residual_quantiles": [
+          0.17836216994176546,
+          0.43735592125147027,
+          0.8554792372104556
+        ]
+      },
+      "residual_group": {
+        "high_residual_n": 140285,
+        "high_residual_fraud_rate": 0.06203799408347293,
+        "remaining_fraud_rate": 0.001380528450133063,
+        "method": "absolute global linear residual top decile; descriptive in-sample"
+      },
+      "interpret": {},
+      "drop_a": {
+        "gain": -670,
+        "score": 491400,
+        "period_scores": [
+          64225,
+          80995,
+          87840,
+          92985,
+          88550,
+          76805
+        ],
+        "period_gains": [
+          -505,
+          110,
+          -55,
+          70,
+          -245,
+          -45
+        ]
+      },
+      "drop_b": {
+        "gain": 75,
+        "score": 492145,
+        "period_scores": [
+          66090,
+          79075,
+          88580,
+          93180,
+          88495,
+          76725
+        ],
+        "period_gains": [
+          1360,
+          -1810,
+          685,
+          265,
+          -300,
+          -125
+        ]
+      }
+    },
+    {
+      "a": "cnt_24h",
+      "b": "nmerch_24h",
+      "pearson": 0.9884695338814958,
+      "n": 1402996,
+      "stats_a": {
+        "missing": 0,
+        "unique": 35,
+        "dominant_fraction": 0.15919361138591984
+      },
+      "stats_b": {
+        "missing": 0,
+        "unique": 29,
+        "dominant_fraction": 0.1650040342239037
+      },
+      "by_class": {
+        "0": {
+          "n": 1392403,
+          "pearson": 0.9884519169975864,
+          "residual_std": 0.4357042180003885
+        },
+        "1": {
+          "n": 10593,
+          "pearson": 0.9946769871476401,
+          "residual_std": 0.30285555135841086
+        }
+      },
+      "by_period": [
+        {
+          "block": 0,
+          "n": 182306,
+          "pearson": 0.989928904475265
+        },
+        {
+          "block": 1,
+          "n": 242250,
+          "pearson": 0.9882828567239378
+        },
+        {
+          "block": 2,
+          "n": 258435,
+          "pearson": 0.9879903742188763
+        },
+        {
+          "block": 3,
+          "n": 296575,
+          "pearson": 0.987277923134529
+        },
+        {
+          "block": 4,
+          "n": 181801,
+          "pearson": 0.9898223198452617
+        },
+        {
+          "block": 5,
+          "n": 241629,
+          "pearson": 0.9879971763787748
+        }
+      ],
+      "linear_fit": {
+        "slope": 0.8970342591398714,
+        "intercept": 0.20607236435416443,
+        "residual_std": 0.43494490668633257,
+        "residual_variance_fraction": 0.022927980588173073,
+        "absolute_residual_quantiles": [
+          0.20579059908634978,
+          0.6912436600535221,
+          1.5882779191933931
+        ]
+      },
+      "residual_group": {
+        "high_residual_n": 142464,
+        "high_residual_fraud_rate": 0.004029088050314465,
+        "remaining_fraud_rate": 0.007948231381670596,
+        "method": "absolute global linear residual top decile; descriptive in-sample"
+      },
+      "interpret": {
+        "equal_fraction": 0.8461706234372728,
+        "different_fraction": 0.1538293765627272,
+        "multiple_repeat_trades_fraction": 0.1538293765627272
+      },
+      "drop_a": {
+        "gain": -1370,
+        "score": 490700,
+        "period_scores": [
+          63995,
+          81430,
+          87160,
+          92710,
+          88635,
+          76770
+        ],
+        "period_gains": [
+          -735,
+          545,
+          -735,
+          -205,
+          -160,
+          -80
+        ]
+      },
+      "drop_b": {
+        "gain": -2605,
+        "score": 489465,
+        "period_scores": [
+          64130,
+          80125,
+          87615,
+          92720,
+          88150,
+          76725
+        ],
+        "period_gains": [
+          -600,
+          -760,
+          -280,
+          -195,
+          -645,
+          -125
+        ]
+      }
+    },
+    {
+      "a": "rel_category_7d",
+      "b": "rel_merchant_7d",
+      "pearson": 0.978840352709498,
+      "n": 1402996,
+      "stats_a": {
+        "missing": 0,
+        "unique": 847151,
+        "dominant_fraction": 8.339296762072023e-05
+      },
+      "stats_b": {
+        "missing": 0,
+        "unique": 611259,
+        "dominant_fraction": 0.0001012119777960878
+      },
+      "by_class": {
+        "0": {
+          "n": 1392403,
+          "pearson": 0.9780501315399606,
+          "residual_std": 0.0010644306216283721
+        },
+        "1": {
+          "n": 10593,
+          "pearson": 0.9857430722500955,
+          "residual_std": 0.0007082669341909737
+        }
+      },
+      "by_period": [
+        {
+          "block": 0,
+          "n": 182306,
+          "pearson": 0.9534609992753597
+        },
+        {
+          "block": 1,
+          "n": 242250,
+          "pearson": 0.9866757897757309
+        },
+        {
+          "block": 2,
+          "n": 258435,
+          "pearson": 0.9699450819932307
+        },
+        {
+          "block": 3,
+          "n": 296575,
+          "pearson": 0.9874607062505868
+        },
+        {
+          "block": 4,
+          "n": 181801,
+          "pearson": 0.9828605800338531
+        },
+        {
+          "block": 5,
+          "n": 241629,
+          "pearson": 0.9853619089319746
+        }
+      ],
+      "linear_fit": {
+        "slope": 0.01998124729174758,
+        "intercept": 5.414426952032349e-05,
+        "residual_std": 0.0010621900150061003,
+        "residual_variance_fraction": 0.04187156390757732,
+        "absolute_residual_quantiles": [
+          0.0005038284322183458,
+          0.0013757796186419143,
+          0.00247978917365522
+        ]
+      },
+      "residual_group": {
+        "high_residual_n": 140300,
+        "high_residual_fraud_rate": 0.0012116892373485388,
+        "remaining_fraud_rate": 0.008254560084137432,
+        "method": "absolute global linear residual top decile; descriptive in-sample"
+      },
+      "interpret": {},
+      "drop_a": {
+        "gain": -215,
+        "score": 491855,
+        "period_scores": [
+          65045,
+          80290,
+          87910,
+          92880,
+          88700,
+          77030
+        ],
+        "period_gains": [
+          315,
+          -595,
+          15,
+          -35,
+          -95,
+          180
+        ]
+      },
+      "drop_b": {
+        "gain": -2370,
+        "score": 489700,
+        "period_scores": [
+          65895,
+          78040,
+          87155,
+          93045,
+          88565,
+          77000
+        ],
+        "period_gains": [
+          1165,
+          -2845,
+          -740,
+          130,
+          -230,
+          150
+        ]
+      }
+    },
+    {
+      "a": "lcnt_category_7d",
+      "b": "lcnt_merchant_7d",
+      "pearson": 0.9832889849224096,
+      "n": 1402996,
+      "stats_a": {
+        "missing": 0,
+        "unique": 31652,
+        "dominant_fraction": 0.00038845442182301303
+      },
+      "stats_b": {
+        "missing": 0,
+        "unique": 681,
+        "dominant_fraction": 0.005126172847249743
+      },
+      "by_class": {
+        "0": {
+          "n": 1392403,
+          "pearson": 0.9895826771727767,
+          "residual_std": 0.1056713196783287
+        },
+        "1": {
+          "n": 10593,
+          "pearson": 0.928781308587526,
+          "residual_std": 0.8118775013834825
+        }
+      },
+      "by_period": [
+        {
+          "block": 0,
+          "n": 182306,
+          "pearson": 0.9806249390707641
+        },
+        {
+          "block": 1,
+          "n": 242250,
+          "pearson": 0.980792327421348
+        },
+        {
+          "block": 2,
+          "n": 258435,
+          "pearson": 0.976601542825908
+        },
+        {
+          "block": 3,
+          "n": 296575,
+          "pearson": 0.9867280107150422
+        },
+        {
+          "block": 4,
+          "n": 181801,
+          "pearson": 0.981555458680001
+        },
+        {
+          "block": 5,
+          "n": 241629,
+          "pearson": 0.9859535259699035
+        }
+      ],
+      "linear_fit": {
+        "slope": 0.8990297882289207,
+        "intercept": -2.970681653685027,
+        "residual_std": 0.1372376880535879,
+        "residual_variance_fraction": 0.03314277213030717,
+        "absolute_residual_quantiles": [
+          0.0547737951674927,
+          0.14379255987476824,
+          0.419000227245336
+        ]
+      },
+      "residual_group": {
+        "high_residual_n": 140301,
+        "high_residual_fraud_rate": 0.05801811818875133,
+        "remaining_fraud_rate": 0.0019426702410320783,
+        "method": "absolute global linear residual top decile; descriptive in-sample"
+      },
+      "interpret": {},
+      "drop_a": {
+        "gain": -2030,
+        "score": 490040,
+        "period_scores": [
+          65185,
+          79265,
+          87090,
+          92850,
+          88795,
+          76855
+        ],
+        "period_gains": [
+          455,
+          -1620,
+          -805,
+          -65,
+          0,
+          5
+        ]
+      },
+      "drop_b": {
+        "gain": -1550,
+        "score": 490520,
+        "period_scores": [
+          64385,
+          79910,
+          87520,
+          92920,
+          88705,
+          77080
+        ],
+        "period_gains": [
+          -345,
+          -975,
+          -375,
+          5,
+          -90,
+          230
+        ]
+      }
+    },
+    {
+      "a": "rel_state_1d",
+      "b": "rel_state_7d",
+      "pearson": 0.9953758099706728,
+      "n": 1402996,
+      "stats_a": {
+        "missing": 0,
+        "unique": 572884,
+        "dominant_fraction": 0.0003806140573458513
+      },
+      "stats_b": {
+        "missing": 0,
+        "unique": 953057,
+        "dominant_fraction": 5.844635337520563e-05
+      },
+      "by_class": {
+        "0": {
+          "n": 1392403,
+          "pearson": 0.9953777383381183,
+          "residual_std": 0.004036933610734536
+        },
+        "1": {
+          "n": 10593,
+          "pearson": 0.9951684543661751,
+          "residual_std": 0.004140755303868917
+        }
+      },
+      "by_period": [
+        {
+          "block": 0,
+          "n": 182306,
+          "pearson": 0.9941430804331399
+        },
+        {
+          "block": 1,
+          "n": 242250,
+          "pearson": 0.9957106475072632
+        },
+        {
+          "block": 2,
+          "n": 258435,
+          "pearson": 0.9958557353048485
+        },
+        {
+          "block": 3,
+          "n": 296575,
+          "pearson": 0.9959469550724274
+        },
+        {
+          "block": 4,
+          "n": 181801,
+          "pearson": 0.9940178367803812
+        },
+        {
+          "block": 5,
+          "n": 241629,
+          "pearson": 0.9957824372879793
+        }
+      ],
+      "linear_fit": {
+        "slope": 0.9916904129309797,
+        "intercept": 0.0002572783210907162,
+        "residual_std": 0.004037875834484401,
+        "residual_variance_fraction": 0.009226996925137175,
+        "absolute_residual_quantiles": [
+          0.0020633548219841924,
+          0.006500889465658095,
+          0.012851459794650948
+        ]
+      },
+      "residual_group": {
+        "high_residual_n": 140300,
+        "high_residual_fraud_rate": 0.00857448325017819,
+        "remaining_fraud_rate": 0.007436469268929338,
+        "method": "absolute global linear residual top decile; descriptive in-sample"
+      },
+      "interpret": {},
+      "drop_a": {
+        "gain": -1550,
+        "score": 490520,
+        "period_scores": [
+          64760,
+          79375,
+          87850,
+          92890,
+          88860,
+          76785
+        ],
+        "period_gains": [
+          30,
+          -1510,
+          -45,
+          -25,
+          65,
+          -65
+        ]
+      },
+      "drop_b": {
+        "gain": -1530,
+        "score": 490540,
+        "period_scores": [
+          64265,
+          79590,
+          87815,
+          93075,
+          88950,
+          76845
+        ],
+        "period_gains": [
+          -465,
+          -1295,
+          -80,
+          160,
+          155,
+          -5
+        ]
+      }
+    }
+  ],
+  "description": "retrospective descriptive, labels used for subgroup description only; all single drop original 50 baseline 492070; six-block score not independent generalization; global linear residual not causal or test-based",
+  "no_training": true,
+  "no_test": true
+}

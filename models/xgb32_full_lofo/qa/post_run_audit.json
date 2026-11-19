@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "candidates": 32,
+  "all160_fits_revalidated": true,
+  "all_thresholds_metrics_recomputed": true,
+  "fixed_amount_ratio_removal": true,
+  "no_other_variables_tested": true,
+  "all_parameters_probability_ID_schema_hashes_verified": true,
+  "loss_ranking_cost_decomposition_verified": true,
+  "frozen_sources_unchanged": true,
+  "no_training": true,
+  "no_official_test": true
+}

@@ -1,0 +1,32 @@
+{
+  "name": "long48h",
+  "k": 5,
+  "fit_n": 1161367,
+  "fit_seconds": 60.659452199999805,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "4b23e5ae0f036e5f8ac7b912fc702defcaa3df00145287ff876f2af8be15e3b7",
+  "schema_sha256": "3bd3fe66a9f12c38b7b3760eb90749a429179edd535d066e713674b2f0751d63",
+  "native_sha256": "c13a2312a2ac1ebd465593f173c26cc23dac173adf5b2f135f62680cd371e629"
+}

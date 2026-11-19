@@ -1,0 +1,22 @@
+{
+  "all_passed": true,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday"
+  ],
+  "baseline_inputs": 33,
+  "baseline_score_exact": 260415,
+  "candidates": [
+    "home_merchant_km",
+    "count_1h",
+    "personal_amt_z",
+    "global_state_share_1d",
+    "gap_recent_activity_scale",
+    "hour_sin"
+  ],
+  "candidate_inputs": 32,
+  "new_fits": 30,
+  "baseline5_fits_reused": true,
+  "no_other_variables_tested": true,
+  "no_official_test": true
+}

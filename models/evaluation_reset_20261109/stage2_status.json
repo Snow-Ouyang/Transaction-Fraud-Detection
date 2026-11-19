@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "new_final_fits": 1,
+  "coverage_models_trained": 0,
+  "stage3_started": false,
+  "corrected_submission": "outputs\\submission_sequence32_identityfix_20261109\\submission_xgboost32_identityfix_ready.csv",
+  "public_champion": 151190,
+  "corrected_public_score": null,
+  "production_adoption": false
+}

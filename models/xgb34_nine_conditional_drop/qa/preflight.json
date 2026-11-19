@@ -1,0 +1,22 @@
+{
+  "all_passed": true,
+  "fixed_removed": "amount_to_past_mean",
+  "baseline_inputs": 34,
+  "baseline_score_exact": 260200,
+  "candidates": [
+    "hour_sin",
+    "gap_recent_activity_scale",
+    "global_state_share_1d",
+    "weekday",
+    "merchant_speed_kmh",
+    "personal_amt_z",
+    "logamt_vs_global_category_7d",
+    "count_1h",
+    "home_merchant_km"
+  ],
+  "candidate_inputs": 33,
+  "new_fits": 45,
+  "baseline5_fits_reused": true,
+  "no_other_variables_tested": true,
+  "no_official_test": true
+}

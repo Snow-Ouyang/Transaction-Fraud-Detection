@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "brute_force_points": 47,
+  "features_per_point": 35,
+  "same_second_points": 11,
+  "synthetic_tests": "cold-start, same-second order invariance, future-prefix invariance, boundaries, label whitelist"
+}

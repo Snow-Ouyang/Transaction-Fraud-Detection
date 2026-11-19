@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 15,
+  "reused_fits": 5,
+  "baseline_reproduced": true,
+  "source_hashes": true,
+  "native_parameters": true,
+  "ID_alignment": true
+}

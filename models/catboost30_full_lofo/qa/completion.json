@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "new_fits": 155,
+  "drop_candidates": 30,
+  "source_hashes_fixed": true,
+  "parameters_native_prob_ID_schema_verified": true,
+  "prior_only_thresholds": true,
+  "no_official_test": true
+}

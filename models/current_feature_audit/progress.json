@@ -1,0 +1,13 @@
+{
+  "stage": "paused_by_user; all single-drop training stopped",
+  "completed_new_fits": 42,
+  "updated_utc": "2026-10-25T01:36:03.192632+00:00",
+  "planned_new_fits": 474,
+  "current_run": "catboost__drop__new_merchant",
+  "status": "paused_by_user",
+  "paused_utc": "2026-10-25T01:39:41.284619+00:00",
+  "reason": "User explicitly interrupted all single-drop experiments; joint correlation/near-constant pruning replaces it.",
+  "controller_pid47900_verified_absent": true,
+  "no_orphan_workers_found": true,
+  "no_automatic_resume": true
+}

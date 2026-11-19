@@ -1,0 +1,21 @@
+{
+  "status": "complete;45 fits and post-run audit passed",
+  "baseline_inputs": 31,
+  "baseline_local_score": 260410,
+  "candidates": 9,
+  "new_fits": 45,
+  "workers": 6,
+  "threads": 4,
+  "fixed_removed": [
+    "amount_to_past_mean",
+    "weekday",
+    "count_1h",
+    "category_mean_to_recent_mean"
+  ],
+  "do_not_duplicate": true,
+  "no_prediction_or_submission": true,
+  "controller_session": 24026,
+  "command": "C:/ProgramData/anaconda3/python.exe -u models/xgb31_nine_conditional_drop/run_drop.py",
+  "completed_utc": "2026-10-26T05:05:25.325648+00:00",
+  "post_run_audit_passed": true
+}

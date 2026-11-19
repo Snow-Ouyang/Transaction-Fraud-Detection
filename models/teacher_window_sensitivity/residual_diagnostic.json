@@ -1,0 +1,280 @@
+{
+  "common_misses_all_five": 7,
+  "baseline_misses": 10,
+  "baseline_misses_without_known_history": 1,
+  "baseline_misses_without_prior_flag": 4,
+  "records": [
+    {
+      "ID": 735243,
+      "fold": 3,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": null,
+      "baseline_flag_log_age": null,
+      "score_to_threshold": {
+        "baseline": 0.0028536028351637105,
+        "recent3": 0.00485049974736752,
+        "recent9": 0.0028536028351637105,
+        "recent12": 0.0028536028351637105,
+        "recent6": 0.0028536028351637105
+      },
+      "baseline_fold_threshold_lowering_gain": -34120
+    },
+    {
+      "ID": 818334,
+      "fold": 3,
+      "baseline_miss": false,
+      "missed_by": [
+        "recent3"
+      ],
+      "baseline_risk_strength": 3.8956384658813477,
+      "baseline_flag_log_age": 10.079161643981934,
+      "score_to_threshold": {
+        "baseline": 1.4257340073347862,
+        "recent3": 0.6934732579677662,
+        "recent9": 1.4257340073347862,
+        "recent12": 1.4257340073347862,
+        "recent6": 1.4257340073347862
+      },
+      "baseline_fold_threshold_lowering_gain": 0
+    },
+    {
+      "ID": 882001,
+      "fold": 3,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 3.8952600955963135,
+      "baseline_flag_log_age": 6.72022008895874,
+      "score_to_threshold": {
+        "baseline": 0.0016321733865695821,
+        "recent3": 0.000755622572554262,
+        "recent9": 0.0016321733865695821,
+        "recent12": 0.0016321733865695821,
+        "recent6": 0.0016321733865695821
+      },
+      "baseline_fold_threshold_lowering_gain": -51640
+    },
+    {
+      "ID": 882313,
+      "fold": 3,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 3.8952600955963135,
+      "baseline_flag_log_age": 5.176149845123291,
+      "score_to_threshold": {
+        "baseline": 0.005991688710944502,
+        "recent3": 0.0034316721988465813,
+        "recent9": 0.005991688710944502,
+        "recent12": 0.005991688710944502,
+        "recent6": 0.005991688710944502
+      },
+      "baseline_fold_threshold_lowering_gain": -19825
+    },
+    {
+      "ID": 945500,
+      "fold": 3,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 3.8963496685028076,
+      "baseline_flag_log_age": 6.770789623260498,
+      "score_to_threshold": {
+        "baseline": 0.04215048002481204,
+        "recent3": 0.018805402433813526,
+        "recent9": 0.04215048002481204,
+        "recent12": 0.04215048002481204,
+        "recent6": 0.04215048002481204
+      },
+      "baseline_fold_threshold_lowering_gain": -3780
+    },
+    {
+      "ID": 1053916,
+      "fold": 4,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 0.00014592955994885415,
+      "baseline_flag_log_age": null,
+      "score_to_threshold": {
+        "baseline": 0.8917644737390552,
+        "recent3": 1.9191485718192844,
+        "recent9": 0.7655938123496345,
+        "recent12": 0.8917644737390552,
+        "recent6": 0.7000896982619049
+      },
+      "baseline_fold_threshold_lowering_gain": 295
+    },
+    {
+      "ID": 1055641,
+      "fold": 4,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 0.00011516421363921836,
+      "baseline_flag_log_age": null,
+      "score_to_threshold": {
+        "baseline": 2.8355645042356428e-05,
+        "recent3": 6.467854207651323e-05,
+        "recent9": 2.6490703065614813e-05,
+        "recent12": 2.8355645042356428e-05,
+        "recent6": 2.9050011200412117e-05
+      },
+      "baseline_fold_threshold_lowering_gain": -315950
+    },
+    {
+      "ID": 1093522,
+      "fold": 4,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12"
+      ],
+      "baseline_risk_strength": 7.394040585495532e-05,
+      "baseline_flag_log_age": null,
+      "score_to_threshold": {
+        "baseline": 0.9183571286453971,
+        "recent3": 0.42307863284120606,
+        "recent9": 0.9183571286453971,
+        "recent12": 0.9183571286453971,
+        "recent6": 1.4768429209622487
+      },
+      "baseline_fold_threshold_lowering_gain": 145
+    },
+    {
+      "ID": 1124428,
+      "fold": 4,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 3.8952226638793945,
+      "baseline_flag_log_age": 7.987524509429932,
+      "score_to_threshold": {
+        "baseline": 0.6581399247713192,
+        "recent3": 1.199820870404748,
+        "recent9": 0.6581399247713192,
+        "recent12": 0.6581399247713192,
+        "recent6": 0.6330945828491831
+      },
+      "baseline_fold_threshold_lowering_gain": 390
+    },
+    {
+      "ID": 1144315,
+      "fold": 4,
+      "baseline_miss": false,
+      "missed_by": [
+        "recent3"
+      ],
+      "baseline_risk_strength": 2.0331060886383057,
+      "baseline_flag_log_age": 7.791522979736328,
+      "score_to_threshold": {
+        "baseline": 3.0810894052564803,
+        "recent3": 0.27410726770490923,
+        "recent9": 3.0810894052564803,
+        "recent12": 3.0810894052564803,
+        "recent6": 1.8421014915762481
+      },
+      "baseline_fold_threshold_lowering_gain": 0
+    },
+    {
+      "ID": 1272521,
+      "fold": 5,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 2.522493362426758,
+      "baseline_flag_log_age": 10.060319900512695,
+      "score_to_threshold": {
+        "baseline": 0.0893108640987834,
+        "recent3": 0.018012024669537312,
+        "recent9": 0.07175106409223486,
+        "recent12": 0.0893108640987834,
+        "recent6": 0.046494395809262706
+      },
+      "baseline_fold_threshold_lowering_gain": -605
+    },
+    {
+      "ID": 1298959,
+      "fold": 5,
+      "baseline_miss": false,
+      "missed_by": [
+        "recent3"
+      ],
+      "baseline_risk_strength": 3.8950586318969727,
+      "baseline_flag_log_age": 8.71751880645752,
+      "score_to_threshold": {
+        "baseline": 2.6108580568043616,
+        "recent3": 0.7929553754996954,
+        "recent9": 2.9481547407143704,
+        "recent12": 2.6108580568043616,
+        "recent6": 4.530451107209391
+      },
+      "baseline_fold_threshold_lowering_gain": 0
+    },
+    {
+      "ID": 1299334,
+      "fold": 5,
+      "baseline_miss": true,
+      "missed_by": [
+        "baseline",
+        "recent3",
+        "recent9",
+        "recent12",
+        "recent6"
+      ],
+      "baseline_risk_strength": 3.8950586318969727,
+      "baseline_flag_log_age": 9.476849555969238,
+      "score_to_threshold": {
+        "baseline": 0.05596372924078708,
+        "recent3": 0.04132920950955574,
+        "recent9": 0.09177690131344737,
+        "recent12": 0.05596372924078708,
+        "recent6": 0.07463228794528047
+      },
+      "baseline_fold_threshold_lowering_gain": -910
+    }
+  ],
+  "interpretation": "Label-informed residual diagnostic only. Hypothetical threshold lowering evaluated on the same target quarter is an oracle diagnostic, not a deployable calibration rule."
+}

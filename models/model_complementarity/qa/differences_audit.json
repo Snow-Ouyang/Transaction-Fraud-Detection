@@ -1,0 +1,48 @@
+{
+  "all_passed": true,
+  "source_hashes": true,
+  "original_peer46_feature_hashes_exact": true,
+  "new_peer_fits": 5,
+  "reused_xgb_fits": 5,
+  "independent_unique_group_threshold_audit": [
+    {
+      "block": 3,
+      "model": "xgb",
+      "best_score": 164435,
+      "unique_groups": 483746
+    },
+    {
+      "block": 3,
+      "model": "peer",
+      "best_score": 155695,
+      "unique_groups": 500685
+    },
+    {
+      "block": 4,
+      "model": "xgb",
+      "best_score": 257930,
+      "unique_groups": 751248
+    },
+    {
+      "block": 4,
+      "model": "peer",
+      "best_score": 246925,
+      "unique_groups": 797260
+    },
+    {
+      "block": 5,
+      "model": "xgb",
+      "best_score": 347840,
+      "unique_groups": 909680
+    },
+    {
+      "block": 5,
+      "model": "peer",
+      "best_score": 334710,
+      "unique_groups": 979061
+    }
+  ],
+  "confusion_decomposition": true,
+  "paired_cost_exact": true,
+  "no_blend_evaluated": true
+}

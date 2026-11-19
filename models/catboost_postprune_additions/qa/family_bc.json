@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "family": "bc",
+  "hashes": {
+    "bc1_peer__rel_category_1d_z10": "d7aa63f8c70e41983a16460b901b6a1dc7b134c5525dda34f589fb5d31b3b589",
+    "bc2_personal_night_share_stress_current_x5": "a79962f38bd6235e855ac4d64eb28dd7a900a4359ab6029754dfe65d5e73c064"
+  },
+  "historical_NPY_exact": true,
+  "real_reference_IDs": [
+    0,
+    1,
+    11458,
+    11459,
+    16456,
+    16457,
+    205965,
+    237065,
+    583210,
+    730619,
+    1119810,
+    1402995
+  ],
+  "mature_prefix_rows": [
+    1087035,
+    1315218
+  ]
+}

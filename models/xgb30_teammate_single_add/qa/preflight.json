@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "baseline_exact": 260755,
+  "inputs": 30,
+  "add_inputs": 31,
+  "new_fits": 240,
+  "reused_baseline": 5,
+  "workers": 1,
+  "threads": 4,
+  "teammate_candidates": 48,
+  "prior_only": true,
+  "no_test": true
+}

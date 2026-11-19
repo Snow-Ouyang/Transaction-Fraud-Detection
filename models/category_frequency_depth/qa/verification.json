@@ -1,0 +1,6 @@
+{
+  "all_passed": true,
+  "folds_checked": 21,
+  "prediction_rows_checked": 4425589,
+  "checks": "Frozen hashes, fixed ordered features, exact declared hyperparameters, fit row counts, score IDs, calibration thresholds, confusion counts and utility."
+}

@@ -1,0 +1,33 @@
+{
+  "stage": "teacher",
+  "name": "lambda20",
+  "k": 4,
+  "fit_n": 979566,
+  "fit_seconds": 63.29349959999672,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 20,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "94c6642cd0b041f3b4063cf5e0e811fedaaff9e07fe0c17523060a31fe5b962b",
+  "schema_sha256": "04999ed6f9338b159d706201fc0163ce7ad8d6b305ff7115afc82c2fdaea08d3",
+  "native_sha256": "469eeaa312a0b2557060ec5b303ff1509eaa0ce5b461683945cd311701ea0d5f"
+}

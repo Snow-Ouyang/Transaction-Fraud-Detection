@@ -1,0 +1,377 @@
+{
+  "halves": {
+    "2024H1": {
+      "full": {
+        "removed": 41,
+        "persons": 10,
+        "border_removed": 0,
+        "score": 172080,
+        "fn": 0,
+        "fp": 34,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 41,
+        "new_fn": 0,
+        "delta": 205,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 19,
+        "persons": 4,
+        "border_removed": 0,
+        "score": 171970,
+        "fn": 0,
+        "fp": 56,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 19,
+        "new_fn": 0,
+        "delta": 95,
+        "border_new_fn": 0
+      },
+      "protected": 22,
+      "three_day": [
+        {
+          "person": "4654876037380743981",
+          "frauds": 9,
+          "baseline_flagged": 9,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        },
+        {
+          "person": "8944275745258311147",
+          "frauds": 7,
+          "baseline_flagged": 7,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        },
+        {
+          "person": "11559787524914990162",
+          "frauds": 8,
+          "baseline_flagged": 8,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        },
+        {
+          "person": "15372321619372931965",
+          "frauds": 9,
+          "baseline_flagged": 9,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        }
+      ]
+    },
+    "2024H2": {
+      "full": {
+        "removed": 8,
+        "persons": 3,
+        "border_removed": 0,
+        "score": 188625,
+        "fn": 0,
+        "fp": 35,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 8,
+        "new_fn": 0,
+        "delta": 40,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 0,
+        "persons": 0,
+        "border_removed": 0,
+        "score": 188585,
+        "fn": 0,
+        "fp": 43,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "border_new_fn": 0
+      },
+      "protected": 8,
+      "three_day": []
+    },
+    "2025H1": {
+      "full": {
+        "removed": 20,
+        "persons": 8,
+        "border_removed": 0,
+        "score": 168515,
+        "fn": 0,
+        "fp": 17,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 20,
+        "new_fn": 0,
+        "delta": 100,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 0,
+        "persons": 0,
+        "border_removed": 0,
+        "score": 168415,
+        "fn": 0,
+        "fp": 37,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "border_new_fn": 0
+      },
+      "protected": 20,
+      "three_day": []
+    }
+  },
+  "quarters": {
+    "2024Q1": {
+      "full": {
+        "removed": 8,
+        "persons": 4,
+        "border_removed": 0,
+        "score": 81935,
+        "fn": 0,
+        "fp": 3,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 8,
+        "new_fn": 0,
+        "delta": 40,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 5,
+        "persons": 2,
+        "border_removed": 0,
+        "score": 81920,
+        "fn": 0,
+        "fp": 6,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 5,
+        "new_fn": 0,
+        "delta": 25,
+        "border_new_fn": 0
+      },
+      "protected": 3,
+      "three_day": [
+        {
+          "person": "4654876037380743981",
+          "frauds": 9,
+          "baseline_flagged": 9,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        },
+        {
+          "person": "8944275745258311147",
+          "frauds": 7,
+          "baseline_flagged": 7,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        },
+        {
+          "person": "11559787524914990162",
+          "frauds": 8,
+          "baseline_flagged": 8,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        },
+        {
+          "person": "15372321619372931965",
+          "frauds": 9,
+          "baseline_flagged": 9,
+          "located": 0,
+          "full_removed": 0,
+          "guard_removed": 0
+        }
+      ]
+    },
+    "2024Q2": {
+      "full": {
+        "removed": 33,
+        "persons": 6,
+        "border_removed": 0,
+        "score": 90145,
+        "fn": 0,
+        "fp": 31,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 33,
+        "new_fn": 0,
+        "delta": 165,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 14,
+        "persons": 2,
+        "border_removed": 0,
+        "score": 90050,
+        "fn": 0,
+        "fp": 50,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 14,
+        "new_fn": 0,
+        "delta": 70,
+        "border_new_fn": 0
+      },
+      "protected": 19,
+      "three_day": []
+    },
+    "2024Q3": {
+      "full": {
+        "removed": 6,
+        "persons": 2,
+        "border_removed": 0,
+        "score": 93845,
+        "fn": 0,
+        "fp": 21,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 6,
+        "new_fn": 0,
+        "delta": 30,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 0,
+        "persons": 0,
+        "border_removed": 0,
+        "score": 93815,
+        "fn": 0,
+        "fp": 27,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "border_new_fn": 0
+      },
+      "protected": 6,
+      "three_day": []
+    },
+    "2024Q4": {
+      "full": {
+        "removed": 2,
+        "persons": 1,
+        "border_removed": 0,
+        "score": 94780,
+        "fn": 0,
+        "fp": 14,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 2,
+        "new_fn": 0,
+        "delta": 10,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 0,
+        "persons": 0,
+        "border_removed": 0,
+        "score": 94770,
+        "fn": 0,
+        "fp": 16,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "border_new_fn": 0
+      },
+      "protected": 2,
+      "three_day": []
+    },
+    "2025Q1": {
+      "full": {
+        "removed": 17,
+        "persons": 5,
+        "border_removed": 0,
+        "score": 90545,
+        "fn": 0,
+        "fp": 11,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 17,
+        "new_fn": 0,
+        "delta": 85,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 0,
+        "persons": 0,
+        "border_removed": 0,
+        "score": 90460,
+        "fn": 0,
+        "fp": 28,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "border_new_fn": 0
+      },
+      "protected": 17,
+      "three_day": []
+    },
+    "2025Q2": {
+      "full": {
+        "removed": 3,
+        "persons": 3,
+        "border_removed": 0,
+        "score": 77970,
+        "fn": 0,
+        "fp": 6,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 3,
+        "new_fn": 0,
+        "delta": 15,
+        "border_new_fn": 0
+      },
+      "guard": {
+        "removed": 0,
+        "persons": 0,
+        "border_removed": 0,
+        "score": 77955,
+        "fn": 0,
+        "fp": 9,
+        "saved_fn": 0,
+        "added_fp": 0,
+        "removed_fp": 0,
+        "new_fn": 0,
+        "delta": 0,
+        "border_new_fn": 0
+      },
+      "protected": 3,
+      "three_day": []
+    }
+  },
+  "test": {
+    "full": {
+      "removed": 49,
+      "persons": 24,
+      "border_removed": 0
+    },
+    "guard": {
+      "removed": 7,
+      "persons": 5,
+      "border_removed": 0
+    },
+    "protected": 42
+  },
+  "sha256": {
+    "full": "48265afba0f7f83c4017ee544b55c302f31b33f6254b99efa27061fe746944ec",
+    "guard": "ef0550eb0d9df6393117c669808012296257764e2312e947aecdafe857c28639"
+  }
+}

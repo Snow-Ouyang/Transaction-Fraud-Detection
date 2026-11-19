@@ -1,0 +1,921 @@
+{
+  "declared": [
+    {
+      "name": "n2_person_cat_weekday_logcount",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "logcount"
+    },
+    {
+      "name": "n2_person_cat_weekday_shrunk_logratio",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "shrunk_logratio"
+    },
+    {
+      "name": "n2_person_cat_weekday_shrunk_z",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "shrunk_z"
+    },
+    {
+      "name": "n2_person_cat_weekday_log_recency",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "log_recency"
+    },
+    {
+      "name": "n2_person_cat_weekday_logcount7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "logcount7"
+    },
+    {
+      "name": "n2_person_cat_weekday_share7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "share7"
+    },
+    {
+      "name": "n2_person_cat_weekday_shrunk_logratio7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "shrunk_logratio7"
+    },
+    {
+      "name": "n2_person_merchant_weekend_logcount",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "logcount"
+    },
+    {
+      "name": "n2_person_merchant_weekend_shrunk_logratio",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "shrunk_logratio"
+    },
+    {
+      "name": "n2_person_merchant_weekend_shrunk_z",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "shrunk_z"
+    },
+    {
+      "name": "n2_person_merchant_weekend_log_recency",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "log_recency"
+    },
+    {
+      "name": "n2_person_merchant_weekend_logcount7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "logcount7"
+    },
+    {
+      "name": "n2_person_merchant_weekend_share7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "share7"
+    },
+    {
+      "name": "n2_person_merchant_weekend_shrunk_logratio7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "shrunk_logratio7"
+    },
+    {
+      "name": "n2_global_cat_weekday_mean_logratio7",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "mean_logratio7"
+    },
+    {
+      "name": "n2_global_cat_weekday_z7",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "z7"
+    },
+    {
+      "name": "n2_global_cat_weekday_mean_logratio30",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "mean_logratio30"
+    },
+    {
+      "name": "n2_global_cat_weekday_z30",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "z30"
+    },
+    {
+      "name": "n2_global_cat_weekday_rate7_vs23",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "rate7_vs23"
+    },
+    {
+      "name": "n2_global_cell_band_mean_logratio7",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "mean_logratio7"
+    },
+    {
+      "name": "n2_global_cell_band_z7",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "z7"
+    },
+    {
+      "name": "n2_global_cell_band_mean_logratio30",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "mean_logratio30"
+    },
+    {
+      "name": "n2_global_cell_band_z30",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "z30"
+    },
+    {
+      "name": "n2_global_cell_band_rate7_vs23",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "rate7_vs23"
+    },
+    {
+      "name": "n2_robust20_median_logratio",
+      "family": "robust",
+      "k": 20,
+      "metric": "median_logratio"
+    },
+    {
+      "name": "n2_robust20_median_relative",
+      "family": "robust",
+      "k": 20,
+      "metric": "median_relative"
+    },
+    {
+      "name": "n2_robust20_iqr_z",
+      "family": "robust",
+      "k": 20,
+      "metric": "iqr_z"
+    },
+    {
+      "name": "n2_robust20_iqr_relative",
+      "family": "robust",
+      "k": 20,
+      "metric": "iqr_relative"
+    },
+    {
+      "name": "n2_robust20_percentile",
+      "family": "robust",
+      "k": 20,
+      "metric": "percentile"
+    },
+    {
+      "name": "n2_robust20_above_q90",
+      "family": "robust",
+      "k": 20,
+      "metric": "above_q90"
+    },
+    {
+      "name": "n2_robust50_median_logratio",
+      "family": "robust",
+      "k": 50,
+      "metric": "median_logratio"
+    },
+    {
+      "name": "n2_robust50_median_relative",
+      "family": "robust",
+      "k": 50,
+      "metric": "median_relative"
+    },
+    {
+      "name": "n2_robust50_iqr_z",
+      "family": "robust",
+      "k": 50,
+      "metric": "iqr_z"
+    },
+    {
+      "name": "n2_robust50_iqr_relative",
+      "family": "robust",
+      "k": 50,
+      "metric": "iqr_relative"
+    },
+    {
+      "name": "n2_robust50_percentile",
+      "family": "robust",
+      "k": 50,
+      "metric": "percentile"
+    },
+    {
+      "name": "n2_robust50_above_q90",
+      "family": "robust",
+      "k": 50,
+      "metric": "above_q90"
+    },
+    {
+      "name": "n2_robust100_median_logratio",
+      "family": "robust",
+      "k": 100,
+      "metric": "median_logratio"
+    },
+    {
+      "name": "n2_robust100_median_relative",
+      "family": "robust",
+      "k": 100,
+      "metric": "median_relative"
+    },
+    {
+      "name": "n2_robust100_iqr_z",
+      "family": "robust",
+      "k": 100,
+      "metric": "iqr_z"
+    },
+    {
+      "name": "n2_robust100_iqr_relative",
+      "family": "robust",
+      "k": 100,
+      "metric": "iqr_relative"
+    },
+    {
+      "name": "n2_robust100_percentile",
+      "family": "robust",
+      "k": 100,
+      "metric": "percentile"
+    },
+    {
+      "name": "n2_robust100_above_q90",
+      "family": "robust",
+      "k": 100,
+      "metric": "above_q90"
+    },
+    {
+      "name": "n2_sequence_category_transition_surprise",
+      "family": "transition",
+      "metric": "category_transition_surprise"
+    },
+    {
+      "name": "n2_sequence_category_repeat_run",
+      "family": "transition",
+      "metric": "category_repeat_run"
+    },
+    {
+      "name": "n2_sequence_merchant_repeat_run",
+      "family": "transition",
+      "metric": "merchant_repeat_run"
+    },
+    {
+      "name": "n2_sequence_amount_up_run",
+      "family": "transition",
+      "metric": "amount_up_run"
+    },
+    {
+      "name": "n2_sequence_log_gap_vs_median20",
+      "family": "transition",
+      "metric": "log_gap_vs_median20"
+    }
+  ],
+  "retained": [
+    {
+      "name": "n2_person_cat_weekday_logcount",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "logcount",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_cat_weekday_logcount.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_person_cat_weekday_shrunk_logratio",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "shrunk_logratio",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_cat_weekday_shrunk_logratio.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_person_cat_weekday_shrunk_z",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "shrunk_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_cat_weekday_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_person_cat_weekday_log_recency",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "log_recency",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_cat_weekday_log_recency.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.06600375197078252
+    },
+    {
+      "name": "n2_person_cat_weekday_logcount7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "logcount7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_cat_weekday_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_person_cat_weekday_share7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "share7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_cat_weekday_share7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_person_cat_weekday_shrunk_logratio7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "category",
+        "weekday"
+      ],
+      "metric": "shrunk_logratio7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_cat_weekday_shrunk_logratio7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_person_merchant_weekend_logcount",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "logcount",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_merchant_weekend_logcount.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_person_merchant_weekend_shrunk_logratio",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "shrunk_logratio",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_merchant_weekend_shrunk_logratio.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_person_merchant_weekend_shrunk_z",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "shrunk_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_merchant_weekend_shrunk_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_person_merchant_weekend_log_recency",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "log_recency",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_merchant_weekend_log_recency.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.5174840127840706
+    },
+    {
+      "name": "n2_person_merchant_weekend_logcount7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "logcount7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_merchant_weekend_logcount7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_person_merchant_weekend_share7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "share7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_merchant_weekend_share7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_person_merchant_weekend_shrunk_logratio7",
+      "family": "conditional_new",
+      "keys": [
+        "customer_key",
+        "merchant",
+        "weekend"
+      ],
+      "metric": "shrunk_logratio7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_person_merchant_weekend_shrunk_logratio7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_global_cat_weekday_mean_logratio7",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "mean_logratio7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cat_weekday_mean_logratio7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.001141842172037554
+    },
+    {
+      "name": "n2_global_cat_weekday_z7",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "z7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cat_weekday_z7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.001141842172037554
+    },
+    {
+      "name": "n2_global_cat_weekday_mean_logratio30",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "mean_logratio30",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cat_weekday_mean_logratio30.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0002537427048972342
+    },
+    {
+      "name": "n2_global_cat_weekday_z30",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "z30",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cat_weekday_z30.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0002537427048972342
+    },
+    {
+      "name": "n2_global_cat_weekday_rate7_vs23",
+      "family": "global_new",
+      "keys": [
+        "category",
+        "weekday"
+      ],
+      "metric": "rate7_vs23",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cat_weekday_rate7_vs23.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_global_cell_band_mean_logratio7",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "mean_logratio7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cell_band_mean_logratio7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0929125956168086
+    },
+    {
+      "name": "n2_global_cell_band_z7",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "z7",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cell_band_z7.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0929125956168086
+    },
+    {
+      "name": "n2_global_cell_band_mean_logratio30",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "mean_logratio30",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cell_band_mean_logratio30.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.01836641016795486
+    },
+    {
+      "name": "n2_global_cell_band_z30",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "z30",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cell_band_z30.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.01836641016795486
+    },
+    {
+      "name": "n2_global_cell_band_rate7_vs23",
+      "family": "global_new",
+      "keys": [
+        "cell",
+        "band"
+      ],
+      "metric": "rate7_vs23",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_global_cell_band_rate7_vs23.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0
+    },
+    {
+      "name": "n2_robust20_median_logratio",
+      "family": "robust",
+      "k": 20,
+      "metric": "median_logratio",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust20_median_logratio.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust20_median_relative",
+      "family": "robust",
+      "k": 20,
+      "metric": "median_relative",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust20_median_relative.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust20_iqr_z",
+      "family": "robust",
+      "k": 20,
+      "metric": "iqr_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust20_iqr_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust20_iqr_relative",
+      "family": "robust",
+      "k": 20,
+      "metric": "iqr_relative",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust20_iqr_relative.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust20_percentile",
+      "family": "robust",
+      "k": 20,
+      "metric": "percentile",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust20_percentile.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust20_above_q90",
+      "family": "robust",
+      "k": 20,
+      "metric": "above_q90",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust20_above_q90.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust50_median_logratio",
+      "family": "robust",
+      "k": 50,
+      "metric": "median_logratio",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust50_median_logratio.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust50_median_relative",
+      "family": "robust",
+      "k": 50,
+      "metric": "median_relative",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust50_median_relative.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust50_iqr_z",
+      "family": "robust",
+      "k": 50,
+      "metric": "iqr_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust50_iqr_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust50_iqr_relative",
+      "family": "robust",
+      "k": 50,
+      "metric": "iqr_relative",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust50_iqr_relative.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust50_percentile",
+      "family": "robust",
+      "k": 50,
+      "metric": "percentile",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust50_percentile.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust50_above_q90",
+      "family": "robust",
+      "k": 50,
+      "metric": "above_q90",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust50_above_q90.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust100_median_logratio",
+      "family": "robust",
+      "k": 100,
+      "metric": "median_logratio",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust100_median_logratio.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust100_median_relative",
+      "family": "robust",
+      "k": 100,
+      "metric": "median_relative",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust100_median_relative.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust100_iqr_z",
+      "family": "robust",
+      "k": 100,
+      "metric": "iqr_z",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust100_iqr_z.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust100_iqr_relative",
+      "family": "robust",
+      "k": 100,
+      "metric": "iqr_relative",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust100_iqr_relative.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust100_percentile",
+      "family": "robust",
+      "k": 100,
+      "metric": "percentile",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust100_percentile.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_robust100_above_q90",
+      "family": "robust",
+      "k": 100,
+      "metric": "above_q90",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_robust100_above_q90.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_sequence_category_transition_surprise",
+      "family": "transition",
+      "metric": "category_transition_surprise",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_sequence_category_transition_surprise.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.000784036447716173
+    },
+    {
+      "name": "n2_sequence_category_repeat_run",
+      "family": "transition",
+      "metric": "category_repeat_run",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_sequence_category_repeat_run.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_sequence_merchant_repeat_run",
+      "family": "transition",
+      "metric": "merchant_repeat_run",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_sequence_merchant_repeat_run.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_sequence_amount_up_run",
+      "family": "transition",
+      "metric": "amount_up_run",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_sequence_amount_up_run.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0007833236873091584
+    },
+    {
+      "name": "n2_sequence_log_gap_vs_median20",
+      "family": "transition",
+      "metric": "log_gap_vs_median20",
+      "path": "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb_overnight_features\\batch2\\columns\\n2_sequence_log_gap_vs_median20.npy",
+      "dtype": "float32",
+      "categorical": false,
+      "missing_fraction": 0.0015666473746183168
+    }
+  ],
+  "excluded": []
+}

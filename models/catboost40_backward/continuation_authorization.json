@@ -1,0 +1,18 @@
+{
+  "user_request": "在CatBoost做完精简删除后，单加名单除XGBoost比CatBoost多的变量，还加入历史特征搜索对XGBoost有提升但未达200的变量。",
+  "supersedes": "Prior defer-additions restriction applies only while backward deletion is still running;post-prune independent additions now explicitly authorized.",
+  "backward_code_unchanged": true,
+  "stage_prerequisite": "Actual step-loss stopping and independent full-path QA,not a budget stop",
+  "post_prune_directory": "models/catboost_postprune_additions",
+  "weak_candidate_count": 17,
+  "catalog_sha256": "00885d4852123692422e2a4eebdea5ce0fe6b5f8dd0a8f843de5d5ec68ef6f61",
+  "currentXGB_union_initial_count": 27,
+  "final_pool_frozen_only_after_pruning": true,
+  "baseline": "final slim model,not silent best-score path substitution",
+  "no_cumulative_addition": false,
+  "greedy_single_addition": true,
+  "min_step_gain": 200,
+  "retest_all_remaining_each_round": true,
+  "stop_below200": true,
+  "followup_interval_minutes": 40
+}

@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "candidates": 34,
+  "new_fits": 170,
+  "fixed_parameters_verified": true,
+  "all_probability_and_native_hashes_verified": true,
+  "common_outer_IDs_verified": true,
+  "threshold_labels_strictly_prior": true,
+  "no_official_test": true
+}

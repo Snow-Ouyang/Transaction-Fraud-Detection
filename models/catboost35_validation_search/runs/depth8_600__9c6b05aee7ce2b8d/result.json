@@ -1,0 +1,60 @@
+{
+  "job": {
+    "run_id": "depth8_600__9c6b05aee7ce2b8d",
+    "config": {
+      "id": "depth8_600",
+      "depth": 8,
+      "iterations": 600,
+      "l2_leaf_reg": 30,
+      "learning_rate": 0.05
+    },
+    "spec": {
+      "kind": "prefix",
+      "k": 3
+    },
+    "split_sha256": "9c6b05aee7ce2b8d995e8176a74d918c76f5a629d1160735d11274904d2ed19d"
+  },
+  "parameters": {
+    "learning_rate": 0.05,
+    "loss_function": "Logloss",
+    "boosting_type": "Plain",
+    "has_time": true,
+    "counter_calc_method": "SkipTest",
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "depth": 8,
+    "iterations": 600,
+    "l2_leaf_reg": 30,
+    "random_seed": 7406
+  },
+  "actual_constructor": {
+    "iterations": 600,
+    "learning_rate": 0.05,
+    "depth": 8,
+    "l2_leaf_reg": 30,
+    "loss_function": "Logloss",
+    "counter_calc_method": "SkipTest",
+    "thread_count": 4,
+    "random_seed": 7406,
+    "verbose": false,
+    "has_time": true,
+    "allow_writing_files": false,
+    "boosting_type": "Plain",
+    "task_type": "CPU",
+    "cat_features": [
+      "hour"
+    ]
+  },
+  "tree_count": 600,
+  "fit_n": 682991,
+  "score_n": 296575,
+  "score_sha256": "1b9c78d65562ef2b2b0458ac09b986acfe2aec90969ce7c1ded4974cb5940ce0",
+  "schema_sha256": "4bc7edaaf1011e882faf2ecc64ca3de0bd513cf3f23aab47b4305ac0ec14d262",
+  "native_sha256": "d881e6f0b1a79d881ce49ad294d5e45e91ee59fca7143c6f9b059122479869c5",
+  "training_seconds": 137.41091799999413,
+  "inference_seconds": 0.1654755000199657,
+  "fold_wall_seconds": 138.50925540000026,
+  "started_utc": "2026-10-27T17:07:56.528123+00:00",
+  "ended_utc": "2026-10-27T17:10:15.037392+00:00"
+}

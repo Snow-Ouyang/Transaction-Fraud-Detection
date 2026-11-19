@@ -1,0 +1,32 @@
+{
+  "name": "decay6h",
+  "k": 1,
+  "fit_n": 182306,
+  "fit_seconds": 9.85325940000007,
+  "parameters": {
+    "learning_rate": 0.05,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "n_jobs": 4,
+    "enable_categorical": true,
+    "max_cat_to_onehot": 4,
+    "max_cat_threshold": 64,
+    "max_bin": 256,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "scale_pos_weight": 1.0,
+    "verbosity": 1,
+    "max_depth": 5,
+    "n_estimators": 800,
+    "reg_lambda": 5,
+    "min_child_weight": 1,
+    "random_state": 7406
+  },
+  "score_sha256": "77acc741a5c1a33d0093271ebbc6b4f24f84e02b3aeef5a0add2a13025b1c5b6",
+  "schema_sha256": "ca77205c2e57324747638b547638f8e607d2c56561f7862ee6e02b750a23d56d",
+  "native_sha256": "2d9d67ae3bde4acdd77854c6d179cf3c4f50e26b65e9c56a3dd0052bcc990dc9"
+}

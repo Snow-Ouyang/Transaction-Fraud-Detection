@@ -1,0 +1,18 @@
+{
+  "stage": "complete; awaiting independent audit",
+  "round": 9,
+  "current_inputs": 32,
+  "accepted_deletions": [
+    "distinct_merchants_1h",
+    "count_1h",
+    "peer__rel_merchant_1d",
+    "personal_sum_24h",
+    "amount_to_mean_7d",
+    "hour_sin",
+    "hour_unusualness",
+    "amt"
+  ],
+  "completed_own_fits": 1610,
+  "reused_source_fits": 15,
+  "updated_utc": "2026-10-27T10:35:25.271255+00:00"
+}

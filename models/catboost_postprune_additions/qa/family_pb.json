@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "family": "pb",
+  "hashes": {
+    "pb_demographic_category_diversity5_z": "b4ff834a25b4953f56c9c481e3c974d8226ece39bdd47f3a8ac1fc0a7fba6383",
+    "pb_occupation_short_amount_regime_delta": "10fd2cd969a56b1e64a2098f0d872bac19ffeaaa4c62025347b2a448b8a8e7df"
+  },
+  "historical_NPY_exact": true,
+  "real_reference_IDs": [
+    0,
+    1,
+    11458,
+    11459,
+    16456,
+    16457,
+    205965,
+    237065,
+    583210,
+    730619,
+    1119810,
+    1402995
+  ],
+  "mature_prefix_rows": [
+    1087035,
+    1315218
+  ]
+}

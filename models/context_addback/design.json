@@ -1,0 +1,18 @@
+{
+  "status": "queued until earlier_engineering_ablation QA and selection finish",
+  "workers": 6,
+  "baseline": "Lock current round selected_models.json after all114 fits and QA; no extra greedy deletion.",
+  "origins": [
+    "models/context_ablation",
+    "models/earlier_engineering_ablation"
+  ],
+  "eligibility": "Family-specific single deletion near_zero=True under its original comparison, AND feature absent from newly locked selected model. No restoration of already-present inputs.",
+  "near_zero": {
+    "mean_absolute_change_max": 5,
+    "each_window_absolute_change_max": 10
+  },
+  "branches": "Each eligible feature alone; eligible sets jointly by source round; all eligible features from both rounds jointly. Deduplicate identical feature sets; no exhaustive subsets or adaptive unions.",
+  "stable_increment": "Mean gain>5 score/10000 and >=2/3 windows improve; report all window gains, pooled score and near-zero too. Practical criteria, not statistical significance.",
+  "fixed": "Unweighted hyperparameters/seeds/folds/fit-only vocab/prior calibration unchanged.6 workers x4 model threads. Baselines reused.",
+  "boundaries": "No intermediate score inspection. No Kaggle/test/upload/push/HPO/sealing. Do not infer joint value by summing single effects."
+}

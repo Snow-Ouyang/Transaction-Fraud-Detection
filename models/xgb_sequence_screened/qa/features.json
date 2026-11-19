@@ -1,0 +1,19 @@
+{
+  "all_passed": true,
+  "rows": 1402996,
+  "declared": 16,
+  "retained": 16,
+  "excluded": [],
+  "synthetic_rows": 70,
+  "independent_points": 32,
+  "real_same_second_points": 6,
+  "mature_prefix_rows": [
+    1161367,
+    1315218
+  ],
+  "label_input_rejected": true,
+  "no_infinity": true,
+  "full_training_correlation_gate": true,
+  "threshold": 0.95,
+  "no_official_test": true
+}

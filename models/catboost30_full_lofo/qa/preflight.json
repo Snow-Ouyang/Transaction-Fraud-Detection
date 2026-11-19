@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "inputs": 30,
+  "dropped_inputs": 29,
+  "configurations": 31,
+  "new_fits": 155,
+  "prior_only_fit_and_calibration": true,
+  "highest_score_catboost_param_source_verified": true,
+  "shared_xgb30_features_order": true,
+  "fit_only_vocab": true,
+  "no_official_test": true
+}

@@ -1,0 +1,6329 @@
+{
+  "threshold": 0.95,
+  "rows": 1402996,
+  "baseline_features": [
+    "amt",
+    "hour",
+    "past_count",
+    "gap_seconds",
+    "count_24h",
+    "merchant",
+    "amount_to_mean_7d",
+    "mean_7d_to_past_mean",
+    "category_past_share",
+    "amount_excess_recent7d",
+    "hour_activity_acceleration",
+    "gap_recent_activity_scale",
+    "category_history_count",
+    "hour_sin",
+    "hour_cos",
+    "logamt_vs_global_category_7d",
+    "personal_sum_24h",
+    "amt_over_personal_max",
+    "personal_std_prior",
+    "personal_ncat_24h",
+    "personal_night_share",
+    "home_merchant_km",
+    "previous_merchant_km",
+    "merchant_speed_kmh",
+    "global_state_share_1d",
+    "peer__rel_category_1d",
+    "nf_seq_last5_category_diversity",
+    "nf_last5_mean_regime",
+    "nf_seq_previous_amount_z",
+    "bc3_category_past_share_transition_context_z"
+  ],
+  "methods": [
+    "absPearson",
+    "absSpearman",
+    "categorical_eta"
+  ],
+  "records": [
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.019817781116118222
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.06312715606429264
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.2030048408672455
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.2557086778839037
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.13497535175805267
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.15066434134215537
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.2792628985256615
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.2606334468297412
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.007946511294486128
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.05013686715658502
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.053539902007344896
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.06956676546443241
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": -0.16973731783795756
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.09860282443245526
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.0004476385356857638
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.03320342920926398
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.023605166191030903
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.05168447290075867
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.02342280802454705
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.04052337705078808
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.3000634232022845
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.3512030403777041
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.229342188458581
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.23139935732974493
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.020232913944992454
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.044710754347517916
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.0008940817422956661
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.003604385408676349
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.08467037491419574
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.16759879190539223
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.06633205897792947
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.15157298804821634
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.06389476557753693
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06474611165268175
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.05222550901883122
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": 0.0004968861938021403
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.22991881597170064
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.2173840182844885
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0010771863250054197
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0011802341094767628
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.00033358640933416316
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0003615411510534567
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.012792013822591345
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.13741427030911754
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.014676622122200942
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.014768163324607082
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.09165687329804854
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.049042782194275464
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.3755522259900422
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.3143559795821943
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.08986096924153081
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.09461774287575972
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.002761232999213816
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.00015119337937711627
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.06841408411278513
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.2943838425984163
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.2562772036777391
+    },
+    {
+      "candidate": "pn2_7d_mean_jaccard",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.47072611155059124
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.015555335196507026
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.05860960602702822
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.1860629685951967
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.23638821028425583
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.14788698296668187
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.1585492390085516
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.28184622550715255
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.26579952384256517
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.00907222340524314
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.050402915747197664
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.034305514046605604
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.05657324130559331
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": -0.1880076711028036
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.07766638468966759
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.0020700220472851206
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.03499178355844843
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.027616934505327487
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.05087394922635288
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.03192688417170817
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.04694794622731712
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.2870913704984529
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.32010189114534104
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.2190428194379984
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.21782923632133988
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.018799141835677022
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.04109538396426134
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.003212398194727985
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.007278102043954291
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.0984505748749784
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.17705098502016947
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.067868815880673
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.14158117398462494
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.057049163832316764
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.054359940089015096
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": 0.027618314006124835
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": 0.06276875159727575
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.2194311511830276
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.2013746927155406
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0015424842835857603
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0013504689595619152
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0009079596086188624
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0006937322983350344
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.013845710523798866
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.14478161935995734
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.014994496374730312
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.014974976496499988
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.006852444546609388
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": -0.03731018933941239
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.2303313168017209
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.17685931286445356
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.07706692688409045
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.08516469398578123
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.0021662315697223637
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.00018053193524565698
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.07599919785033002
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.2515886492036241
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.24475987258088217
+    },
+    {
+      "candidate": "pn2_7d_max_jaccard",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.4868720129383992
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.020800844163172096
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.0629990371414117
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.19792690363027793
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.25510855054925763
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.13187705743993403
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.14977098527630964
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.26522874009850844
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.2595917922942126
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.008509385655635682
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.04991764564595189
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.05799896294086169
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.0698942676153207
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": -0.15964480211360807
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.09935508131081845
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.00056691377256281
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.032966677761206285
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.022168640789386188
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.05166676975425178
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.023866539734919638
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.0399874323856478
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.3097684022395763
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.35151814402593856
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.2187048189612084
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.2308447934221737
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.019185472763147922
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.044723404892032234
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": 0.00011900439551737219
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.0034480069670133895
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.07576868950029235
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.16679298171221982
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.0685907120116585
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.15123855174021766
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.05983343864993366
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06445338003267817
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.07010554028954899
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.0037033765897887096
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.22506018746772624
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.21657556471228265
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0010812050118804235
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0011689668019622917
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.00023355726149878098
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.00035572155008088035
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.011902349762176684
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.13658200687363908
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.014494063974271741
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.014708636164830181
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.10890159389677913
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.049797381571793524
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.413747152176352
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.32197417704877923
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.09130262620907087
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.09475273288492046
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.0032863936281987455
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.00016482908528487968
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.07658102976956485
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.29562201083586237
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.24429181748714432
+    },
+    {
+      "candidate": "pn2_7d_mean_cosine",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.4395214795369975
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.0229633841852279
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.05769871531297468
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.17150378104080624
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.250292457854279
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.17271073634574835
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.1484069423589875
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.19063414985270538
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.24533787561771397
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.02126277690326361
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.04761334511853507
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.06391529993093246
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.05891272574484908
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": -0.12522683114811156
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.08739030570258474
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.002232260565789843
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.031004458077679528
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.018441526435576262
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.052873034242727684
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.040943782067359207
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.044083021053738916
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.2981984945418627
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.3393773164430151
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.1547042423154428
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.2121374089094286
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.013114413850958037
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.04158618265204673
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": 0.003095757549946209
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.002707292396380682
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.03573716514162965
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.16129145274096915
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.09300255623781034
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.14552552614072686
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.04830031347922915
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06714677492387001
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.039370165437200406
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": 0.02959718887645781
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.18459160162538352
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.19815280027487614
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0012367943233064405
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0012141943772043823
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": 0.00017134885645731906
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0002633831487380484
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.008407254777427204
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.1356337309699201
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.013757793316300752
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.016029533219962755
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.0853904321865449
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.02397379583334783
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.42905057079699854
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.27765959036630516
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.08341555688949728
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.0859379520800611
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.006225534889040928
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.00021615291933161124
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.11080677947969339
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.27968401732664333
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.17207107211570485
+    },
+    {
+      "candidate": "pn2_7d_neighbor_coverage",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.30658405894484037
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.03272737694527622
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.06320841121333044
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.22994475850428558
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.2900409283990566
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.0906435991913475
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.0986681284432233
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.14948995177328253
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.1665029901543406
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.012459063837129318
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.04571519187599837
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.05954261507714775
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.08570939294973061
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": -0.0526127120965947
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": -0.015612457495303784
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.007132092679300348
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.03130970988907312
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.012822902830229308
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.027997004917615045
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.02681167859386181
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.028924017682551328
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.19171811273639322
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.22513990010325557
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.2046538554778499
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.23268654707121436
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.02205394219938351
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.044536199661991294
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.0027281089237754293
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.0009389328802956946
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.014594189629078607
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.09244147245611048
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.08076120956351612
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.16394798983105874
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.09092983148469518
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.16011070432616717
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.06776058812860593
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": 0.001312894013433565
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.24515265356096336
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.2804505198318242
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0009933608278669653
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0012455006254154777
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0005329544810834655
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0010872117143519162
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.005458955141014337
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.0904077362325757
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.0069671765183748745
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.009093360949614384
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.6220331960896505
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.6924456523151433
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.3599752227807108
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.23364019504823183
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.08883234692374029
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.0932581320968072
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.0048166893434028486
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.00029806305023103314
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.10621126760241827
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.2088542949469883
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.2276308457540428
+    },
+    {
+      "candidate": "pn2_7d_log_common_customers",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.3481428707853585
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": 0.004064949770097757
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.006483667977027071
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.033122288464377286
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.015232497680714635
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.020905833495138366
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.0109011422042109
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.03707830758524466
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.014668907849459603
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.003288795562429504
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.006948857827994428
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": 0.06308745388461685
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": 0.009428836051630918
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.0591422341194616
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.0431863368498853
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.011967688371221056
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.006720916934941595
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.003347159070182843
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.001277861983649529
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.0019508611991779074
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.005297311207560756
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.10193436513415165
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.04473603920608014
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.02356295850165811
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.013327600826681236
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.00373392955136868
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.0050294455271105674
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": 0.008499248666732429
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": 0.0009053873689979075
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.06678940014550266
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.008404720765911897
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": 0.0060041113306161025
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.007559834381576957
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.0018952613502784836
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": -0.0002670102414363699
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.020570185313733325
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": 0.0026825503009241173
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.03847594232670577
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.027007379027805156
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": 0.0001887058237310984
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0008077268822834431
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": 9.48919723384918e-06
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0004911671496198615
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.0021069679551366433
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.010155725199373158
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.004093492202414171
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.0017361818137127552
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.21348842894755948
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.08265520889942773
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.10021665676539804
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.04741744984269945
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": 0.03243964477339557
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": 0.00437565194786738
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": -0.01578560263240826
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0011481107900972673
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.07953808401901534
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.04058731810955279
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.036337226554483154
+    },
+    {
+      "candidate": "pn2_7d_degree_ratio",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.10180712893799017
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.04721218848206615
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.02320139786150199
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.034189587144860256
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.0321198346293728
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.0075835328498408995
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": 0.002055348561638524
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.013325513031983455
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.006344620609135039
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.009448769178743342
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": 0.005188741854296588
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.13947750142932042
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.05902827639340943
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.02478509696677682
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.130407126027627
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.0010490780604997937
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": 0.021220565249080246
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": -0.010253318856521216
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.0063698891257735965
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.010401353853488114
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": 0.0026653867593380916
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.09144888120890089
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.1591981979820047
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.022178187976226754
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.02393620020132931
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.009930834550125812
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.0045038800760577565
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.009431059447491466
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.0028392511019410525
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.1100039441397296
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": -0.024754197193384238
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.04165319901303516
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.028396142224299994
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": -0.005293643782344798
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": -0.005865079485416862
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.20903944025840776
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.17790062234002357
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.08647274575189917
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.045727715045537444
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0012386249691495274
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0008888627650395954
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": 0.0003747314159616713
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": 0.0007864124777204622
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": -0.0027116683629122944
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": -0.0008180883298355661
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.002835647052161621
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.0030167551489537
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.11130456344279323
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.11664101214484192
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.4775736952849149
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.4264180959435203
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.10421317585625552
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.05366780024328905
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.013708841646845679
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.004016298643737661
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.09372060037285872
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.16685828994961163
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.045674077297239254
+    },
+    {
+      "candidate": "pn2_7d_supported_neighbor_fraction",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.0319144577096963
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.01960094909459692
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.06277623430350021
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.20148736681593624
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.25496194701714936
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.13415631181522564
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.15071251860784768
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.277370129182657
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.2600935921273028
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.007973270415865045
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.05006147004042271
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.052245412604729737
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.06916977755764749
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": -0.16658822148904415
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.10211673058091097
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.0007065547296970091
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.033410191832528545
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.023746961346797428
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.05130812374386183
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.0238296790733268
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.040910876327867815
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.3046688731674158
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.354866525720674
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.22778232859320824
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.2308655625097471
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.01914041523181634
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.0438695849007333
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.00011708798298016363
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.0030942248059572675
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.08518848398318048
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.16748235911635223
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.06583876178353791
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.1509030266943117
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.06341833092302679
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06462514922901352
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.05304438433771571
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": 0.0016623346232349345
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.2277981360705907
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.21621293263615457
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0010809061836414037
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0012249367451178626
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0002907598388745443
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.000378446838180707
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.012722646317611792
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.1375049496559864
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.014637676705429066
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.014808703447484325
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.09033175709135327
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.04782309855053482
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.3770160367989065
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.3131339566873886
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.08849717140839591
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.09417136555967302
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.002616597169077475
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.00014992482971662357
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.06797700780446136
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.2962248959952203
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.2545051791891071
+    },
+    {
+      "candidate": "pn2_7d_weighted_affinity",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.46725103637045595
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.0031161039155379222
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.00530939918154032
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.01446084403986018
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.11296217266341588
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.01655409203633808
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.08431151511684162
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.011001485526621281
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.13432300252192755
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.0029445857019459155
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.009270890774071387
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.013101163386387244
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": 0.003034219375252572
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.015456768092334781
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.0752267264150524
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": 0.0007609666369505805
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.007708861571345703
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.0010155149332062652
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.0334063682663938
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.003985643728842301
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.026368015568554438
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.08011433757945668
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.19481202679112633
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.009419392486867644
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.042347771740138
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": 0.000887607062330484
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.006744811982287164
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": 0.005555075971150154
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": 0.007814856564904262
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.0005624051536677883
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.10636225233231189
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.00811307403077713
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.028216397976733948
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.0015402809326041256
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": -0.0024704915537582515
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.028185827630954032
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": 0.02769212810965771
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.016103187955230924
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.05612985497785485
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0017668949614071552
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0018361659493473527
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": 0.0005168195209754295
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0001369238051314576
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.0009615985332975394
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.076898527919793
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.0014613046103645567
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.013218131488162761
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.025041987955931336
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.015937903653773112
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.09336459027697079
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.12002252658507676
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.006682134626204668
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.012381527664177676
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": -0.0005700851084647876
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.00019457881073246173
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.013624280750048588
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.15386372985121993
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.01151646352597415
+    },
+    {
+      "candidate": "pn2_7d_edge_strength_x_coverage",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.03795448797151773
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.048159355335969815
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.09449994649273262
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.18511660082786074
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.21944907372915354
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.05855375666946132
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.06913730068701844
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.11942719656390806
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.12026943254242052
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.007804558571958465
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.05928329447989025
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.0570938017942273
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.07606868488885529
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.04117881225751234
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.32641953212165864
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.016803619908817864
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.03236027652459359
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.0036731975815851247
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.026071338152806153
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.011744349330170049
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.01884525084785896
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.5178577408621243
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.6073972845875869
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.18706137414116236
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.20684178451048135
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.02872801135518187
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.04547511213399713
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.002700309034373161
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.007818720924285373
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.01944020694135027
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.026660941414311915
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.06902913041721924
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.1642320266348875
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.045863086938349916
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06494647988289885
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.11114373078845857
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.056035379628914105
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.2578363785954221
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.27797253671982153
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0017903116735245707
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0018446365085973023
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0021193278177731056
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.002059464585749839
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.003570141568227259
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.06288054059693031
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.011748446157004567
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.013607957446847488
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.2800045246525943
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.22996554130172073
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.3861564290276628
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.30960691618356095
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.10357342534467569
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.10081787253849045
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.0004635844957532017
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0006120931748685977
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.06856710523097917
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.5689424935906059
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.2093086879548826
+    },
+    {
+      "candidate": "pn2_30d_mean_jaccard",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.31355909653918385
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.04406699240013045
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.09426898955532904
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.17803649090355314
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.21449971612170907
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.062218179459161534
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.07515830471090033
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.12075138032651023
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.1234737024047661
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.007901416107724981
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.06169516445584819
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.037420132141585016
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.0703416319566055
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.02676818082704136
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.30816837429204774
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.01895072595183139
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.03584728601718696
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.007378054197227895
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.02402440735672443
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.01726802218856359
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.02440295000897623
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.5067631015334496
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.5887635410191009
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.1865466431936608
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.20927772569100056
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.027611677223047172
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.0442458452057978
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.0036310169164547102
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.00922489908507111
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.004783791877387849
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.031029813038617033
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.07115470779320492
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.16373977868532658
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.04723833104451439
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06477718196359841
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.05272271510925911
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.0029231063107984603
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.2551582680503021
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.27547307850388775
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0018688556120231203
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0019962486609741504
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.002266240595432884
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.002206906290892882
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.004410021573631449
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.06858854101473522
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.012021309812054494
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.013754639700431436
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.26443547540719026
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.21441173422572835
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.27641373860446417
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.19127675597684304
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.09178074371479406
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.09631624817898013
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": -0.0005224310142341192
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0007538643432619039
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.07496464046259084
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.5409461918869415
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.2088575368636469
+    },
+    {
+      "candidate": "pn2_30d_max_jaccard",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.3221507370992443
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.053375867889887595
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.09437536628490026
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.17430805464006147
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.21896630799743344
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.05122732133243051
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.06800380973295098
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.10822841615888729
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.1193710687569599
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.009547367545075807
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.059065736085130195
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.06556835016624378
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.076639989045238
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.04314127288668585
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.3258766305806558
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.01970101638050793
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.03210833099759372
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.0005251209429608049
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.02607654519909121
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.009935185336668192
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.017980192268204007
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.49754425575840805
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.6065727387584243
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.17143488890388958
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.20605815347341996
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.029321955709837776
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.045551221481965755
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.0028865927358690236
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.007908304130728405
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.03140361559474357
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.02595401487489929
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.0743413782019853
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.16404513399664022
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.03955703034426735
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06498250491709047
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.12961990564574274
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.06013213846616109
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.250097533280071
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.2774576562943257
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0016431820060542374
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0018155158245524202
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0019852135834371063
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0020293874679899295
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.0027881814463777063
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.06181958625329362
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.011118088313263559
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.01354148421250862
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.2958595917467541
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.22957639052145393
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.41826330342243645
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.31603365149213564
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.10722654331972223
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.10120290690353508
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.0006366428038760142
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0005955100603816152
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.0793880716411838
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.5690999800253403
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.1919748552725093
+    },
+    {
+      "candidate": "pn2_30d_mean_cosine",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.2883773957233153
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.06877854277056107
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.0665506366085384
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.14053038751302926
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.1737224541189325
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.01107327116625737
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.031550545514699074
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.04310593394241217
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.061380134995782584
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.016508513781570183
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.03817937694886508
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.08841055090214656
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.06771198877943657
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": -0.02059123129971771
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.20303735053358915
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.03058786270748168
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.019502587558090992
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": -0.010758649392113665
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.009689692026673977
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.005607950869378829
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.006199845575565461
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.2993131492282617
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.45033377401159813
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.1248854638096296
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.15681876330006947
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.03278275125829491
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.03558233622495237
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.004566954980584249
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.00533843929200104
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.08345499880270783
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": -0.0030479763534997668
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.12448509571165517
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.12141263542148366
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.047905751059330245
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.07014307727438049
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.10083119063370491
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.02334724472120945
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.2234601469943789
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.22544954308132548
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0015006993657573626
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0025709103187759957
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0015792719559566558
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0027644893893369452
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": -0.0009750808005264521
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.028306975242525248
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.004034243062502194
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.008100250113910542
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.20492225469632402
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.25040810057436486
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.3059498301778244
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.12320775807609474
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.11174714650339165
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.07769321619429988
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.0042720453626938736
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.000587498150803936
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.14120967766518375
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.4113802827050451
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.13970153764477278
+    },
+    {
+      "candidate": "pn2_30d_neighbor_coverage",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.181821699484234
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.08328628937133029
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.11036117105099452
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.2107947880549793
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.2735269604520119
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.03007513929866415
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.06086858400923667
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.08462450195138065
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.10694894679865398
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.01502721295306682
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.056862392635845846
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.06753095405235612
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.08345647008878883
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.06236126563186367
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.2176580472225848
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.037372396912340115
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.023762009807242728
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": -0.007795466248613428
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.02060969388188273
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.0039429644129969875
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.016530865115955685
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.3913890903905368
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.5214901243056118
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.20355994196584712
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.25478374726163777
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.04294312931143495
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.053755728813734825
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.0011358152025489074
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.007670986988452253
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.06803168381533001
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": -0.0016864448170387995
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.09200376617084535
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.17986625156798944
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.042427188033099875
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.07559036338896488
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.12297762748866746
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.030856609482725436
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.28808223971987207
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.34466748601465413
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0011796436303082155
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0022761799277416376
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0018356555915611803
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0027867354753420247
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.000808606453128212
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.05522630905024785
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.004584936951023378
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.009220857719193194
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.47321337300280775
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.45630424941010544
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.3844474632494833
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.22361939819200186
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.1152085108886953
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.100661541539244
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": -0.0014808277771239944
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0005502634122820995
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.09593642548815479
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.4570890407154483
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.22864177346504222
+    },
+    {
+      "candidate": "pn2_30d_log_common_customers",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.24402969042027697
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.028873900781086804
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.004078302553862164
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.040855499045582375
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.016325486812357227
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.039260330219579566
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.017735647102191433
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.05201659720979964
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.020885631215103458
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.015489156492108176
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.006351452033133207
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": 0.029820684131381142
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": 0.013614318437299927
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.08697354029375304
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.08712617401032635
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.034177032865383254
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.008044790184783475
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": -6.345388709294248e-05
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.004187697967387469
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.008532003484438541
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.010029691728756599
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.1497984997735384
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.09342490313144172
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.02707990509260205
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.01054272358359328
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.011588828488205418
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": 2.4734091515082514e-05
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": 0.013570587517406946
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": 0.007131007064369703
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": 0.03822377832444188
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.015248432927161023
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": 0.0012018860670782493
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.002996039684213513
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": -0.006947456340592317
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": -0.006845093327821657
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.07537081310070298
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.013817442510791271
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.03919037145556703
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.01660664030444351
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": 0.0004425003221164005
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0007868354575586718
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": 0.0004525758634253356
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": 0.0009674738760162724
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.0026881070755221345
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.017006936594825887
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.005979703329923792
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.0025141090412221343
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.23937583916302055
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.0776873667318048
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.26061514843726263
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.1269393594758437
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": 0.0025855468070977274
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": 0.007538873157760279
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": -0.017191245219595187
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0022182741752462755
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.0821014227232985
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.08426593835585204
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.04929237974198717
+    },
+    {
+      "candidate": "pn2_30d_degree_ratio",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.10499938495061109
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.12484589246667475
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.05229243007182091
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.0410412018035315
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.04157659331109416
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": 0.013421865350780519
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": 0.01979504332014444
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.008432713089472169
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.0026590386935668314
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.025734146714813732
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.01607305848918434
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.16594167036729682
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.08485572835428504
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.00518103782080679
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.08009452936122903
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.06323812020204939
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": 0.00011690156532944969
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": -0.04051242747422652
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.0184667770052623
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": 0.01595189497956514
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": 0.021183898180225143
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.05929645988986865
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.11915711178264145
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.021259765562061005
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.02519610094878103
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.041140809194796644
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.0327083821381984
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.009225462520847725
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.009473235981787629
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.1729835973979811
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": -0.05583765288901395
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.07593859833157125
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.053601557135560494
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": -0.014575263093663296
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": -0.017196989650464692
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.25336939804289793
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.18037610511435942
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.1294418888296465
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.05707308604404415
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": 0.0006262596765558478
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": 0.00044641906386545593
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": 4.960236886969942e-05
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": 0.00044820076967187983
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": -0.005738585509812413
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": -0.018125255067056718
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.0009416665367807846
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.0012821657697428281
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.14967433921444334
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.12887028415536017
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.5344528941997775
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.4176739248213076
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.14506416858333004
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.08378432328906703
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.0021991829617815923
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": 0.0012861334774623276
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.03865249292463516
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.1317721125075417
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.06557852674533372
+    },
+    {
+      "candidate": "pn2_30d_supported_neighbor_fraction",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.06208124253427686
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.04728601338728841
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.09385071063697824
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": 0.18543623263915743
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.22090965642850685
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": -0.05893498861872174
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.07110291556387807
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": 0.12019614010475417
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.12213079182268737
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.007966499402027016
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.05947432297816094
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.053084018399667386
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": -0.07503566745396312
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.04573344945556684
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.3328495079514375
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.017349779622624278
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.03313517233119947
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": 0.0041832412137067345
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.025887106797444305
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.012714861675184444
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.020336717740676868
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.5269666741963086
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.6155005982884101
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": -0.18571018474169096
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.20726700159297862
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": -0.02715217183086873
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.04416171487853157
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": -0.0010413059984676874
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": -0.0067053331546973165
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.015913486831859006
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.02884156519227296
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.068420806692521
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.1641224405273291
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": 0.04678538452837506
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": 0.06641483442757737
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.10879856388784968
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.04859588897235864
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": -0.25579454179116523
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.27806870576329157
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0017566441374954488
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0018399292985789059
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": -0.0020723549925772073
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": -0.0020858716414729134
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": 0.003666719565311623
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.06476527301793703
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": 0.011877793119626721
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.013758359458002247
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.2765094601158138
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.22588284416303414
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.38775069610801227
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.3024925774495158
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": -0.10033287485502122
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.09992549449593535
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": 0.00033075599831185155
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0006476752380261103
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.06798069826501392
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.5722125976608076
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.20774498188956567
+    },
+    {
+      "candidate": "pn2_30d_weighted_affinity",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.3110676525750396
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amt",
+      "method": "Pearson",
+      "value": -0.008255069583417927
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amt",
+      "method": "Spearman",
+      "value": -0.0008236212514144993
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "past_count",
+      "method": "Pearson",
+      "value": -0.020364352614170547
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "past_count",
+      "method": "Spearman",
+      "value": 0.06078315563147484
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "gap_seconds",
+      "method": "Pearson",
+      "value": 0.016823487550663055
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "gap_seconds",
+      "method": "Spearman",
+      "value": -0.03395495736735991
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "count_24h",
+      "method": "Pearson",
+      "value": -0.04080396763780047
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "count_24h",
+      "method": "Spearman",
+      "value": 0.04602649841362999
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Pearson",
+      "value": -0.0023169357634332624
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amount_to_mean_7d",
+      "method": "Spearman",
+      "value": -0.0027798325629158544
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Pearson",
+      "value": -0.00952742995225112
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "mean_7d_to_past_mean",
+      "method": "Spearman",
+      "value": 0.0034966349838616733
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "category_past_share",
+      "method": "Pearson",
+      "value": 0.20602837789625497
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "category_past_share",
+      "method": "Spearman",
+      "value": 0.3691097933000601
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Pearson",
+      "value": -0.004535038524784762
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amount_excess_recent7d",
+      "method": "Spearman",
+      "value": -0.00408098905435061
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Pearson",
+      "value": -0.004270839387669491
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "hour_activity_acceleration",
+      "method": "Spearman",
+      "value": -0.0168651928773704
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Pearson",
+      "value": -0.002037461600261175
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "gap_recent_activity_scale",
+      "method": "Spearman",
+      "value": -0.014384335082734092
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "category_history_count",
+      "method": "Pearson",
+      "value": 0.3177560042226046
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "category_history_count",
+      "method": "Spearman",
+      "value": 0.49632283351816586
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "hour_sin",
+      "method": "Pearson",
+      "value": 0.02590707273430525
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "hour_sin",
+      "method": "Spearman",
+      "value": -0.008894332716391902
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "hour_cos",
+      "method": "Pearson",
+      "value": 0.0022516955119082803
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "hour_cos",
+      "method": "Spearman",
+      "value": -0.002950522818611653
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Pearson",
+      "value": 0.024157017593168843
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "logamt_vs_global_category_7d",
+      "method": "Spearman",
+      "value": 0.028964765951882254
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Pearson",
+      "value": -0.02804385592026807
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_sum_24h",
+      "method": "Spearman",
+      "value": 0.036458549459031604
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Pearson",
+      "value": -0.0006273055628877075
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "amt_over_personal_max",
+      "method": "Spearman",
+      "value": -0.006451751201440107
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_std_prior",
+      "method": "Pearson",
+      "value": -0.01698080461324613
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_std_prior",
+      "method": "Spearman",
+      "value": -0.014496877377932512
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Pearson",
+      "value": -0.06655866041920776
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_ncat_24h",
+      "method": "Spearman",
+      "value": -0.029027435901505028
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_night_share",
+      "method": "Pearson",
+      "value": 0.0011307555887103053
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "personal_night_share",
+      "method": "Spearman",
+      "value": -0.03286278593634059
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "home_merchant_km",
+      "method": "Pearson",
+      "value": -0.0015003353671485967
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "home_merchant_km",
+      "method": "Spearman",
+      "value": -0.0015897818512428568
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Pearson",
+      "value": 0.00052341163510956
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "previous_merchant_km",
+      "method": "Spearman",
+      "value": 0.00030742316117985026
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Pearson",
+      "value": -0.002357765416598448
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "merchant_speed_kmh",
+      "method": "Spearman",
+      "value": 0.0314206050416945
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Pearson",
+      "value": -0.00036901003136731084
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "global_state_share_1d",
+      "method": "Spearman",
+      "value": 0.008933264500100601
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Pearson",
+      "value": 0.09412410354202036
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "peer__rel_category_1d",
+      "method": "Spearman",
+      "value": 0.08699830637756784
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Pearson",
+      "value": -0.13620364762666676
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "nf_seq_last5_category_diversity",
+      "method": "Spearman",
+      "value": -0.194065934840913
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Pearson",
+      "value": 0.0017425211673786668
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "nf_last5_mean_regime",
+      "method": "Spearman",
+      "value": -0.003585823737023398
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Pearson",
+      "value": -0.0010764738150030586
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "nf_seq_previous_amount_z",
+      "method": "Spearman",
+      "value": -0.0007392477778763426
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Pearson",
+      "value": 0.02036624275950172
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "bc3_category_past_share_transition_context_z",
+      "method": "Spearman",
+      "value": 0.4847503495293438
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "hour",
+      "method": "categorical_eta",
+      "value": 0.03119671123201956
+    },
+    {
+      "candidate": "pn2_30d_edge_strength_x_coverage",
+      "existing": "merchant",
+      "method": "categorical_eta",
+      "value": 0.20749005238116314
+    }
+  ],
+  "passed": [
+    "pn2_7d_mean_jaccard",
+    "pn2_7d_max_jaccard",
+    "pn2_7d_mean_cosine",
+    "pn2_7d_neighbor_coverage",
+    "pn2_7d_log_common_customers",
+    "pn2_7d_degree_ratio",
+    "pn2_7d_supported_neighbor_fraction",
+    "pn2_7d_weighted_affinity",
+    "pn2_7d_edge_strength_x_coverage",
+    "pn2_30d_mean_jaccard",
+    "pn2_30d_max_jaccard",
+    "pn2_30d_mean_cosine",
+    "pn2_30d_neighbor_coverage",
+    "pn2_30d_log_common_customers",
+    "pn2_30d_degree_ratio",
+    "pn2_30d_supported_neighbor_fraction",
+    "pn2_30d_weighted_affinity",
+    "pn2_30d_edge_strength_x_coverage"
+  ],
+  "excluded": [],
+  "no_labels_or_test": true
+}

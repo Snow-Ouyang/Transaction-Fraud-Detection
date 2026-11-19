@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "native_parameters_and_hashes": 15,
+  "fit_only_categorical_vocabularies": 30,
+  "paired_cost_exact": true,
+  "source_hashes": true,
+  "feature_replays": 60,
+  "threshold_curve_audits": 16,
+  "winner": "joint",
+  "gain": 265,
+  "lock_released": true,
+  "audit_sha256": "9ffc42e97eaa91eef394ac9690717e6634c93ededf4392f95d0c9952862e994f",
+  "report_sha256": "10d7367ebfe08adf614064abbe9e2e0cb10cb84fafbb157c4429a7fb6db7ab55"
+}

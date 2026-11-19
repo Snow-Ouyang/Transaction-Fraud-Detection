@@ -1,0 +1,6 @@
+{
+  "all_passed": true,
+  "folds_checked": 114,
+  "prediction_rows_checked": 24024626,
+  "checks": "Frozen hashes, unweighted identical parameters, exact deletion sets, fit_n, score IDs, exact previous-calibration thresholds, TP/FP/FN/utility."
+}

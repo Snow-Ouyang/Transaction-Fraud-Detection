@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "new_fits": 9,
+  "reused_policy_prefixes": 11,
+  "source_baseline_score": 260755,
+  "inputs": 30,
+  "prior_only": true,
+  "calendar_windows_verified": true,
+  "decay_weights_mean1": true,
+  "no_official_test": true
+}

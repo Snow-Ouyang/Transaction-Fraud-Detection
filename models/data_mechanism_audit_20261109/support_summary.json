@@ -1,0 +1,13 @@
+{
+  "category_month_cells": 252,
+  "normal_nonempty_cells": 50,
+  "fraud_nonempty_cells": 252,
+  "fraud_in_zero_normal_cells": 8486,
+  "fraud_total": 10593,
+  "normal_daily_active_categories_median": 2.0,
+  "early_normal": 511837,
+  "early_normal_in_six": 511837,
+  "late_normal_in_six": 0,
+  "late_fraud_in_six": 3803,
+  "late_fraud": 5269
+}

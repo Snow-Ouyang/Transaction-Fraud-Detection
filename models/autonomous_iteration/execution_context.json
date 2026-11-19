@@ -1,0 +1,20 @@
+{
+  "controller_exec_session_id": 14845,
+  "current_factorial_exec_session_id": 54607,
+  "controller_command": "C:/ProgramData/anaconda3/python.exe models/autonomous_iteration/run_pipeline.py",
+  "state": "models/autonomous_iteration/state.json",
+  "instruction": "Do not start a second controller. Current controller constructs cross cache then starts42-fit run after factorial QA. Read plan.json for next-stage scope; preserve successful fits on failures.",
+  "previous_failed_controller_exec_session_id": 90513,
+  "heartbeat_automation_id": "automation-2",
+  "heartbeat_cadence": "hourly",
+  "recovery_note": "Initial reference precision mismatch fixed by explicit float64; original failure log retained. No model fits retrained.",
+  "heartbeat_status": "deleted",
+  "cross_feature_qa_passed": true,
+  "next_stage_state": "complete; no ablation eligible",
+  "factorial_completed": true,
+  "factorial_findings_recorded": true,
+  "factorial_result_notified_at": "2026-10-23T20:36:03.809Z",
+  "campaign_completed": true,
+  "completed_utc": "2026-10-23T21:34:27.880470+00:00",
+  "final_report": "models/autonomous_iteration/FINAL.md"
+}

@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "complete_rounds": 9,
+  "accepted_deletions": 8,
+  "stop_reason": "BEST_SINGLE_DELETION_LOSS_EXCEEDS_200",
+  "step_limit_verified": true,
+  "no_addition": true,
+  "no_test": true
+}

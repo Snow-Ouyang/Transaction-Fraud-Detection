@@ -1,0 +1,23 @@
+{
+  "previous_perfold_seconds": {
+    "catboost": {
+      "mean": 312.3539067304174,
+      "median": 258.5321983000031,
+      "max": 3169.199298599968
+    },
+    "xgboost": {
+      "mean": 147.60055212393198,
+      "median": 148.11568245000672,
+      "max": 165.86216090002563
+    }
+  },
+  "practical_core_hours": [
+    2.5,
+    4
+  ],
+  "confirmation_extra_minutes": [
+    15,
+    30
+  ],
+  "caveat": "Previous CB timings contain a long outlier, likely host load/pause; source unproven. Same6process4thread layout; sleep/pressure can extend duration."
+}

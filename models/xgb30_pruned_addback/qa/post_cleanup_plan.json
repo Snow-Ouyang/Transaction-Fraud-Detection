@@ -1,0 +1,196 @@
+{
+  "deleted": [
+    {
+      "path": "runs\\add00__prefix1\\scores.npz",
+      "bytes": 1384171,
+      "sha256": "9d2592ae384346f076c2de52eaf36e130116289a120d626b0883ed8bf198eb34"
+    },
+    {
+      "path": "runs\\add00__prefix2\\scores.npz",
+      "bytes": 1474160,
+      "sha256": "73a6347efd0d9ee673aa603bdea64657c4b4d1a007033002c7d5145494122a80"
+    },
+    {
+      "path": "runs\\add00__prefix3\\scores.npz",
+      "bytes": 1680116,
+      "sha256": "686008537b2931ca2d88e05650a2281c7a060f7fe8e4d20183cd7dbe712a1738"
+    },
+    {
+      "path": "runs\\add00__prefix4\\scores.npz",
+      "bytes": 1029906,
+      "sha256": "f1329efe1038b23a765d108ec4877ecebbfa53b648b2eae6cab9b3b7b5f0aa64"
+    },
+    {
+      "path": "runs\\add00__prefix5\\scores.npz",
+      "bytes": 1368048,
+      "sha256": "ab9c215f5b86febe923beee0702870211fe452378acff75a4df1126167f9dfc2"
+    },
+    {
+      "path": "runs\\add01__prefix1\\scores.npz",
+      "bytes": 1384529,
+      "sha256": "aaa6d50cc462a74240903ff13bb42b27e5528211d185248251b16dd1cbf0e09d"
+    },
+    {
+      "path": "runs\\add01__prefix2\\scores.npz",
+      "bytes": 1474536,
+      "sha256": "f06db68d3c9bffe4b2405dec066e89a491230557696baeb0e4d39de5673e8fd8"
+    },
+    {
+      "path": "runs\\add01__prefix3\\scores.npz",
+      "bytes": 1680635,
+      "sha256": "939109c97487633ef218fa8fc1ecee077d729bfaf2e2b379b24fe44fbc0873ce"
+    },
+    {
+      "path": "runs\\add01__prefix4\\scores.npz",
+      "bytes": 1029071,
+      "sha256": "1792b446a1d04c3b8232b676157f7e219b4bee3cd84851cd9025bf30c32a955d"
+    },
+    {
+      "path": "runs\\add01__prefix5\\scores.npz",
+      "bytes": 1366149,
+      "sha256": "45d8ab8dca7a6ab49e795ebf720035f62958b21af4fb7c1f8e55cb1a6e9f2b13"
+    },
+    {
+      "path": "runs\\add02__prefix1\\scores.npz",
+      "bytes": 1384058,
+      "sha256": "96ac97d581e8084c432ef28ec07f23b99c10debb1f4384823a1f3f67ed5c4436"
+    },
+    {
+      "path": "runs\\add02__prefix2\\scores.npz",
+      "bytes": 1472920,
+      "sha256": "488b0da6ab8c57fc5f84b0490aba0dacb1df65aaf3fbc017d8c9e41308faf95e"
+    },
+    {
+      "path": "runs\\add02__prefix3\\scores.npz",
+      "bytes": 1679558,
+      "sha256": "aa975f56d77721ba614203d6dcae36cdebb06b113bb80313d0c5870f6d9d32ef"
+    },
+    {
+      "path": "runs\\add02__prefix4\\scores.npz",
+      "bytes": 1028851,
+      "sha256": "2800e26c42e4b2909041aed5cace00a16b395de3c93fd93d82dbab85df93ad89"
+    },
+    {
+      "path": "runs\\add02__prefix5\\scores.npz",
+      "bytes": 1366318,
+      "sha256": "00ce0e972bb3424d22bc5d896369da37d18429bb930ee141c8d7fb39b7e9b3ea"
+    },
+    {
+      "path": "runs\\add03__prefix1\\scores.npz",
+      "bytes": 1383496,
+      "sha256": "c8304b85a5ae67f058a63395e91616ca331154cb80b855790ef0fd784ba7d983"
+    },
+    {
+      "path": "runs\\add03__prefix2\\scores.npz",
+      "bytes": 1473594,
+      "sha256": "0d28d334e8105b448309fca5fa2aaa776d328b8e9db3b2e96d82597e20398bbb"
+    },
+    {
+      "path": "runs\\add03__prefix3\\scores.npz",
+      "bytes": 1680009,
+      "sha256": "7b8804b0674fa24495571fa008dcfc1233867a2b9175d0ae443feb8b097504ea"
+    },
+    {
+      "path": "runs\\add03__prefix4\\scores.npz",
+      "bytes": 1030319,
+      "sha256": "f124a7210c6fc0eb932aad0281438c24385c61cc5d7e283a7d6c5f8b5959a001"
+    },
+    {
+      "path": "runs\\add03__prefix5\\scores.npz",
+      "bytes": 1366542,
+      "sha256": "e6e048b3a7ffffc4f4ef15f0e8ccfe0b2c34d764aa0149a114efc23ecd4ea18e"
+    },
+    {
+      "path": "runs\\add04__prefix1\\scores.npz",
+      "bytes": 1383591,
+      "sha256": "f70150c7b3229511c81c6b412aae29ba2970d555ab455b59cd35d9d0e94bc72c"
+    },
+    {
+      "path": "runs\\add04__prefix2\\scores.npz",
+      "bytes": 1473529,
+      "sha256": "0fb273a2b1b7e506bca7666ee05bd6e332ec3fce55ac8b8a3e6e6de1f3903622"
+    },
+    {
+      "path": "runs\\add04__prefix3\\scores.npz",
+      "bytes": 1678556,
+      "sha256": "d32d2d3fb201fe8ecc2b8564a0b91221bcf2471c99b9a741492e075447d18160"
+    },
+    {
+      "path": "runs\\add04__prefix4\\scores.npz",
+      "bytes": 1029670,
+      "sha256": "6afd7a4569eb8d01635ad4758282f5bb155df769cae9b9d72c83342918ffa7ec"
+    },
+    {
+      "path": "runs\\add04__prefix5\\scores.npz",
+      "bytes": 1365715,
+      "sha256": "0b0eb98994dbc007c386d4a26c847f5b891fed6e14239db57ea87ac94484736d"
+    },
+    {
+      "path": "runs\\add05__prefix1\\scores.npz",
+      "bytes": 1383326,
+      "sha256": "a2e21f80110ba548a55c47eaf73f70794f985aef766838b59bf42ce8e2364db1"
+    },
+    {
+      "path": "runs\\add05__prefix2\\scores.npz",
+      "bytes": 1474466,
+      "sha256": "5e8abb1f29247a13bbff6e2ca3501d4bb7ace10095c703ca74aeebb9d88f1b2e"
+    },
+    {
+      "path": "runs\\add05__prefix3\\scores.npz",
+      "bytes": 1679731,
+      "sha256": "bdf7fa5fd0b152b46688ce1f6c64df2cf70987fc7251c15044c0d7116d2e0f90"
+    },
+    {
+      "path": "runs\\add05__prefix4\\scores.npz",
+      "bytes": 1029393,
+      "sha256": "61a37c58abc90c25b74882cf47ddd596956bbb7baca7ee53ce6dfab8dae52669"
+    },
+    {
+      "path": "runs\\add05__prefix5\\scores.npz",
+      "bytes": 1366576,
+      "sha256": "e8cb6f57aec2705d8f8749500c23fc5c846a987091bb55e516eac39de3da8f9e"
+    },
+    {
+      "path": "runs\\add06__prefix1\\scores.npz",
+      "bytes": 1383937,
+      "sha256": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59"
+    },
+    {
+      "path": "runs\\add06__prefix2\\scores.npz",
+      "bytes": 1474560,
+      "sha256": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08"
+    },
+    {
+      "path": "runs\\add06__prefix3\\scores.npz",
+      "bytes": 1680750,
+      "sha256": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831"
+    },
+    {
+      "path": "runs\\add06__prefix4\\scores.npz",
+      "bytes": 1029730,
+      "sha256": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab"
+    },
+    {
+      "path": "runs\\add06__prefix5\\scores.npz",
+      "bytes": 1365805,
+      "sha256": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5"
+    },
+    {
+      "path": "columns\\amount_excess_personal.npy",
+      "bytes": 11224096,
+      "sha256": "8e6ff3b6c3124610175536def985f7547019c6fa4c08f8ec6f64972e0f8d6493"
+    },
+    {
+      "path": "columns\\peer__rel_state_1d.npy",
+      "bytes": 11224096,
+      "sha256": "008bee2ae22010df52bfb165023fcf3129330d99d544cebc71065c5901a826ab"
+    }
+  ],
+  "retained_external_baseline_hashes": {
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix1\\scores.npz": "d3c7ac7cb413e5f61393d819f06c56db6d10afd61daa62c8eb34921ecdd97c59",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix2\\scores.npz": "2c97561fd3ceef8626e378c0dc2387a9af3cf0beadcbdf2a370432b6f6b56d08",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix3\\scores.npz": "bef302146b750e094bed7c55d7c58c91e49e81e03e51f0be56cbc23dcbadd831",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix4\\scores.npz": "3ef4d640f3e71a5f693549c45fa28880d2012c0ea4900cdff8582adc283d16ab",
+    "C:\\Users\\FeixueOuyang\\Desktop\\course project\\data mining\\models\\xgb29_behavior_campaign\\runs\\r002_c025__prefix5\\scores.npz": "628fc223f4344b98a7dcd6a53cc111a991a96bfd5818fd1ea9753f62a0efeba5"
+  }
+}

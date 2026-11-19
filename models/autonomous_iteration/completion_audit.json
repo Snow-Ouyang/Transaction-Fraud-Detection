@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "factorial_fits": 21,
+  "cross_fits": 42,
+  "total_new_fits": 63,
+  "conditional_ablation_fits": 0,
+  "reason_no_ablation": "No eligible positive/stable selected cross winner; every new branch below its baseline.",
+  "cross_frozen_hashes_checked": true,
+  "selected_registries_match_baselines": true,
+  "no_controller_lock": true,
+  "new_public_predictions": false,
+  "new_submissions": false
+}

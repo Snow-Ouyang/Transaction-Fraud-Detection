@@ -5,6 +5,17 @@
 | **158,745** | [submission_trajectory_cost_ready.csv](submission_trajectory_cost_ready.csv) | 当前最佳 |
 | 158,725 | [submission_full_ready.csv](submission_full_ready.csv) | 主事件包络对照 |
 | 158,465 | [submission_structural36_ready.csv](submission_structural36_ready.csv) | 36 项稳健备份 |
+| **158,750** | [backup/submission_bagged36_rules_ready.csv](backup/submission_bagged36_rules_ready.csv) | 当前最佳：bagging 概率 + 原规则链，与 158,745 差 9 行 |
+| 158,580 | [backup/submission_bagged36_ready.csv](backup/submission_bagged36_ready.csv) | 第二份最终提交候选：36 项模型 3 次 80% 子样本 bagging，无人工规则，季度 OOF 528,365（单模型 527,715），见 [backup/README.md](backup/README.md) |
+
+## 正式选定的两份最终提交（2026-11-27）
+
+| 顺序 | 公开分 | 文件 | 理由 |
+|---|---:|---|---|
+| 最终 1 | **158,750** | [backup/submission_bagged36_rules_ready.csv](backup/submission_bagged36_rules_ready.csv) | 公开最高；36 项模型 3 次 80% 子样本 bagging 的概率 + 原规则链（规则函数和分支未改） |
+| 最终 2 | 158,745 | [submission_trajectory_cost_ready.csv](submission_trajectory_cost_ready.csv) | 与最终 1 仅差 9 行，集中在 4 笔"单笔小额开头、隔 ≥22h 才有后续"的事件起点；若这些在隐藏集为真欺诈，最终 2 胜出 |
+
+Kaggle 按两份中隐藏 70% 更好的一份计分。截止 2026-12-08 上午 8 点前须在 Kaggle 手动勾选这两份。纯模型 bagging（158,580）保留为记录，不作最终提交：公开结果显示规则撤销基本正确，它的对冲价值低于最终 2。
 
 ## 公开分数演进
 

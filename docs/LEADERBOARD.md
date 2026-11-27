@@ -155,3 +155,11 @@ Team_10 最新提交和队内最佳均为 **158630**，较前高158465提高165�
 ## 2026-11-19 轨迹包络候选公开结果（用户报告）
 
 用户报告 outputs/submission_trajectory_20261113/submission_trajectory_cost_ready.csv 公开score **158745**，较158725提高20；用户称距第一名差5分（即榜首约158750）。该候选相对158725撤销17笔、新增4笔，标记10,590。未调用Kaggle，上传时间/字节未独立核验。Claude复核：当前文件恰好每人1个标记簇（1,081人），簇大小分布与train真实事件一致（均值9.8/9.7，最小2，最大19），跨度>48.5h的簇4个（train同比例3个）。
+
+## 2026-11-27 备选模型公开结果（用户报告）
+
+用户报告 final/backup/submission_bagged36_ready.csv 公开score **158580**：比同特征单模型158465高115，比当前最佳158745低165。该文件为36项HGB三次80%子样本bagging、无人工规则、阈值0.01（季度OOF 528,365 vs 单模型527,715）。与158745相差107行（本文件独有标记103、对方独有4）。SHA256 caa43cc6b7dfda1da9d056df79ddafd8520b07ea73a379f57dacf4d2dd35fb4b。未调用Kaggle。
+
+## 2026-11-27 bagging+规则公开结果（用户报告）：158750，当前第一
+
+用户报告 final/backup/submission_bagged36_rules_ready.csv 公开score **158750**，比158745高5，用户称当前排名第一。该文件 = 36项HGB三次80%子样本bagging概率 + 原规则链（final/reproduce.py --refitted-probabilities，规则函数与分支未改；用历史概率回放可零差异复现158745）。与158745仅差9行：撤销7（含4笔"单笔小额开头、隔≥22h才有后续"的事件起点，bagging概率0.0001–0.03，单模型0.19–0.85）、新增2。SHA256 2d26ecc7230fa445696c39c9306f4d60ed75283329e87abf47804845ebe92e23。未调用Kaggle。

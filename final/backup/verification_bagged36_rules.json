@@ -1,0 +1,19 @@
+{
+  "mode": "refitted",
+  "structural36": {
+    "rows": 469843,
+    "flagged": 10689,
+    "different_ids": 67,
+    "added": 35,
+    "removed": 32
+  },
+  "trajectory": {
+    "rows": 469843,
+    "flagged": 10585,
+    "different_ids": 9,
+    "added": 2,
+    "removed": 7
+  },
+  "sha256": "2d26ecc7230fa445696c39c9306f4d60ed75283329e87abf47804845ebe92e23",
+  "reference_sha256": "ff7dc10d87382e8119468976fad2d70a4c8172bafa85dbed1434595e9d439ba7"
+}

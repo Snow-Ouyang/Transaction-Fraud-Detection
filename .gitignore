@@ -47,3 +47,7 @@ Thumbs.db
 *.npy
 *.npz
 *.parquet
+
+# Presentation figures are deliverables
+!presentation/figures/
+!presentation/figures/*.png

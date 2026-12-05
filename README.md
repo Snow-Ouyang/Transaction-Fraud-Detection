@@ -15,7 +15,7 @@
 
 ## 演示材料
 
-[presentation/](presentation/STORYLINE.md)：9 张图表（`make_figures.py` 可从原始数据重新生成）和按 15 分钟组织的故事线、证据与数字出处。幻灯片与讲解由团队自行制作。
+[presentation/](presentation/STORYLINE.md)：9 张图表（`make_figures.py` 可从原始数据重新生成）和按 15 分钟组织的故事线、证据与数字出处。
 
 ## 其他
 
